@@ -61,7 +61,12 @@
       "description_de": "Eine interaktive Karte der Orte, an denen die Familien Vigliotti, Walsh und Fucale geboren wurden, lebten, heirateten, starben und begraben wurden, mit einer Zeitlinie zum Abspielen. Lebende Personen erscheinen nicht auf der Karte.",
       "heading_de": "Die Familienkarte"
     },
-    "ask": null
+    "ask": {
+      "file": "ask.html",
+      "title": "Ask Stuart | Vigliotti",
+      "description": "Stuart, the family archivist, answers questions about the Vigliotti and Walsh families from the records on this site, with a link to each one.",
+      "stylesheets": ["styles.css"]
+    }
   },
   "nav": [
     {
@@ -98,6 +103,11 @@
       "href": "research.html",
       "label": "Records and Research",
       "label_de": "Urkunden und Forschung"
+    },
+    {
+      "href": "ask.html",
+      "label": "Ask Stuart",
+      "label_de": "Stuart fragen"
     }
   ],
   "head": {
@@ -365,8 +375,12 @@
     "noscript": "The places are also described on the <a href=\"research.html\">research page</a> and in <a href=\"data/places.json\">data/places.json</a>.",
     "noscript_de": "Die Orte sind auch auf der <a href=\"research.html\">Forschungsseite</a> und in <a href=\"data/places.json\">data/places.json</a> beschrieben."
   },
+  "stuart": {
+    "pages": ["index.html", "immigration.html", "research.html"],
+    "generalPages": ["index.html", "research.html"]
+  },
   "widget": {
-    "enabled": false
+    "enabled": true
   },
   "publish": {
     "exclude": [
