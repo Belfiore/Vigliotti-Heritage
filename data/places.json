@@ -1,10 +1,10 @@
 {
   "meta": {
     "note": "One places dataset for the Vigliotti Heritage map and for any exported map. Living people are not placed on the map. Town points use a halo; known buildings use a pin. Coordinates are from OpenStreetMap Nominatim, 26 November 2026. Italian towns use the town centre; exact houses on Via Rusciano and via Maddalena are not pinned.",
-    "updated": "2026-11-27",
+    "updated": "2026-12-01",
     "notYetOnTheMap": [
       "The exact houses at Via Rusciano 23, Santa Maria a Vico, and via Maddalena 2, Arienzo, are not pinned; the map uses the town centres.",
-      "A cousin in Newburgh, New York, is named on the 1903 Roma manifest, but the reading is uncertain and is not yet a map event.",
+      "A crossed-out line 19 on the 1903 Roma manifest may name a Paolo Vigliotti at 312 Broadway, Newburgh. That reading is only a lead and is not on the map or the tree.",
       "Owen Cleary and Catherine Donohue are named in Catherine Hingston's 1932 obituary and are not yet added as people on the tree.",
       "The town where Pat and Susan married on 30 October 1977 is not named in the obituary.",
       "Patricia Morrisey Walsh's burial place is not yet known.",
@@ -1663,8 +1663,8 @@
       "inHomeRegion": false,
       "country": "US",
       "status": "published",
-      "todayNote": "The Roma manifest for 1 April 1903, sheet 18 line 18, shows a 17-year-old farm labourer whose surname is only partly readable, arriving from Naples. Ellis Island was the inspection station for steerage passengers at that date.",
-      "blurb": "Vincenzo Vigliotti, aged 17, probably arrived here on the ship Roma on 1 April 1903.",
+      "todayNote": "The Roma manifest for 1 April 1903, NARA T715 roll 334, Ancestry image 18 of 76, line 18, names Vigliotti, Vincenzo, a 17-year-old single farm labourer, going to a cousin at 312 Broadway, Newburgh. Ellis Island was the inspection station for steerage passengers at that date. Last residence on the line is still unread.",
+      "blurb": "A 17-year-old named Vigliotti, Vincenzo, probably this Vincenzo Vigliotti, arrived here on the ship Roma on 1 April 1903.",
       "events": [
         {
           "id": "pe-ellis-arrived-vincenzo",
@@ -1683,14 +1683,14 @@
           "dateEnd": "1903-04-01",
           "datePrecision": "day",
           "voyageEnd": "arrival",
-          "summary": "A 17-year-old farm labourer, probably Vincenzo Vigliotti, arrived at New York on the Roma on 1 April 1903. The manifest says he paid his own passage, carried $20, and was going to a cousin in Newburgh, New York.",
-          "summary_de": "Ein 17 Jahre alter Landarbeiter, wahrscheinlich Vincenzo Vigliotti, kam am 1. April 1903 mit der Roma in New York an. Die Passagierliste sagt, er bezahlte die Überfahrt selbst, hatte $20 bei sich und wollte zu einem Cousin in Newburgh, New York."
+          "summary": "A 17-year-old named Vigliotti, Vincenzo, probably this Vincenzo Vigliotti, arrived at New York on the Roma on 1 April 1903. The manifest says he paid his own passage, carried about $20, and was going to a cousin, read as Paolo Ferraro, at 312 Broadway, Newburgh.",
+          "summary_de": "Ein 17-Jähriger namens Vigliotti, Vincenzo, wahrscheinlich dieser Vincenzo Vigliotti, kam am 1. April 1903 mit der Roma in New York an. Die Passagierliste sagt, er bezahlte die Überfahrt selbst, hatte etwa 20 Dollar bei sich und wollte zu einem Cousin, gelesen als Paolo Ferraro, unter 312 Broadway, Newburgh."
         }
       ],
       "name_de": "Ellis Island, New York",
       "historicName_de": "Ellis Island immigration station, New York Harbor",
-      "todayNote_de": "Die Passagierliste der Roma vom 1. April 1903, Blatt 18, Zeile 18, zeigt einen 17 Jahre alten Landarbeiter, dessen Nachname nur teilweise lesbar ist, bei der Ankunft aus Naples. Ellis Island war zu diesem Zeitpunkt die Kontrollstation für Zwischendeckpassagiere.",
-      "blurb_de": "Vincenzo Vigliotti, 17 Jahre alt, kam wahrscheinlich am 1. April 1903 mit dem Schiff Roma hier an."
+      "todayNote_de": "Die Passagierliste der Roma vom 1. April 1903, NARA T715 Rolle 334, Ancestry-Bild 18 von 76, Zeile 18, nennt Vigliotti, Vincenzo, einen 17 Jahre alten ledigen Landarbeiter, auf dem Weg zu einem Cousin unter 312 Broadway, Newburgh. Ellis Island war zu diesem Zeitpunkt die Kontrollstation für Zwischendeckpassagiere. Der letzte Wohnort in der Zeile ist noch nicht gelesen.",
+      "blurb_de": "Ein 17-Jähriger namens Vigliotti, Vincenzo, wahrscheinlich dieser Vincenzo Vigliotti, kam am 1. April 1903 mit dem Schiff Roma hier an."
     },
     {
       "id": "westchester-county-ny",
@@ -1911,8 +1911,8 @@
       "inHomeRegion": false,
       "country": "IT",
       "status": "published",
-      "blurb": "The port the Roma sailed from in 1903, with the 17-year-old who is probably Vincenzo Vigliotti on board.",
-      "blurb_de": "Der Hafen, von dem die Roma 1903 ablegte, mit dem 17-Jährigen an Bord, der wahrscheinlich Vincenzo Vigliotti ist.",
+      "blurb": "The port the Roma probably sailed from on 19 March 1903, with the 17-year-old who is probably Vincenzo Vigliotti on board.",
+      "blurb_de": "Der Hafen, von dem die Roma wahrscheinlich am 19. März 1903 ablegte, mit dem 17-Jährigen an Bord, der wahrscheinlich Vincenzo Vigliotti ist.",
       "events": [
         {
           "id": "pe-naples-sailed-vincenzo",
@@ -1927,13 +1927,63 @@
           ],
           "approximate": true,
           "date": "1903",
-          "dateStart": "1903",
-          "datePrecision": "year",
+          "dateStart": "1903-03-19",
+          "datePrecision": "day",
           "voyageEnd": "departure",
-          "summary": "A 17-year-old farm labourer, probably Vincenzo Vigliotti, sailed from Naples on the Roma, which reached New York on 1 April 1903.",
-          "summary_de": "Ein 17 Jahre alter Landarbeiter, wahrscheinlich Vincenzo Vigliotti, fuhr mit der Roma von Neapel ab; das Schiff erreichte New York am 1. April 1903."
+          "summary": "A 17-year-old named Vigliotti, Vincenzo, probably this Vincenzo Vigliotti, probably sailed from Naples on the Roma on 19 March 1903. The sailing date is on the manifest header; the departure port is illegible on that page and is probable.",
+          "summary_de": "Ein 17-Jähriger namens Vigliotti, Vincenzo, wahrscheinlich dieser Vincenzo Vigliotti, fuhr wahrscheinlich am 19. März 1903 mit der Roma von Neapel ab. Das Abfahrtsdatum steht im Kopf der Passagierliste; der Abfahrtshafen ist auf dieser Seite schwer lesbar und ist wahrscheinlich.",
+          "dateEnd": "1903-03-19"
         }
       ]
+    },
+    {
+      "id": "broadway-312-newburgh-ny",
+      "name": "312 Broadway, Newburgh, New York",
+      "historicName": "312 Broadway, Newburgh, New York",
+      "variants": [
+        "312 Broadway, Newburg, New York"
+      ],
+      "kind": "home",
+      "precision": "address",
+      "address": "312 Broadway, Newburgh, New York",
+      "modernAddress": "312 Broadway, Newburgh, NY 12550",
+      "lat": 41.500842,
+      "lng": -74.022165,
+      "uncertaintyMetres": 80,
+      "coordinateMethod": "Point from OpenStreetMap Nominatim, looked up on 1 December 2026.",
+      "coordinatePrecision": "address",
+      "coordinateSourceIds": [],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "US",
+      "status": "published",
+      "todayNote": "Nominatim places 312 Broadway in the City of Newburgh, Orange County, ZIP 12550. Whether the present building is the same as in 1903 is not known. The manifest gives this as the address Vincenzo was going to, not a proven residence.",
+      "blurb": "The Newburgh address on the 1903 Roma manifest, where a 17-year-old, probably Vincenzo Vigliotti, was going to join a cousin.",
+      "events": [
+        {
+          "id": "pe-newburgh-broadway-going-vincenzo",
+          "type": "lived",
+          "personIds": [
+            "vincenzo-vigliotti"
+          ],
+          "confidence": "probable",
+          "sourceIds": [
+            "ancestry-roma-manifest-1903"
+          ],
+          "approximate": true,
+          "date": "1903",
+          "dateStart": "1903-04-01",
+          "dateEnd": "1903-04-01",
+          "datePrecision": "day",
+          "summary": "The Roma manifest of 1 April 1903 says a 17-year-old named Vigliotti, Vincenzo, probably this Vincenzo, was going to a cousin, read as Paolo Ferraro, at 312 Broadway, Newburgh. The given name is an uncertain reading. It is not known whether he stayed at this address.",
+          "summary_de": "Die Passagierliste der Roma vom 1. April 1903 sagt, ein 17-Jähriger namens Vigliotti, Vincenzo, wahrscheinlich dieser Vincenzo, wollte zu einem Cousin, gelesen als Paolo Ferraro, unter 312 Broadway, Newburgh. Der Vorname ist eine unsichere Lesung. Ob er unter dieser Adresse blieb, ist nicht bekannt."
+        }
+      ],
+      "name_de": "312 Broadway, Newburgh, New York",
+      "historicName_de": "312 Broadway, Newburgh, New York",
+      "address_de": "312 Broadway, Newburgh, New York",
+      "todayNote_de": "Nominatim setzt 312 Broadway in die City of Newburgh, Orange County, ZIP 12550. Ob das heutige Gebäude dasselbe wie 1903 ist, ist nicht bekannt. Die Passagierliste gibt dies als die Adresse an, zu der Vincenzo unterwegs war, nicht als belegten Wohnsitz.",
+      "blurb_de": "Die Adresse in Newburgh auf der Roma-Passagierliste von 1903, zu der ein 17-Jähriger, wahrscheinlich Vincenzo Vigliotti, zu einem Cousin kommen wollte."
     }
   ]
 }

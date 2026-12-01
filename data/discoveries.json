@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "note": "Canonical discoveries list. data/discovery-timeline.json stays in step because the Key Discoveries on the home page read that file.",
     "note_de": "Kanonische Fundliste. data/discovery-timeline.json bleibt auf demselben Stand, weil die Wichtigen Funde auf der Startseite diese Datei lesen."
   },
@@ -558,13 +558,18 @@
         "url": "https://www.ancestry.com/search/collections/7488/",
         "text_de": "Passagierliste der S.S. Roma, Blatt 18, Zeile 18, Ankunft 1. April 1903"
       },
-      "changeNote": "On the S.S. Roma manifest for 1 April 1903, a 17-year-old single farm labourer whose surname is only partly readable, paid his own passage, carried $20, and was going to a cousin at 312 Broadway, Newburgh, New York.",
+      "changeNote": "On the S.S. Roma manifest for 1 April 1903, a 17-year-old single farm labourer whose surname is only partly readable, paid his own passage, carried $20, and was going to a cousin at 312 Broadway, Newburgh, New York. A fresh reading of the same image on 1 December 2026 is logged as a separate find.",
       "placeIds": [
-        "ellis-island-ny"
+        "ellis-island-ny",
+        "broadway-312-newburgh-ny",
+        "naples-italy"
       ],
       "headline_de": "Die Roma-Passagierliste: ein 17 Jahre alter Landarbeiter, der zu einem Cousin kommt",
       "foundBy_de": "Stuart",
-      "changeNote_de": "Auf der Passagierliste der S.S. Roma vom 1. April 1903 bezahlte ein 17 Jahre alter lediger Landarbeiter, dessen Nachname nur teilweise lesbar ist, die Überfahrt selbst, hatte $20 bei sich und wollte zu einem Cousin unter 312 Broadway, Newburgh, New York."
+      "changeNote_de": "Auf der Passagierliste der S.S. Roma vom 1. April 1903 bezahlte ein 17 Jahre alter lediger Landarbeiter, dessen Nachname nur teilweise lesbar ist, die Überfahrt selbst, hatte $20 bei sich und wollte zu einem Cousin unter 312 Broadway, Newburgh, New York. Eine erneute Lesung desselben Bildes vom 1. Dezember 2026 ist als gesonderter Fund festgehalten.",
+      "image": "records/1903-roma-manifest-vigliotti-vincenzo-t715-334-image18-line18-highlighted.jpg",
+      "imageAlt": "S.S. Roma passenger manifest, arrived 1 April 1903, with line 18 for Vincenzo Vigliotti highlighted.",
+      "imageAlt_de": "Passagierliste der S.S. Roma, Ankunft 1. April 1903, mit hervorgehobener Zeile 18 für Vincenzo Vigliotti."
     },
     {
       "id": "find-vincenzo-birth-act-1885",
@@ -1285,6 +1290,34 @@
       "foundBy_de": "Stuart",
       "headline_de": "Weitere Männer namens Vigliotti aus Santa Maria a Vico erreichten New York 1903 und 1911, mögliche Verwandte",
       "changeNote_de": "Ein Vincenzo Vigliotti, 22 Jahre alt, aus S. Maria a Vico traf am 20. März 1903 ein, zwölf Tage vor unserem Vincenzo; ein Giovanni Vigliotti, 26 Jahre alt, aus demselben Ort traf im November 1911 ein. Kein Eintrag verknüpft einen der beiden Männer mit Vincenzo, daher bleiben sie Spuren zu Verwandten, die ihm bei der Ansiedlung geholfen haben könnten."
+    },
+    {
+      "id": "find-roma-manifest-line18-2026-12-01",
+      "personIds": [
+        "vincenzo-vigliotti"
+      ],
+      "found": "2026-12-01",
+      "headline": "A fresh reading of Vincenzo's line on the 1903 Roma manifest: he was going to a cousin at 312 Broadway, Newburgh",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "probable",
+      "source": {
+        "text": "S.S. Roma passenger manifest, NARA T715 roll 334, Ancestry image 18 of 76, line 18, arrived 1 April 1903",
+        "url": "https://www.ancestry.com/imageviewer/collections/7488/images/NYT715_334-0039?pid=4039765123",
+        "text_de": "Passagierliste der S.S. Roma, NARA T715 Rolle 334, Ancestry-Bild 18 von 76, Zeile 18, Ankunft 1. April 1903"
+      },
+      "changeNote": "Line 18 names Vigliotti, Vincenzo, aged 17, single, a countryman (farm labourer). He paid his own passage, carried about $20, and had not been in the United States before. The header gives a sailing date of 19 March 1903. The destination is read as Newburgh, New York, to a cousin, Paolo Ferraro, at 312 Broadway; the given name is uncertain, so that reading is probable. The departure port is probably Naples, but it is hard to read on this page. Last residence is still unread, so the identification with Vincenzo, born 4 July 1885, stays probable. The entry itself is confirmed.",
+      "placeIds": [
+        "ellis-island-ny",
+        "naples-italy",
+        "broadway-312-newburgh-ny"
+      ],
+      "image": "records/1903-roma-manifest-vigliotti-vincenzo-t715-334-image18-line18-highlighted.jpg",
+      "imageAlt": "S.S. Roma passenger manifest, arrived 1 April 1903, with line 18 for Vincenzo Vigliotti highlighted.",
+      "foundBy_de": "Stuart",
+      "headline_de": "Eine erneute Lesung von Vincenzos Zeile auf der Roma-Passagierliste von 1903: er wollte zu einem Cousin unter 312 Broadway, Newburgh",
+      "changeNote_de": "Zeile 18 nennt Vigliotti, Vincenzo, 17 Jahre alt, ledig, ein countryman (Landarbeiter). Er bezahlte die Überfahrt selbst, hatte etwa 20 Dollar bei sich und war noch nicht in den Vereinigten Staaten gewesen. Der Kopf gibt als Abfahrtsdatum den 19. März 1903 an. Das Reiseziel wird als Newburgh, New York, zu einem Cousin, Paolo Ferraro, unter 312 Broadway gelesen; der Vorname ist unsicher, daher ist diese Lesung wahrscheinlich. Der Abfahrtshafen ist wahrscheinlich Neapel, ist auf dieser Seite aber schwer lesbar. Der letzte Wohnort ist noch nicht gelesen, daher bleibt die Zuordnung zu Vincenzo, geboren am 4. Juli 1885, wahrscheinlich. Der Eintrag selbst ist belegt.",
+      "imageAlt_de": "Passagierliste der S.S. Roma, Ankunft 1. April 1903, mit hervorgehobener Zeile 18 für Vincenzo Vigliotti."
     }
   ]
 }
