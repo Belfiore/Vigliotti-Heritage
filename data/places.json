@@ -10,7 +10,8 @@
       "Patricia Morrisey Walsh's burial place is not yet known.",
       "Current or recent homes of living people are held back, including a 2019 residence named in the Walsh obituary.",
       "Margaret Farrell's reported burial at Saint Joseph's Cemetery, Yonkers, after her death on 5 November 1873, is not pinned. That cemetery was purchased in 1877, so the original burial place is still an open question, and the stone has not been photographed.",
-      "Later Farrell descendants named only in the compiled family letter, and the three daughters mentioned but not named in the swearing-in clipping of Justice William A. Walsh Jr., are not added to the tree or the map."
+      "Later Farrell descendants named only in the compiled family letter, and the three daughters mentioned but not named in the swearing-in clipping of Justice William A. Walsh Jr., are not added to the tree or the map.",
+      "Carmella (16 February 1923 to 11 April 2000), Madeline Crisci (1877 to 1963), Louis Crisci (to about 1955), and a plaque for Anita Vigliotti Gryniak (29 September 1943 to 19 March 2022) appear on or beside the Vigliotti monument at Holy Mount Cemetery. They are not yet linked to the tree, so they are not pinned."
     ],
     "note_de": "Ein Ortsdatensatz für die Karte von Vigliotti Heritage und für jede exportierte Karte. Lebende Personen werden nicht auf die Karte gesetzt. Punkte für Orte erhalten einen Halo; bekannte Gebäude eine Nadel. Die Koordinaten stammen von OpenStreetMap Nominatim, 26. November 2026. Für italienische Orte gilt die Ortsmitte; die genauen Häuser an der Via Rusciano und in der via Maddalena sind nicht mit einer Nadel markiert."
   },
@@ -440,6 +441,25 @@
           "factRef": "clara-hingston-walsh.death",
           "summary": "A Find a Grave entry says Clara F. Hingston Walsh died in Bronxville on 21 December 1957.",
           "summary_de": "Ein Eintrag bei Find a Grave sagt, Clara F. Hingston Walsh sei am 21. Dezember 1957 in Bronxville gestorben."
+        },
+        {
+          "id": "pe-bronxville-died-vincenza",
+          "type": "died",
+          "personIds": [
+            "vincenza-guida"
+          ],
+          "confidence": "probable",
+          "sourceIds": [
+            "findagrave-vincenza-holy-mount-274611773"
+          ],
+          "approximate": true,
+          "date": "1984",
+          "dateStart": "1984-11-14",
+          "dateEnd": "1984-11-14",
+          "datePrecision": "day",
+          "factRef": "vincenza-guida.death",
+          "summary": "Vincenza Vigliotti probably died in Bronxville on 14 November 1984, the place given on her Find a Grave memorial.",
+          "summary_de": "Vincenza Vigliotti starb wahrscheinlich am 14. November 1984 in Bronxville, dem auf ihrer Find-a-Grave-Gedenkseite genannten Ort."
         }
       ],
       "blurb": "The Westchester village where Patricia Morrisey Walsh was born.",
@@ -775,7 +795,7 @@
       "inHomeRegion": false,
       "country": "IT",
       "status": "published",
-      "blurb": "A Campanian town near Naples, and the birthplace of Vincenzo Vigliotti, confirmed by his 1885 civil birth act. His parents, Andrea Vigliotti and Mariantonia Ruotolo, married in the town hall in February 1883. Andrea was probably born on the same street, Strada Rusciano, in 1853, and Mariantonia was probably born there in 1856.",
+      "blurb": "A Campanian town near Naples, and the birthplace of Vincenzo Vigliotti, confirmed by his 1885 civil birth act. His parents, Andrea Vigliotti and Mariantonia Ruotolo, married in the town hall in February 1883. Andrea was born on the same street, Strada Rusciano, in 1853, and died in the town on 26 February 1895. A younger son, Giuseppe, was born there in 1888. Mariantonia was probably born there in 1856.",
       "events": [
         {
           "id": "pe-smav-born-vincenzo",
@@ -804,20 +824,21 @@
           "personIds": [
             "andrea-vigliotti"
           ],
-          "confidence": "probable",
+          "confidence": "confirmed",
           "sourceIds": [
-            "antenati-smv-nati-1853-act158"
+            "antenati-smv-nati-1853-act158",
+            "familysearch-smv-morti-1895-act21"
           ],
           "approximate": true,
           "date": "1853",
           "dateStart": "1853-11-30",
           "datePrecision": "day",
-          "summary": "Andrea Vigliotti was probably born here on 30 November 1853, on Strada Rusciano, and baptised the same day at Sant'Andrea Apostolo.",
+          "summary": "Andrea Vigliotti was born here on 30 November 1853, on Strada Rusciano, and baptised the same day at Sant'Andrea Apostolo.",
           "dateEnd": "1853-11-30",
           "factRef": "andrea-vigliotti.birth",
-          "note": "The 1853 act is confirmed. Linking that child to Vincenzo's father is probable: the 1883 marriage names the same parents, but the groom's stated age of 35 conflicts with 1853.",
-          "summary_de": "Andrea Vigliotti wurde wahrscheinlich am 30. November 1853 hier geboren, in der Strada Rusciano, und am selben Tag in Sant'Andrea Apostolo getauft.",
-          "note_de": "Der Akt von 1853 ist bestätigt. Die Zuordnung dieses Kindes zu Vincenzos Vater ist wahrscheinlich: die Heirat von 1883 nennt dieselben Eltern, doch das angegebene Alter des Bräutigams von 35 widerspricht 1853."
+          "note": "The 1853 act is confirmed. The 1895 death act names the same parents and his wife Mariantonia, and gives his age as 42, which supports this birth. The 1883 marriage age of 35 remains the outlier.",
+          "summary_de": "Andrea Vigliotti wurde am 30. November 1853 hier geboren, in der Strada Rusciano, und am selben Tag in Sant'Andrea Apostolo getauft.",
+          "note_de": "Der Akt von 1853 ist bestätigt. Der Sterbeakt von 1895 nennt dieselben Eltern und seine Ehefrau Mariantonia und gibt sein Alter mit 42 an, was diese Geburt stützt. Das Heiratsalter 35 von 1883 bleibt der Ausreißer."
         },
         {
           "id": "pe-smav-married-andrea-mariantonia",
@@ -880,11 +901,53 @@
           "note": "The 1856 act is confirmed. Linking that child to Vincenzo's mother is probable, because the 1883 marriage names the same parents and an age that fits.",
           "summary_de": "Mariantonia Ruotolo wurde wahrscheinlich am 28. Juni 1856 hier geboren, in der Strada Rusciano.",
           "note_de": "Der Akt von 1856 ist bestätigt. Die Zuordnung dieses Kindes zu Vincenzos Mutter ist wahrscheinlich, weil die Heirat von 1883 dieselben Eltern und ein passendes Alter nennt."
+        },
+        {
+          "id": "pe-smav-died-andrea",
+          "type": "died",
+          "personIds": [
+            "andrea-vigliotti"
+          ],
+          "confidence": "confirmed",
+          "sourceIds": [
+            "familysearch-smv-morti-1895-act21"
+          ],
+          "approximate": true,
+          "date": "1895",
+          "dateStart": "1895-02-26",
+          "dateEnd": "1895-02-26",
+          "datePrecision": "day",
+          "factRef": "andrea-vigliotti.death",
+          "summary": "Andrea Vigliotti died here at 8 in the evening on 26 February 1895, at Via Rusciano 27, aged 42.",
+          "note": "The house number and street are from the death act. The pin is the town centre, not the exact house.",
+          "summary_de": "Andrea Vigliotti starb hier am 26. Februar 1895 um 20 Uhr in der Via Rusciano 27, 42 Jahre alt.",
+          "note_de": "Hausnummer und Straße stammen aus dem Sterbeakt. Die Nadel sitzt in der Ortsmitte, nicht am genauen Haus."
+        },
+        {
+          "id": "pe-smav-born-giuseppe",
+          "type": "born",
+          "personIds": [
+            "giuseppe-vigliotti"
+          ],
+          "confidence": "confirmed",
+          "sourceIds": [
+            "familysearch-smv-nati-1888-giuseppe-act54"
+          ],
+          "approximate": true,
+          "date": "1888",
+          "dateStart": "1888-03-09",
+          "dateEnd": "1888-03-09",
+          "datePrecision": "day",
+          "factRef": "giuseppe-vigliotti.birth",
+          "summary": "Giuseppe Vigliotti, a younger brother of Vincenzo, was born here on 9 March 1888, according to a FamilySearch index of birth act 54.",
+          "note": "The act image has not yet been read. The pin is the town centre.",
+          "summary_de": "Giuseppe Vigliotti, ein jüngerer Bruder von Vincenzo, wurde hier laut einem FamilySearch-Index des Geburtsakts 54 am 9. März 1888 geboren.",
+          "note_de": "Das Aktbild ist noch nicht gelesen worden. Die Nadel sitzt in der Ortsmitte."
         }
       ],
       "name_de": "Santa Maria a Vico, Caserta, Campania, Italien",
       "historicName_de": "Santa Maria a Vico, Caserta, Campania",
-      "blurb_de": "Ein kampanischer Ort bei Naples und der Geburtsort von Vincenzo Vigliotti, bestätigt durch seinen zivilen Geburtsakt von 1885. Seine Eltern, Andrea Vigliotti und Mariantonia Ruotolo, heirateten im Februar 1883 im Rathaus. Andrea wurde wahrscheinlich 1853 in derselben Straße, der Strada Rusciano, geboren, und Mariantonia wurde wahrscheinlich 1856 dort geboren."
+      "blurb_de": "Ein kampanischer Ort nahe Neapel und der Geburtsort von Vincenzo Vigliotti, bestätigt durch seinen zivilen Geburtsakt von 1885. Seine Eltern, Andrea Vigliotti und Mariantonia Ruotolo, heirateten im Februar 1883 im Rathaus. Andrea wurde 1853 in derselben Straße, der Strada Rusciano, geboren und starb am 26. Februar 1895 im Ort. Ein jüngerer Sohn, Giuseppe, wurde dort 1888 geboren. Mariantonia wurde wahrscheinlich 1856 dort geboren."
     },
     {
       "id": "arienzo",
@@ -1984,6 +2047,122 @@
       "address_de": "312 Broadway, Newburgh, New York",
       "todayNote_de": "Nominatim setzt 312 Broadway in die City of Newburgh, Orange County, ZIP 12550. Ob das heutige Gebäude dasselbe wie 1903 ist, ist nicht bekannt. Die Passagierliste gibt dies als die Adresse an, zu der Vincenzo unterwegs war, nicht als belegten Wohnsitz.",
       "blurb_de": "Die Adresse in Newburgh auf der Roma-Passagierliste von 1903, zu der ein 17-Jähriger, wahrscheinlich Vincenzo Vigliotti, zu einem Cousin kommen wollte."
+    },
+    {
+      "id": "holy-mount-cemetery-eastchester",
+      "name": "Holy Mount Cemetery, Eastchester, New York",
+      "kind": "cemetery",
+      "precision": "building",
+      "lat": 40.9645119,
+      "lng": -73.8037104,
+      "uncertaintyMetres": 120,
+      "coordinateMethod": "Point from OpenStreetMap Nominatim, looked up on 1 December 2026.",
+      "coordinatePrecision": "building",
+      "coordinateSourceIds": [],
+      "drawAs": "pin",
+      "inHomeRegion": true,
+      "country": "US",
+      "status": "published",
+      "events": [
+        {
+          "id": "pe-holy-mount-buried-vincenzo",
+          "type": "buried",
+          "personIds": [
+            "vincenzo-vigliotti"
+          ],
+          "confidence": "probable",
+          "sourceIds": [
+            "findagrave-vincenzo-holy-mount-274611808"
+          ],
+          "approximate": false,
+          "date": "1944",
+          "dateStart": "1944-04-24",
+          "dateEnd": "1944-04-28",
+          "datePrecision": "month",
+          "factRef": "vincenzo-vigliotti.burial",
+          "summary": "Vincenzo Vigliotti is probably buried here. The family monument gives 5 July 1885 to 24 April 1944, and the memorial lists plot SEC-I-4-161/163, Row 7.",
+          "summary_de": "Vincenzo Vigliotti ist hier wahrscheinlich begraben. Der Familiengrabstein nennt den 5. Juli 1885 bis zum 24. April 1944, und die Gedenkseite nennt das Grab SEC-I-4-161/163, Reihe 7."
+        },
+        {
+          "id": "pe-holy-mount-buried-vincenza",
+          "type": "buried",
+          "personIds": [
+            "vincenza-guida"
+          ],
+          "confidence": "probable",
+          "sourceIds": [
+            "findagrave-vincenza-holy-mount-274611773"
+          ],
+          "approximate": false,
+          "date": "1984",
+          "dateStart": "1984-11-14",
+          "dateEnd": "1984-11-14",
+          "datePrecision": "day",
+          "factRef": "vincenza-guida.burial",
+          "summary": "Vincenza Vigliotti is probably buried here, on the same family monument, with dates 21 September 1899 to 14 November 1984. The memorial lists plot SEC-N-4-36/39, Row 8.",
+          "summary_de": "Vincenza Vigliotti ist hier wahrscheinlich begraben, auf demselben Familiengrabstein, mit den Daten 21. September 1899 bis 14. November 1984. Die Gedenkseite nennt das Grab SEC-N-4-36/39, Reihe 8."
+        },
+        {
+          "id": "pe-holy-mount-buried-anthony",
+          "type": "buried",
+          "personIds": [
+            "anthony-j-vigliotti"
+          ],
+          "confidence": "probable",
+          "sourceIds": [
+            "findagrave-vincenzo-holy-mount-274611808"
+          ],
+          "approximate": false,
+          "date": "2010",
+          "dateStart": "2010-01-29",
+          "dateEnd": "2010-01-29",
+          "datePrecision": "day",
+          "factRef": "anthony-j-vigliotti.burial",
+          "summary": "Anthony J. Vigliotti is probably buried here. The family monument gives 30 April 1922 to 29 January 2010.",
+          "summary_de": "Anthony J. Vigliotti ist hier wahrscheinlich begraben. Der Familiengrabstein nennt den 30. April 1922 bis zum 29. Januar 2010."
+        },
+        {
+          "id": "pe-holy-mount-buried-louise",
+          "type": "buried",
+          "personIds": [
+            "louise-vigliotti"
+          ],
+          "confidence": "probable",
+          "sourceIds": [
+            "findagrave-vincenzo-holy-mount-274611808"
+          ],
+          "approximate": false,
+          "date": "2011",
+          "dateStart": "2011-05-21",
+          "dateEnd": "2011-05-21",
+          "datePrecision": "day",
+          "factRef": "louise-vigliotti.burial",
+          "summary": "Louise Vigliotti is probably buried here. The family monument gives 20 July 1929 to 21 May 2011.",
+          "summary_de": "Louise Vigliotti ist hier wahrscheinlich begraben. Der Familiengrabstein nennt den 20. Juli 1929 bis zum 21. Mai 2011."
+        },
+        {
+          "id": "pe-holy-mount-buried-sylvia",
+          "type": "buried",
+          "personIds": [
+            "sylvia-vigliotti"
+          ],
+          "confidence": "probable",
+          "sourceIds": [
+            "findagrave-vincenzo-holy-mount-274611808"
+          ],
+          "approximate": false,
+          "date": "2016",
+          "dateStart": "2016-03-13",
+          "dateEnd": "2016-03-13",
+          "datePrecision": "day",
+          "factRef": "sylvia-vigliotti.burial",
+          "summary": "Sylvia Vigliotti is probably buried here. The family monument gives 3 March 1926 to 13 March 2016.",
+          "summary_de": "Sylvia Vigliotti ist hier wahrscheinlich begraben. Der Familiengrabstein nennt den 3. März 1926 bis 13. März 2016."
+        }
+      ],
+      "blurb": "The cemetery in Eastchester where Vincenzo and Vincenza Vigliotti are probably buried, with several of their children, under a shared monument headed VIGLIOTTI.",
+      "name_de": "Friedhof Holy Mount, Eastchester, New York",
+      "blurb_de": "Der Friedhof in Eastchester, auf dem Vincenzo und Vincenza Vigliotti wahrscheinlich begraben sind, mit mehreren ihrer Kinder, unter einem gemeinsamen Grabstein mit der Überschrift VIGLIOTTI."
     }
   ]
 }

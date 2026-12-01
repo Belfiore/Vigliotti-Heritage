@@ -2,14 +2,14 @@
   "meta": {
     "schemaVersion": 1,
     "title": "Vigliotti family",
-    "updated": "2026-11-28",
+    "updated": "2026-12-01",
     "confidenceScale": [
       "confirmed",
       "probable",
       "family tradition",
       "unverified"
     ],
-    "note": "Living people have name and relationship only. Alphonse Jr., Barbara, Susan, Renee, Dylan, Ehren, and the siblings of Alphonse Sr. who were still living in January 2011 (Andrew, Sylvia, Virginia, Angelina and Louise) are treated as living until a death record is in hand. Layout labels used by the list-view tree also live here.",
+    "note": "Living people have name and relationship only. Alphonse Jr., Barbara, Susan, Renee, Dylan, Ehren, and the siblings of Alphonse Sr. who have no death record in hand (Andrew, Virginia and Angelina) are treated as living. Sylvia and Louise, once treated as living, now have probable death dates from the family stone. Layout labels used by the list-view tree also live here.",
     "siteName": "Vigliotti",
     "directLineLabel": "Dylan's direct line",
     "kinLabel": "Related kin, relationship unproven",
@@ -69,7 +69,7 @@
       }
     ],
     "title_de": "Familie Vigliotti",
-    "note_de": "Lebende Personen haben nur Name und Verwandtschaft. Alphonse Jr., Barbara, Susan, Renee, Dylan, Ehren und die Geschwister von Alphonse Sr., die im Januar 2011 noch lebten (Andrew, Sylvia, Virginia, Angelina und Louise), gelten als lebend, bis eine Sterbeurkunde vorliegt. Auch die Beschriftungen für den Stammbaum in der Listenansicht stehen hier.",
+    "note_de": "Lebende Personen werden nur mit Namen und Verwandtschaft genannt. Alphonse Jr., Barbara, Susan, Renee, Dylan, Ehren und die Geschwister von Alphonse Sr., für die noch kein Sterbeeintrag vorliegt (Andrew, Virginia und Angelina), gelten als lebend. Sylvia und Louise, zuvor als lebend behandelt, haben jetzt wahrscheinliche Sterbedaten vom Familiengrabstein. Die Beschriftungen der Listenansicht des Stammbaums stehen ebenfalls hier.",
     "directLineLabel_de": "Dylans direkte Linie",
     "kinLabel_de": "Verwandte, Verwandtschaft nicht belegt"
   },
@@ -83,8 +83,8 @@
       "generation": 0,
       "isLiving": false,
       "isDirectLine": true,
-      "confidence": "probable",
-      "parentLinkConfidence": "probable",
+      "confidence": "confirmed",
+      "parentLinkConfidence": "confirmed",
       "parents": [],
       "children": [
         "andrea-vigliotti"
@@ -92,18 +92,19 @@
       "spouses": [
         {
           "id": "maria-rosa-carfora",
-          "confidence": "probable",
+          "confidence": "confirmed",
           "sourceIds": [
             "antenati-smv-nati-1853-act158",
-            "ancestry-caserta-smv-matrimoni-1883-act3"
+            "ancestry-caserta-smv-matrimoni-1883-act3",
+            "familysearch-smv-morti-1895-act21"
           ],
           "note": "Named as a married couple on Andrea's 1853 birth act, and again as the groom's parents, both apparently living, on the 18 February 1883 marriage.",
           "note_de": "Als Ehepaar im Geburtsakt von Andrea von 1853 genannt und erneut als Eltern des Bräutigams, beide offenbar lebend, bei der Heirat vom 18. Februar 1883."
         }
       ],
-      "disambiguator": "Probable grandfather of Vincenzo",
-      "summary": "A farmer of Strada Rusciano, Santa Maria a Vico, named in 1853 as the father of Andrea Vigliotti, and again on Andrea's 1883 marriage, when he was apparently still living.",
-      "story": "On 30 November 1853 Crescenzo Vigliotti, son of Agostino, aged 33, a farmer who could not write, registered the birth of his son Andrea at Santa Maria a Vico. He lived on Strada Rusciano with his wife Maria Rosa Carfora.[^antenati-smv-nati-1853-act158]\n\nThe 18 February 1883 marriage of Andrea Vigliotti and Mariantonia Ruotolo names the groom as the son of Crescenzo and Carfora Mariarosa, with no wording that would mark them as deceased, so both were apparently still living then.[^ancestry-caserta-smv-matrimoni-1883-act3]\n\nHe is probably Vincenzo Vigliotti's grandfather. The parent names now match on the 1853 birth and the 1883 marriage. The identification stays probable because the groom's stated age of 35 conflicts with the 1853 birth.",
+      "disambiguator": "Grandfather of Vincenzo",
+      "summary": "A farmer of Strada Rusciano, Santa Maria a Vico, named in 1853 as the father of Andrea Vigliotti, again on Andrea's 1883 marriage, and still living when Andrea died in February 1895.",
+      "story": "On 30 November 1853 Crescenzo Vigliotti, son of Agostino, aged 33, a farmer who could not write, registered the birth of his son Andrea at Santa Maria a Vico. He lived on Strada Rusciano with his wife Maria Rosa Carfora.[^antenati-smv-nati-1853-act158]\n\nThe 18 February 1883 marriage of Andrea Vigliotti and Mariantonia Ruotolo names the groom as the son of Crescenzo and Carfora Mariarosa, with no wording that would mark them as deceased, so both were apparently still living then.[^ancestry-caserta-smv-matrimoni-1883-act3]\n\nHe is probably Vincenzo Vigliotti's grandfather. The parent names now match on the 1853 birth and the 1883 marriage. Andrea's death act of 26 February 1895 again names Crescenzo as the father, still living, and gives Andrea's age as 42, which supports the 1853 birth. The identification is now confirmed. The groom's stated age of 35 on the 1883 marriage remains the outlier.[^familysearch-smv-morti-1895-act21]",
       "birth": {
         "display": "about 1820",
         "date": "1820",
@@ -147,6 +148,17 @@
           ],
           "note": "Named as a resident of the town, and apparently living, on his son Andrea's marriage act.",
           "note_de": "Genannt als Einwohner des Ortes und offenbar lebend im Heiratsakt seines Sohnes Andrea."
+        },
+        {
+          "place": "Santa Maria a Vico",
+          "placeId": "santa-maria-a-vico",
+          "years": "1895",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "familysearch-smv-morti-1895-act21"
+          ],
+          "note": "Named as still living on his son Andrea's death act of 26 February 1895.",
+          "note_de": "Auf dem Sterbeakt seines Sohnes Andrea vom 26. Februar 1895 als noch lebend genannt."
         }
       ],
       "relatedPages": [
@@ -156,9 +168,9 @@
           "title_de": "Urkunden und Forschung"
         }
       ],
-      "disambiguator_de": "Vermutlicher Großvater von Vincenzo",
-      "summary_de": "Ein Bauer aus der Strada Rusciano in Santa Maria a Vico, 1853 als Vater von Andrea Vigliotti genannt und erneut bei der Heirat von Andrea 1883, als er offenbar noch lebte.",
-      "story_de": "Am 30. November 1853 meldete Crescenzo Vigliotti, Sohn von Agostino, 33 Jahre alt, ein Bauer, der nicht schreiben konnte, die Geburt seines Sohnes Andrea in Santa Maria a Vico an. Er lebte mit seiner Ehefrau Maria Rosa Carfora in der Strada Rusciano.[^antenati-smv-nati-1853-act158]\n\nDie Heirat von Andrea Vigliotti und Mariantonia Ruotolo am 18. Februar 1883 nennt den Bräutigam als Sohn von Crescenzo und Carfora Mariarosa, ohne eine Formulierung, die sie als verstorben kennzeichnen würde, sodass beide damals offenbar noch am Leben waren.[^ancestry-caserta-smv-matrimoni-1883-act3]\n\nEr ist wahrscheinlich der Großvater von Vincenzo Vigliotti. Die Elternnamen stimmen nun bei der Geburt von 1853 und der Heirat von 1883 überein. Die Identifizierung bleibt wahrscheinlich, weil das angegebene Alter des Bräutigams von 35 der Geburt von 1853 widerspricht."
+      "disambiguator_de": "Großvater von Vincenzo",
+      "summary_de": "Ein Bauer der Strada Rusciano, Santa Maria a Vico, 1853 als Vater von Andrea Vigliotti genannt, erneut bei Andreas Heirat 1883, und noch lebend, als Andrea im Februar 1895 starb.",
+      "story_de": "Am 30. November 1853 meldete Crescenzo Vigliotti, Sohn von Agostino, 33 Jahre alt, ein Bauer, der nicht schreiben konnte, die Geburt seines Sohnes Andrea in Santa Maria a Vico an. Er lebte mit seiner Ehefrau Maria Rosa Carfora in der Strada Rusciano.[^antenati-smv-nati-1853-act158]\n\nDie Heirat von Andrea Vigliotti und Mariantonia Ruotolo am 18. Februar 1883 nennt den Bräutigam als Sohn von Crescenzo und Carfora Mariarosa, ohne eine Formulierung, die sie als verstorben kennzeichnen würde, sodass beide damals offenbar noch am Leben waren.[^ancestry-caserta-smv-matrimoni-1883-act3]\n\nEr ist wahrscheinlich der Großvater von Vincenzo Vigliotti. Die Elternnamen stimmen nun bei der Geburt von 1853 und der Heirat von 1883 überein. Die Identifizierung bleibt wahrscheinlich, weil das angegebene Alter des Bräutigams von 35 der Geburt von 1853 widerspricht. Der Sterbeakt von Andrea vom 26. Februar 1895 nennt Crescenzo erneut als Vater, noch lebend, und gibt Andreas Alter mit 42 an, was die Geburt von 1853 stützt. Die Identifizierung ist jetzt bestätigt.[^familysearch-smv-morti-1895-act21]"
     },
     {
       "id": "maria-rosa-carfora",
@@ -169,8 +181,8 @@
       "generation": 0,
       "isLiving": false,
       "isDirectLine": true,
-      "confidence": "probable",
-      "parentLinkConfidence": "probable",
+      "confidence": "confirmed",
+      "parentLinkConfidence": "confirmed",
       "parents": [],
       "children": [
         "andrea-vigliotti"
@@ -178,18 +190,19 @@
       "spouses": [
         {
           "id": "crescenzo-vigliotti",
-          "confidence": "probable",
+          "confidence": "confirmed",
           "sourceIds": [
             "antenati-smv-nati-1853-act158",
-            "ancestry-caserta-smv-matrimoni-1883-act3"
+            "ancestry-caserta-smv-matrimoni-1883-act3",
+            "familysearch-smv-morti-1895-act21"
           ],
           "note": "Named as Crescenzo's lawful wife on Andrea's 1853 birth act, and again as the groom's mother, apparently living, on the 18 February 1883 marriage.",
           "note_de": "Genannt als rechtmäßige Ehefrau von Crescenzo im Geburtsakt von Andrea von 1853 und erneut als Mutter des Bräutigams, offenbar lebend, bei der Heirat vom 18. Februar 1883."
         }
       ],
-      "disambiguator": "Probable grandmother of Vincenzo",
-      "summary": "Daughter of the late Francesco Carfora, and mother of Andrea Vigliotti, named on his 1853 birth act and again on his 1883 marriage, when she was apparently still living.",
-      "story": "Maria Rosa Carfora, daughter of the late Francesco, aged 33, was named on 30 November 1853 as the mother of Andrea Vigliotti and the wife of Crescenzo Vigliotti, a farmer of Strada Rusciano, Santa Maria a Vico.[^antenati-smv-nati-1853-act158] The 18 February 1883 marriage names her again as Carfora Mariarosa, the groom's mother, apparently still living.[^ancestry-caserta-smv-matrimoni-1883-act3] Through the probable identification of that Andrea with Vincenzo's father, she is probably Vincenzo's grandmother.",
+      "disambiguator": "Grandmother of Vincenzo",
+      "summary": "Wife of Crescenzo Vigliotti and mother of Andrea. She was named on Andrea's 1853 birth and 1883 marriage, and was already dead when Andrea died on 26 February 1895.",
+      "story": "Maria Rosa Carfora, daughter of the late Francesco, aged 33, was named on 30 November 1853 as the mother of Andrea Vigliotti and the wife of Crescenzo Vigliotti, a farmer of Strada Rusciano, Santa Maria a Vico.[^antenati-smv-nati-1853-act158] The 18 February 1883 marriage names her again as Carfora Mariarosa, the groom's mother, apparently still living.[^ancestry-caserta-smv-matrimoni-1883-act3] Through the probable identification of that Andrea with Vincenzo's father, she is probably Vincenzo's grandmother.\n\nAndrea's death act of 26 February 1895 calls her the late Maria Rosa Carfora, so she had died before that date.[^familysearch-smv-morti-1895-act21]",
       "birth": {
         "display": "about 1820",
         "date": "1820",
@@ -208,9 +221,20 @@
           "title_de": "Urkunden und Forschung"
         }
       ],
-      "disambiguator_de": "Vermutliche Großmutter von Vincenzo",
-      "summary_de": "Tochter des verstorbenen Francesco Carfora und Mutter von Andrea Vigliotti, genannt in seinem Geburtsakt von 1853 und erneut bei seiner Heirat 1883, als sie offenbar noch lebte.",
-      "story_de": "Maria Rosa Carfora, Tochter des verstorbenen Francesco, 33 Jahre alt, wurde am 30. November 1853 als Mutter von Andrea Vigliotti und als Ehefrau von Crescenzo Vigliotti genannt, einem Bauern der Strada Rusciano, Santa Maria a Vico.[^antenati-smv-nati-1853-act158] Die Heirat vom 18. Februar 1883 nennt sie erneut als Carfora Mariarosa, die Mutter des Bräutigams, offenbar noch am Leben.[^ancestry-caserta-smv-matrimoni-1883-act3] Über die wahrscheinliche Identifizierung dieses Andrea mit dem Vater von Vincenzo ist sie wahrscheinlich die Großmutter von Vincenzo."
+      "disambiguator_de": "Großmutter von Vincenzo",
+      "summary_de": "Ehefrau von Crescenzo Vigliotti und Mutter von Andrea. Sie wurde in Andreas Geburt 1853 und in der Heirat 1883 genannt und war bereits tot, als Andrea am 26. Februar 1895 starb.",
+      "story_de": "Maria Rosa Carfora, Tochter des verstorbenen Francesco, 33 Jahre alt, wurde am 30. November 1853 als Mutter von Andrea Vigliotti und als Ehefrau von Crescenzo Vigliotti genannt, einem Bauern der Strada Rusciano, Santa Maria a Vico.[^antenati-smv-nati-1853-act158] Die Heirat vom 18. Februar 1883 nennt sie erneut als Carfora Mariarosa, die Mutter des Bräutigams, offenbar noch am Leben.[^ancestry-caserta-smv-matrimoni-1883-act3] Über die wahrscheinliche Identifizierung dieses Andrea mit dem Vater von Vincenzo ist sie wahrscheinlich die Großmutter von Vincenzo. Der Sterbeakt von Andrea vom 26. Februar 1895 nennt sie die verstorbene Maria Rosa Carfora, also war sie vor diesem Datum gestorben.[^familysearch-smv-morti-1895-act21]",
+      "death": {
+        "display": "before 26 February 1895",
+        "date": "1895-02-26",
+        "dateQualifier": "before",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "familysearch-smv-morti-1895-act21"
+        ],
+        "note": "Andrea's death act of 26 February 1895 calls her the late Maria Rosa Carfora. The place and exact date of her death are not yet known.",
+        "note_de": "Andreas Sterbeakt vom 26. Februar 1895 nennt sie die verstorbene Maria Rosa Carfora. Ort und genaues Datum ihres Todes sind noch nicht bekannt."
+      }
     },
     {
       "id": "raffaele-vigliotti",
@@ -494,13 +518,14 @@
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
-      "parentLinkConfidence": "probable",
+      "parentLinkConfidence": "confirmed",
       "parents": [
         "crescenzo-vigliotti",
         "maria-rosa-carfora"
       ],
       "children": [
-        "vincenzo-vigliotti"
+        "vincenzo-vigliotti",
+        "giuseppe-vigliotti"
       ],
       "spouses": [
         {
@@ -519,22 +544,23 @@
           "note_de": "Ziviler Heiratsakt 3. Das Jahr 1883 und der Monat Februar sind klar. Der Tag wird als der 18. gelesen; das Wort Diciotto ist unsicher, daher ist der Tag markiert. Das Paar wird auch in Vincenzos Geburtsakt von 1885 genannt."
         }
       ],
-      "disambiguator": "Vincenzo's father",
-      "summary": "A farm worker of Santa Maria a Vico who married Mariantonia Ruotolo there in February 1883 and registered the birth of their son Vincenzo in 1885. He was probably born in the same town on 30 November 1853.",
-      "story": "On 18 February 1883, a date whose day is a careful reading, Andrea Vigliotti, a 35-year-old farm worker born and living in Santa Maria a Vico, married Mariantonia Ruotolo in the town hall. The act names his parents as Crescenzo and Carfora Mariarosa, both apparently still living.[^ancestry-caserta-smv-matrimoni-1883-act3]\n\nOn 5 July 1885 Andrea, then given as 32, registered the birth of his son Vincenzo, born the night before to Mariantonia, at Via Rusciano 23.[^ancestry-caserta-smv-nati-1885-act131]\n\nHe is probably the Andrea Vigliotti born on 30 November 1853 on the same street, Strada Rusciano, the son of Crescenzo Vigliotti and Maria Rosa Carfora, and baptised that day at Sant'Andrea Apostolo. That is the only Andrea Vigliotti in the town's 1852 and 1853 birth registers, and the 1883 marriage names the same parents. The stated age of 35 on the marriage would imply a birth about 1848, which conflicts with the 1853 act and with his being 32 in July 1885. Age on a marriage act can be loose; the 1853 act and the 1885 age agree with each other. The identification stays probable until births around 1848 are checked and his death is found.[^antenati-smv-nati-1853-act158]",
+      "disambiguator": "Father of Vincenzo",
+      "summary": "A farm worker of Santa Maria a Vico who married Mariantonia Ruotolo there in February 1883 and registered the birth of their son Vincenzo in 1885. He was born in the same town on 30 November 1853 and died there on 26 February 1895, aged 42.",
+      "story": "On 18 February 1883, a date whose day is a careful reading, Andrea Vigliotti, a 35-year-old farm worker born and living in Santa Maria a Vico, married Mariantonia Ruotolo in the town hall. The act names his parents as Crescenzo and Carfora Mariarosa, both apparently still living.[^ancestry-caserta-smv-matrimoni-1883-act3][^familysearch-smv-matrimoni-1883-index]\n\nOn 5 July 1885 Andrea, then given as 32, registered the birth of his son Vincenzo, born the night before to Mariantonia, at Via Rusciano 23.[^ancestry-caserta-smv-nati-1885-act131][^familysearch-smv-nati-1885-vincenzo-index] A FamilySearch index of birth act 54 records a younger son, Giuseppe, born in the same town on 9 March 1888.[^familysearch-smv-nati-1888-giuseppe-act54]\n\nHe is the Andrea Vigliotti born on 30 November 1853 on the same street, Strada Rusciano, the son of Crescenzo Vigliotti and Maria Rosa Carfora, and baptised that day at Sant'Andrea Apostolo. That is the only Andrea Vigliotti in the town's 1852 and 1853 birth registers, and the 1883 marriage names the same parents.[^antenati-smv-nati-1853-act158]\n\nThe identification is confirmed by his civil death act. Andrea Vigliotti died at 8 in the evening on 26 February 1895, at Via Rusciano 27, Santa Maria a Vico, act 21. He was 42, a farm worker, and a resident of the town. The act names him as the son of Crescenzo, still living, and the late Maria Rosa Carfora, and as the husband of Ruotolo Mariantonia. Witnesses were Stefano Vigliotti, about 44, and Vincenzo De Lucia, about 44.[^familysearch-smv-morti-1895-act21] Age 42 in February 1895 supports the 1853 birth. The stated age of 35 on the 1883 marriage, which would imply a birth about 1848, is the remaining outlier.",
       "birth": {
-        "display": "30 November 1853, Santa Maria a Vico (probable)",
+        "display": "30 November 1853, Santa Maria a Vico",
         "date": "1853-11-30",
         "dateQualifier": "exact",
         "place": "Strada Rusciano, Santa Maria a Vico, Caserta",
         "placeId": "santa-maria-a-vico",
-        "confidence": "probable",
+        "confidence": "confirmed",
         "sourceIds": [
           "antenati-smv-nati-1853-act158",
-          "ancestry-caserta-smv-nati-1885-act131"
+          "ancestry-caserta-smv-nati-1885-act131",
+          "familysearch-smv-morti-1895-act21"
         ],
-        "note": "The 1853 birth act is a confirmed record of an Andrea Vigliotti of Strada Rusciano. Linking that child to Vincenzo's father is probable: he is the only Andrea Vigliotti born in the town in 1852 or 1853, the street matches, and the 1883 marriage names the same parents, Crescenzo and Maria Rosa Carfora. Against that, the groom was given as 35, which would imply a birth about 1848 and conflicts with this date and with his age of 32 in July 1885.",
-        "note_de": "Der Geburtsakt von 1853 ist ein bestätigter Beleg für einen Andrea Vigliotti der Strada Rusciano. Die Verknüpfung dieses Kindes mit dem Vater von Vincenzo ist wahrscheinlich: er ist der einzige Andrea Vigliotti, der 1852 oder 1853 im Ort geboren wurde, die Straße stimmt überein, und die Heirat von 1883 nennt dieselben Eltern, Crescenzo und Maria Rosa Carfora. Dem steht entgegen, dass der Bräutigam mit 35 angegeben wurde, was eine Geburt etwa 1848 nahelegen würde und diesem Datum widerspricht sowie seinem Alter von 32 Jahren im Juli 1885."
+        "note": "The 1853 birth act is a confirmed record of an Andrea Vigliotti of Strada Rusciano. Linking that child to Vincenzo's father is now confirmed: the 1883 marriage and the 1895 death act name the same parents, the death act names his wife as Mariantonia Ruotolo, and age 42 in February 1895 supports 1853. The groom's stated age of 35 on the 1883 marriage, which would imply a birth about 1848, is the remaining outlier.",
+        "note_de": "Der Geburtsakt von 1853 ist ein bestätigter Beleg für einen Andrea Vigliotti der Strada Rusciano. Die Verknüpfung dieses Kindes mit dem Vater von Vincenzo ist jetzt bestätigt: die Heirat von 1883 und der Sterbeakt von 1895 nennen dieselben Eltern, der Sterbeakt nennt seine Ehefrau als Mariantonia Ruotolo, und das Alter 42 im Februar 1895 stützt 1853. Das angegebene Alter des Bräutigams von 35 Jahren bei der Heirat von 1883, das eine Geburt etwa 1848 nahelegen würde, bleibt der Ausreißer."
       },
       "occupations": [
         {
@@ -578,6 +604,17 @@
           "sourceIds": [
             "ancestry-caserta-smv-nati-1885-act131"
           ]
+        },
+        {
+          "place": "Via Rusciano 27, Santa Maria a Vico",
+          "placeId": "santa-maria-a-vico",
+          "years": "1895",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "familysearch-smv-morti-1895-act21"
+          ],
+          "note": "The street name is a careful reading. He died at this address.",
+          "note_de": "Der Straßenname ist eine sorgfältige Lesung. Er starb unter dieser Anschrift."
         }
       ],
       "media": [
@@ -630,20 +667,24 @@
           "sourceId": "ancestry-caserta-smv-matrimoni-1883-act3",
           "caption_de": "Die volle linke Seite des Registers, Akt 3, mit hervorgehobener Heirat von Andrea Vigliotti und Mariantonia Ruotolo. Akt 4, auf der gegenüberliegenden Seite, ist ein anderes Paar.",
           "alt_de": "Hervorgehobene Doppelseite des Heiratsregisters von Santa Maria a Vico von 1883, mit Akt 3 links."
+        },
+        {
+          "type": "document",
+          "file": "records/1895-death-vigliotti-andrea-santa-maria-a-vico-act21-highlighted.jpg",
+          "thumb": "records/1895-death-vigliotti-andrea-santa-maria-a-vico-act21-zoom.jpg",
+          "caption": "Civil death act 21, Santa Maria a Vico, 26 February 1895, left entry, with Andrea Vigliotti highlighted.",
+          "alt": "Highlighted page of the 1895 Santa Maria a Vico death register, image 9 of 51, left entry, act 21, Andrea Vigliotti.",
+          "sourceId": "familysearch-smv-morti-1895-act21",
+          "caption_de": "Ziviler Sterbeakt 21, Santa Maria a Vico, 26. Februar 1895, linker Eintrag, mit hervorgehobenem Andrea Vigliotti.",
+          "alt_de": "Hervorgehobene Seite des Sterberegisters von Santa Maria a Vico von 1895, Bild 9 von 51, linker Eintrag, Akt 21, Andrea Vigliotti."
         }
       ],
       "openQuestions": [
         {
-          "question": "Does a Santa Maria a Vico birth around 1848 record another Andrea Vigliotti, son of Crescenzo and Maria Rosa Carfora?",
-          "record": "Santa Maria a Vico birth registers, about 1847 to 1851, on Antenati (to 1865) or Ancestry collection 1893.",
-          "question_de": "Verzeichnet eine Geburt in Santa Maria a Vico um 1848 einen weiteren Andrea Vigliotti, Sohn von Crescenzo und Maria Rosa Carfora?",
-          "record_de": "Geburtsregister von Santa Maria a Vico, etwa 1847 bis 1851, auf Antenati (bis 1865) oder in der Ancestry-Sammlung 1893."
-        },
-        {
-          "question": "When and where did Andrea die, and what age and parents does that act give?",
-          "record": "Santa Maria a Vico death registers, 1885 to 1903, Ancestry collection 1893, Atti di Morte.",
-          "question_de": "Wann und wo starb Andrea, und welches Alter und welche Eltern nennt dieser Akt?",
-          "record_de": "Sterberegister von Santa Maria a Vico, 1885 bis 1903, Ancestry-Sammlung 1893, Atti di Morte."
+          "question": "The 1895 death age of 42 rules out an 1848 birth. A leftover check of Santa Maria a Vico births around 1848 is low priority.",
+          "record": "Santa Maria a Vico birth registers, about 1847 to 1851, on Antenati (to 1865).",
+          "question_de": "Das Sterbealter 42 im Jahr 1895 schließt eine Geburt 1848 aus. Eine restliche Prüfung der Geburten in Santa Maria a Vico um 1848 hat geringe Priorität.",
+          "record_de": "Geburtsregister von Santa Maria a Vico, etwa 1847 bis 1851, auf Antenati (bis 1865)."
         }
       ],
       "relatedPages": [
@@ -658,9 +699,23 @@
           "title_de": "Entdeckungen"
         }
       ],
-      "disambiguator_de": "Vincenzos Vater",
-      "summary_de": "Ein Landarbeiter aus Santa Maria a Vico, der dort im Februar 1883 Mariantonia Ruotolo heiratete und 1885 die Geburt ihres Sohnes Vincenzo eintrug. Er wurde wahrscheinlich am 30. November 1853 in demselben Ort geboren.",
-      "story_de": "Am 18. Februar 1883, ein Datum, dessen Tag eine sorgfältige Lesung ist, heiratete Andrea Vigliotti, ein 35-jähriger Landarbeiter, geboren und wohnhaft in Santa Maria a Vico, Mariantonia Ruotolo im Rathaus. Der Akt nennt als seine Eltern Crescenzo und Carfora Mariarosa, beide offenbar noch am Leben.[^ancestry-caserta-smv-matrimoni-1883-act3]\n\nAm 5. Juli 1885 meldete Andrea, damals mit 32 angegeben, die Geburt seines Sohnes Vincenzo an, der in der Nacht zuvor von Mariantonia geboren worden war, in der Via Rusciano 23.[^ancestry-caserta-smv-nati-1885-act131]\n\nEr ist wahrscheinlich jener Andrea Vigliotti, der am 30. November 1853 in derselben Straße, Strada Rusciano, geboren wurde, Sohn von Crescenzo Vigliotti und Maria Rosa Carfora, und an jenem Tag in Sant'Andrea Apostolo getauft wurde. Das ist der einzige Andrea Vigliotti in den Geburtsregistern des Ortes von 1852 und 1853, und die Heirat von 1883 nennt dieselben Eltern. Das bei der Heirat angegebene Alter von 35 würde eine Geburt etwa 1848 nahelegen, was dem Akt von 1853 widerspricht und auch dem Umstand, dass er im Juli 1885 32 Jahre alt war. Das Alter in einem Heiratsakt kann ungenau sein; der Akt von 1853 und das Alter von 1885 stimmen miteinander überein. Die Identifizierung bleibt wahrscheinlich, bis die Geburten um 1848 geprüft sind und sein Tod gefunden ist.[^antenati-smv-nati-1853-act158]"
+      "disambiguator_de": "Vater von Vincenzo",
+      "summary_de": "Ein Landarbeiter aus Santa Maria a Vico, der dort im Februar 1883 Mariantonia Ruotolo heiratete und 1885 die Geburt ihres Sohnes Vincenzo eintragen ließ. Er wurde am 30. November 1853 im selben Ort geboren und starb dort am 26. Februar 1895 im Alter von 42 Jahren.",
+      "story_de": "Am 18. Februar 1883, ein Datum, dessen Tag eine sorgfältige Lesung ist, heiratete Andrea Vigliotti, ein 35-jähriger Landarbeiter, geboren und wohnhaft in Santa Maria a Vico, Mariantonia Ruotolo im Rathaus. Der Akt nennt seine Eltern als Crescenzo und Carfora Mariarosa, beide offenbar noch am Leben.[^ancestry-caserta-smv-matrimoni-1883-act3][^familysearch-smv-matrimoni-1883-index]\n\nAm 5. Juli 1885 ließ Andrea, damals mit 32 angegeben, die Geburt seines Sohnes Vincenzo eintragen, der in der Nacht zuvor von Mariantonia in der Via Rusciano 23 geboren worden war.[^ancestry-caserta-smv-nati-1885-act131][^familysearch-smv-nati-1885-vincenzo-index] Ein FamilySearch-Index des Geburtsakts 54 verzeichnet einen jüngeren Sohn, Giuseppe, geboren am 9. März 1888 im selben Ort.[^familysearch-smv-nati-1888-giuseppe-act54]\n\nEr ist der Andrea Vigliotti, der am 30. November 1853 in derselben Straße, der Strada Rusciano, als Sohn von Crescenzo Vigliotti und Maria Rosa Carfora geboren und am selben Tag in Sant'Andrea Apostolo getauft wurde. Das ist der einzige Andrea Vigliotti in den Geburtsregistern des Ortes von 1852 und 1853, und die Heirat von 1883 nennt dieselben Eltern.[^antenati-smv-nati-1853-act158]\n\nDie Identifizierung wird durch seinen zivilen Sterbeakt bestätigt. Andrea Vigliotti starb am 26. Februar 1895 um 20 Uhr in der Via Rusciano 27, Santa Maria a Vico, Akt 21. Er war 42 Jahre alt, Landarbeiter und Einwohner des Ortes. Der Akt nennt ihn als Sohn des noch lebenden Crescenzo und der verstorbenen Maria Rosa Carfora, und als Ehemann von Ruotolo Mariantonia. Zeugen waren Stefano Vigliotti, etwa 44, und Vincenzo De Lucia, etwa 44.[^familysearch-smv-morti-1895-act21] Das Alter 42 im Februar 1895 stützt die Geburt von 1853. Das angegebene Alter 35 bei der Heirat von 1883, das eine Geburt etwa 1848 nahelegen würde, bleibt der Ausreißer.",
+      "death": {
+        "date": "1895-02-26",
+        "display": "26 February 1895",
+        "dateQualifier": "exact",
+        "place": "Via Rusciano 27, Santa Maria a Vico, Caserta, Italy",
+        "placeId": "santa-maria-a-vico",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "familysearch-smv-morti-1895-act21"
+        ],
+        "note": "Died at 8 in the evening, aged 42, a farm worker and resident of the town. Act 21. The street name Rusciano is a careful reading. His father Crescenzo was still living; his mother Maria Rosa Carfora was already dead. The act names his wife as Ruotolo Mariantonia.",
+        "place_de": "Via Rusciano 27, Santa Maria a Vico, Caserta, Italien",
+        "note_de": "Gestorben um 20 Uhr, 42 Jahre alt, Landarbeiter und Einwohner des Ortes. Akt 21. Der Straßenname Rusciano ist eine sorgfältige Lesung. Sein Vater Crescenzo lebte noch; seine Mutter Maria Rosa Carfora war bereits tot. Der Akt nennt seine Ehefrau als Ruotolo Mariantonia."
+      }
     },
     {
       "id": "mariantonia-ruotolo",
@@ -678,7 +733,8 @@
         "angela-vigliotti"
       ],
       "children": [
-        "vincenzo-vigliotti"
+        "vincenzo-vigliotti",
+        "giuseppe-vigliotti"
       ],
       "spouses": [
         {
@@ -746,16 +802,10 @@
       ],
       "openQuestions": [
         {
-          "question": "Where and when did the later marriage to an Alfonso P., noted in the margin of the 1856 birth, take place?",
+          "question": "Where and when did the later marriage to an Alfonso P., noted in the margin of the 1856 birth, take place? Andrea's 1895 death now makes a December 1896 remarriage of the widow more plausible. 1896 act 40 and 1876 act 40 are not that couple.",
           "record": "Not act 40 of 1896 or of 1876 at Santa Maria a Vico. Search later marriage registers there and nearby for a widow Mariantonia or Maria Antonia Ruotolo, or Vigliotti, after Andrea's death.",
-          "question_de": "Wo und wann fand die spätere Heirat mit einem Alfonso P. statt, die am Rand der Geburt von 1856 vermerkt ist?",
+          "question_de": "Wo und wann fand die spätere Heirat mit einem Alfonso P. statt, die am Rand der Geburt von 1856 vermerkt ist? Andreas Tod 1895 macht eine Wiederverheiratung der Witwe im Dezember 1896 plausibler. Akt 40 von 1896 und Akt 40 von 1876 sind nicht dieses Paar.",
           "record_de": "Nicht Akt 40 von 1896 oder von 1876 in Santa Maria a Vico. Spätere Heiratsregister dort und in der Nähe nach einer Witwe Mariantonia oder Maria Antonia Ruotolo, oder Vigliotti, nach dem Tod von Andrea durchsuchen."
-        },
-        {
-          "question": "Does Andrea's death act name Mariantonia as his widow?",
-          "record": "Santa Maria a Vico death registers, 1885 to 1903, Ancestry collection 1893.",
-          "question_de": "Nennt der Sterbeakt von Andrea Mariantonia als seine Witwe?",
-          "record_de": "Sterberegister von Santa Maria a Vico, 1885 bis 1903, Ancestry-Sammlung 1893."
         }
       ],
       "relatedPages": [
@@ -2124,8 +2174,8 @@
           "note_de": "Die in Klammern gesetzte Schreibweise im Index seiner Musterungskarte aus dem Ersten Weltkrieg."
         }
       ],
-      "summary": "Born 4 July 1885 at Santa Maria a Vico, he probably arrived at New York on the Roma in 1903, raised a large family with Vincenza Guida at 44 Brambach Avenue, Eastchester, and died at Grasslands Hospital, Mount Pleasant, on 24 April 1944.",
-      "story": "Vincenzo Vigliotti, usually called Vincent in American records, was born at 11 at night on 4 July 1885 at Santa Maria a Vico, in the province of Caserta, Italy. His father, Andrea Vigliotti, a 32-year-old farm worker, registered the birth the next morning at the town hall. The act names his mother as Mariantonia Ruotolo, and gives the family's house as Via Rusciano 23, a careful reading of the street name.[^ancestry-caserta-smv-nati-1885-act131]\n\nHis parents had married at the town hall of Santa Maria a Vico on 18 February 1883, a date whose day is a careful reading.[^ancestry-caserta-smv-matrimoni-1883-act3]\n\nOn 1 April 1903 a 17-year-old named Vigliotti, Vincenzo, a single countryman (farm labourer), arrived at New York on the ship Roma. The manifest, line 18, says he had paid his own passage, carried about $20, had not been in the United States before, and was going to a cousin, read as Paolo Ferraro, at 312 Broadway, Newburgh. The given name is an uncertain reading. The header gives a sailing date of 19 March 1903, and the departure port is probably Naples, though it is hard to read on this page. Last residence is still unread, so the match to this Vincenzo is probable.[^ancestry-roma-manifest-1903]\n\nBy January 1920 Vincent and Vincenza were living on Scarsdale Avenue in Eastchester. The census says he had filed first papers and was not yet a citizen.[^ancestry-census-1920-vigliotte] The June 1925 New York State census finds the family at 44 Brambach Avenue and marks him a citizen, with a note reading 1923 White Plains. Sons Vincent, Alfonso, Andrew and Anthony, and daughter Madeline, were in the household.[^ancestry-nys-census-1925-vigliotti] The 1930 and 1940 censuses also list him as naturalized.[^ancestry-census-1930-vigliotti][^ancestry-census-1940-vigliotti]\n\nThe Westchester County naturalization index lists a 1916 declaration for Vincenzo Viglietto and a 1922 petition for Vincenzo Vigletti, also called Viglotti. Together with the census trail, this is a probable match, with citizenship granted in 1922 or 1923, after Alphonse Sr. was born in March 1921. The petition itself has not yet been read. A later 1928 declaration and 1930 petition in the same index belong to a different Vincenzo Vigliotti, born in 1892 at Bonito.[^westchester-naturalization-vigletti][^westchester-naturalization-vigliotti]\n\nVincent and Vincenza raised their children at 44 Brambach Avenue in Eastchester. Vincent J. Vigliotti of that address died at Grasslands Hospital, Mount Pleasant, on 24 April 1944, after a long illness. The New York State death index records the death under the spelling VIGHIOTTO, certificate 26490. He was survived by Vincenza Guida Vigliotti, four sons then in the armed forces, and five daughters. Funeral services were held at Immaculate Heart of Mary on 28 April 1944.[^nys-death-index-1944-vigliotti][^scarsdale-inquirer-1944-04-28]\n\nHis World War I draft registration for 1917 to 1918 lists him on Scarsdale Avenue, born 5 July 1885, with a relative named Vicenza Vigliotti, which suggests that he and Vincenza were already married by then.[^ancestry-wwi-draft-vincenzo-vigliotti-1917-18] In 1942 he registered again, in the draft of men born between 1877 and 1897. The index gives his birth as 7 July 1885 and his birthplace as Buffalo, Italy, which looks like an indexing error; the Italian civil act above, which gives 4 July, still decides the date.[^ancestry-wwii-draft-vincenzo-vigliotti-1942]",
+      "summary": "Born 4 July 1885 at Santa Maria a Vico, he probably arrived at New York on the Roma in 1903, raised a large family with Vincenza Guida at 44 Brambach Avenue, Eastchester, died at Grasslands Hospital, Mount Pleasant, on 24 April 1944, and is probably buried at Holy Mount Cemetery, Eastchester.",
+      "story": "Vincenzo Vigliotti, usually called Vincent in American records, was born at 11 at night on 4 July 1885 at Santa Maria a Vico, in the province of Caserta, Italy. His father, Andrea Vigliotti, a 32-year-old farm worker, registered the birth the next morning at the town hall. The act names his mother as Mariantonia Ruotolo, and gives the family's house as Via Rusciano 23, a careful reading of the street name.[^ancestry-caserta-smv-nati-1885-act131]\n\nHis parents had married at the town hall of Santa Maria a Vico on 18 February 1883, a date whose day is a careful reading.[^ancestry-caserta-smv-matrimoni-1883-act3]\n\nAndrea died in Santa Maria a Vico on 26 February 1895, when Vincenzo was nine, about eight years before the 1903 voyage.[^familysearch-smv-morti-1895-act21] A younger brother, Giuseppe, was born in the same town on 9 March 1888.[^familysearch-smv-nati-1888-giuseppe-act54]\n\nOn 1 April 1903 a 17-year-old named Vigliotti, Vincenzo, a single countryman (farm labourer), arrived at New York on the ship Roma. The manifest, line 18, says he had paid his own passage, carried about $20, had not been in the United States before, and was going to a cousin, read as Paolo Ferraro, at 312 Broadway, Newburgh. The given name is an uncertain reading. The header gives a sailing date of 19 March 1903, and the departure port is probably Naples, though it is hard to read on this page. Last residence is still unread, so the match to this Vincenzo is probable.[^ancestry-roma-manifest-1903]\n\nBy January 1920 Vincent and Vincenza were living on Scarsdale Avenue in Eastchester. The census says he had filed first papers and was not yet a citizen.[^ancestry-census-1920-vigliotte][^familysearch-census-1920-vincent-vigliotte] The June 1925 New York State census finds the family at 44 Brambach Avenue and marks him a citizen, with a note reading 1923 White Plains. Sons Vincent, Alfonso, Andrew and Anthony, and daughter Madeline, were in the household.[^ancestry-nys-census-1925-vigliotti] The 1930 and 1940 censuses also list him as naturalized.[^ancestry-census-1930-vigliotti][^ancestry-census-1940-vigliotti]\n\nThe Westchester County naturalization index lists a 1916 declaration for Vincenzo Viglietto and a 1922 petition for Vincenzo Vigletti, also called Viglotti. Together with the census trail, this is a probable match, with citizenship granted in 1922 or 1923, after Alphonse Sr. was born in March 1921. The petition itself has not yet been read. A later 1928 declaration and 1930 petition in the same index belong to a different Vincenzo Vigliotti, born in 1892 at Bonito.[^westchester-naturalization-vigletti][^westchester-naturalization-vigliotti]\n\nVincent and Vincenza raised their children at 44 Brambach Avenue in Eastchester. Vincent J. Vigliotti of that address died at Grasslands Hospital, Mount Pleasant, on 24 April 1944, after a long illness. The New York State death index records the death under the spelling VIGHIOTTO, certificate 26490. He was survived by Vincenza Guida Vigliotti, four sons then in the armed forces, and five daughters. Funeral services were held at Immaculate Heart of Mary on 28 April 1944.[^nys-death-index-1944-vigliotti][^scarsdale-inquirer-1944-04-28] He is probably buried at Holy Mount Cemetery in Eastchester, not at Gate of Heaven. A photograph of the family monument headed VIGLIOTTI shows his panel, dated 5 July 1885 to 24 April 1944. The Find a Grave memorial gives plot SEC-I-4-161/163, Row 7, and marks him as a veteran. The birth day 5 July on the stone is already treated as secondary to the civil act of 4 July 1885.[^findagrave-vincenzo-holy-mount-274611808]\n\nHis World War I draft registration for 1917 to 1918 lists him on Scarsdale Avenue, born 5 July 1885, with a relative named Vicenza Vigliotti, which suggests that he and Vincenza were already married by then.[^ancestry-wwi-draft-vincenzo-vigliotti-1917-18] In 1942 he registered again, in the draft of men born between 1877 and 1897. The index gives his birth as 7 July 1885 and his birthplace as Buffalo, Italy, which looks like an indexing error; the Italian civil act above, which gives 4 July, still decides the date.[^ancestry-wwii-draft-vincenzo-vigliotti-1942]",
       "birth": {
         "date": "1885-07-04",
         "display": "4 July 1885, Santa Maria a Vico, Caserta",
@@ -2331,11 +2381,99 @@
           "sourceId": "ancestry-roma-manifest-1903",
           "caption_de": "Passagierliste der S.S. Roma, NARA T715 Rolle 334, Ancestry-Bild 18 von 76, Ankunft 1. April 1903, mit hervorgehobener Zeile 18 für Vincenzo Vigliotti.",
           "alt_de": "Hervorgehobene Seite der Roma-Passagierliste vom 1. April 1903, Zeile 18, Vigliotti, Vincenzo."
+        },
+        {
+          "type": "document",
+          "file": "records/holy-mount-vigliotti-monument-vincenzo-vincenza-highlighted.jpg",
+          "thumb": "records/holy-mount-vigliotti-monument-vincenzo-vincenza-zoom.jpg",
+          "caption": "Family monument headed VIGLIOTTI at Holy Mount Cemetery, Eastchester, with the panels for Vincenzo and Vincenza highlighted.",
+          "alt": "Photograph of the Vigliotti family monument at Holy Mount Cemetery, with Vincenzo's and Vincenza's inscribed panels highlighted.",
+          "sourceId": "findagrave-vincenzo-holy-mount-274611808",
+          "caption_de": "Familiengrabstein mit der Überschrift VIGLIOTTI auf dem Holy Mount Cemetery, Eastchester, mit hervorgehobenen Tafeln für Vincenzo und Vincenza.",
+          "alt_de": "Fotografie des Vigliotti-Familiengrabsteins auf dem Holy Mount Cemetery, mit hervorgehobenen Inschriftentafeln für Vincenzo und Vincenza."
         }
       ],
       "disambiguator_de": "Vater von Alphonse Sr., auch Vincent genannt",
-      "summary_de": "Geboren am 4. Juli 1885 in Santa Maria a Vico, kam er 1903 mit der Roma in New York an, zog mit Vincenza Guida in der 44 Brambach Avenue, Eastchester, eine große Familie auf und starb am 24. April 1944 im Grasslands Hospital, Mount Pleasant.",
-      "story_de": "Vincenzo Vigliotti, in amerikanischen Akten gewöhnlich Vincent genannt, wurde am 4. Juli 1885 um 11 Uhr nachts in Santa Maria a Vico, in der Provinz Caserta, Italien, geboren. Sein Vater, Andrea Vigliotti, ein 32-jähriger Landarbeiter, meldete die Geburt am nächsten Morgen im Rathaus an. Der Akt nennt als seine Mutter Mariantonia Ruotolo und gibt das Haus der Familie als Via Rusciano 23 an, eine sorgfältige Lesung des Straßennamens.[^ancestry-caserta-smv-nati-1885-act131]\n\nSeine Eltern hatten am 18. Februar 1883 im Rathaus von Santa Maria a Vico geheiratet, ein Datum, dessen Tag eine sorgfältige Lesung ist.[^ancestry-caserta-smv-matrimoni-1883-act3]\n\nAm 1. April 1903 traf ein 17-Jähriger namens Vigliotti, Vincenzo, ein lediger countryman (Landarbeiter), auf dem Schiff Roma in New York ein. Die Passagierliste, Zeile 18, sagt, er habe die Überfahrt selbst bezahlt, etwa 20 Dollar bei sich gehabt, sei noch nicht in den Vereinigten Staaten gewesen und habe zu einem Cousin, gelesen als Paolo Ferraro, unter 312 Broadway, Newburgh, gewollt. Der Vorname ist eine unsichere Lesung. Der Kopf gibt als Abfahrtsdatum den 19. März 1903 an, und der Abfahrtshafen ist wahrscheinlich Neapel, ist auf dieser Seite aber schwer lesbar. Der letzte Wohnort ist noch nicht gelesen, daher ist die Zuordnung zu diesem Vincenzo wahrscheinlich.[^ancestry-roma-manifest-1903]\n\nIm Januar 1920 lebten Vincent und Vincenza in der Scarsdale Avenue in Eastchester. Die Volkszählung sagt, er habe die ersten Papiere eingereicht und sei noch kein Bürger gewesen.[^ancestry-census-1920-vigliotte] Die Volkszählung des Staates New York vom Juni 1925 findet die Familie in der 44 Brambach Avenue und vermerkt ihn als Bürger, mit einer Notiz, die „1923 White Plains“ lautet. Die Söhne Vincent, Alfonso, Andrew und Anthony und die Tochter Madeline gehörten zum Haushalt.[^ancestry-nys-census-1925-vigliotti] Auch die Volkszählungen von 1930 und 1940 führen ihn als eingebürgert auf.[^ancestry-census-1930-vigliotti][^ancestry-census-1940-vigliotti]\n\nDer Einbürgerungsindex von Westchester County führt eine Erklärung von 1916 für Vincenzo Viglietto und einen Antrag von 1922 für Vincenzo Vigletti, auch Viglotti genannt. Zusammen mit der Spur der Volkszählungen ist dies eine wahrscheinliche Zuordnung, wobei die Staatsbürgerschaft 1922 oder 1923 verliehen wurde, nachdem Alphonse Sr. im März 1921 geboren worden war. Der Antrag selbst ist noch nicht gelesen worden. Eine spätere Erklärung von 1928 und ein Antrag von 1930 im selben Index gehören zu einem anderen Vincenzo Vigliotti, geboren 1892 in Bonito.[^westchester-naturalization-vigletti][^westchester-naturalization-vigliotti]\n\nVincent und Vincenza zogen ihre Kinder in der 44 Brambach Avenue in Eastchester groß. Vincent J. Vigliotti von dieser Adresse starb am 24. April 1944 nach langer Krankheit im Grasslands Hospital, Mount Pleasant. Der Sterbeindex des Staates New York verzeichnet den Tod unter der Schreibweise VIGHIOTTO, Urkunde 26490. Überlebt wurde er von Vincenza Guida Vigliotti, vier Söhnen, die damals bei den Streitkräften waren, und fünf Töchtern. Die Trauerfeier fand am 28. April 1944 in Immaculate Heart of Mary statt.[^nys-death-index-1944-vigliotti][^scarsdale-inquirer-1944-04-28]\n\nSeine Wehrpflichtregistrierung zum Ersten Weltkrieg für 1917 bis 1918 führt ihn in der Scarsdale Avenue, geboren am 5. Juli 1885, mit einer Verwandten namens Vicenza Vigliotti, was darauf hindeutet, dass er und Vincenza damals bereits verheiratet waren.[^ancestry-wwi-draft-vincenzo-vigliotti-1917-18] 1942 ließ er sich erneut registrieren, bei der Musterung der Männer, die zwischen 1877 und 1897 geboren wurden. Der Index gibt seine Geburt als 7. Juli 1885 und seinen Geburtsort als Buffalo, Italien, an, was wie ein Indexierungsfehler aussieht; der italienische Zivilstandsakt oben, der den 4. Juli angibt, entscheidet das Datum weiterhin.[^ancestry-wwii-draft-vincenzo-vigliotti-1942]"
+      "summary_de": "Geboren am 4. Juli 1885 in Santa Maria a Vico, kam er wahrscheinlich 1903 mit der Roma nach New York, gründete mit Vincenza Guida eine große Familie in der 44 Brambach Avenue, Eastchester, starb am 24. April 1944 im Grasslands Hospital, Mount Pleasant, und ist wahrscheinlich auf dem Holy Mount Cemetery in Eastchester begraben.",
+      "story_de": "Vincenzo Vigliotti, in amerikanischen Akten gewöhnlich Vincent genannt, wurde am 4. Juli 1885 um 11 Uhr nachts in Santa Maria a Vico, in der Provinz Caserta, Italien, geboren. Sein Vater, Andrea Vigliotti, ein 32-jähriger Landarbeiter, meldete die Geburt am nächsten Morgen im Rathaus an. Der Akt nennt als seine Mutter Mariantonia Ruotolo und gibt das Haus der Familie als Via Rusciano 23 an, eine sorgfältige Lesung des Straßennamens.[^ancestry-caserta-smv-nati-1885-act131]\n\nSeine Eltern hatten am 18. Februar 1883 im Rathaus von Santa Maria a Vico geheiratet, ein Datum, dessen Tag eine sorgfältige Lesung ist.[^ancestry-caserta-smv-matrimoni-1883-act3]\n\nAm 1. April 1903 traf ein 17-Jähriger namens Vigliotti, Vincenzo, ein lediger countryman (Landarbeiter), auf dem Schiff Roma in New York ein. Die Passagierliste, Zeile 18, sagt, er habe die Überfahrt selbst bezahlt, etwa 20 Dollar bei sich gehabt, sei noch nicht in den Vereinigten Staaten gewesen und habe zu einem Cousin, gelesen als Paolo Ferraro, unter 312 Broadway, Newburgh, gewollt. Der Vorname ist eine unsichere Lesung. Der Kopf gibt als Abfahrtsdatum den 19. März 1903 an, und der Abfahrtshafen ist wahrscheinlich Neapel, ist auf dieser Seite aber schwer lesbar. Der letzte Wohnort ist noch nicht gelesen, daher ist die Zuordnung zu diesem Vincenzo wahrscheinlich.[^ancestry-roma-manifest-1903]\n\nIm Januar 1920 lebten Vincent und Vincenza in der Scarsdale Avenue in Eastchester. Die Volkszählung sagt, er habe die ersten Papiere eingereicht und sei noch kein Bürger gewesen.[^ancestry-census-1920-vigliotte] Die Volkszählung des Staates New York vom Juni 1925 findet die Familie in der 44 Brambach Avenue und vermerkt ihn als Bürger, mit einer Notiz, die „1923 White Plains“ lautet. Die Söhne Vincent, Alfonso, Andrew und Anthony und die Tochter Madeline gehörten zum Haushalt.[^ancestry-nys-census-1925-vigliotti] Auch die Volkszählungen von 1930 und 1940 führen ihn als eingebürgert auf.[^ancestry-census-1930-vigliotti][^ancestry-census-1940-vigliotti]\n\nDer Einbürgerungsindex von Westchester County führt eine Erklärung von 1916 für Vincenzo Viglietto und einen Antrag von 1922 für Vincenzo Vigletti, auch Viglotti genannt. Zusammen mit der Spur der Volkszählungen ist dies eine wahrscheinliche Zuordnung, wobei die Staatsbürgerschaft 1922 oder 1923 verliehen wurde, nachdem Alphonse Sr. im März 1921 geboren worden war. Der Antrag selbst ist noch nicht gelesen worden. Eine spätere Erklärung von 1928 und ein Antrag von 1930 im selben Index gehören zu einem anderen Vincenzo Vigliotti, geboren 1892 in Bonito.[^westchester-naturalization-vigletti][^westchester-naturalization-vigliotti]\n\nVincent und Vincenza zogen ihre Kinder in der 44 Brambach Avenue in Eastchester groß. Vincent J. Vigliotti von dieser Adresse starb am 24. April 1944 nach langer Krankheit im Grasslands Hospital, Mount Pleasant. Der Sterbeindex des Staates New York verzeichnet den Tod unter der Schreibweise VIGHIOTTO, Urkunde 26490. Überlebt wurde er von Vincenza Guida Vigliotti, vier Söhnen, die damals bei den Streitkräften waren, und fünf Töchtern. Die Trauerfeier fand am 28. April 1944 in Immaculate Heart of Mary statt.[^nys-death-index-1944-vigliotti][^scarsdale-inquirer-1944-04-28]\n\nSeine Wehrpflichtregistrierung zum Ersten Weltkrieg für 1917 bis 1918 führt ihn in der Scarsdale Avenue, geboren am 5. Juli 1885, mit einer Verwandten namens Vicenza Vigliotti, was darauf hindeutet, dass er und Vincenza damals bereits verheiratet waren.[^ancestry-wwi-draft-vincenzo-vigliotti-1917-18] 1942 ließ er sich erneut registrieren, bei der Musterung der Männer, die zwischen 1877 und 1897 geboren wurden. Der Index gibt seine Geburt als 7. Juli 1885 und seinen Geburtsort als Buffalo, Italien, an, was wie ein Indexierungsfehler aussieht; der italienische Zivilstandsakt oben, der den 4. Juli angibt, entscheidet das Datum weiterhin.[^ancestry-wwii-draft-vincenzo-vigliotti-1942] Andrea starb am 26. Februar 1895 in Santa Maria a Vico, als Vincenzo neun Jahre alt war.[^familysearch-smv-morti-1895-act21] Ein jüngerer Bruder, Giuseppe, wurde am 9. März 1888 im selben Ort geboren.[^familysearch-smv-nati-1888-giuseppe-act54] Vincenzo ist wahrscheinlich auf dem Holy Mount Cemetery in Eastchester begraben, nicht auf dem Gate of Heaven.[^findagrave-vincenzo-holy-mount-274611808]",
+      "burial": {
+        "display": "Holy Mount Cemetery, Eastchester, New York",
+        "place": "Holy Mount Cemetery, Eastchester, New York",
+        "placeId": "holy-mount-cemetery-eastchester",
+        "confidence": "probable",
+        "sourceIds": [
+          "findagrave-vincenzo-holy-mount-274611808"
+        ],
+        "note": "Find a Grave memorial 274611808, with a photograph of the family monument. Plot SEC-I-4-161/163, Row 7. An earlier family-tree claim of burial at Gate of Heaven does not belong to Vincenzo.",
+        "display_de": "Holy Mount Cemetery, Eastchester, New York",
+        "place_de": "Holy Mount Cemetery, Eastchester, New York",
+        "note_de": "Find a Grave, Memorial 274611808, mit einer Fotografie des Familiengrabsteins. Grab SEC-I-4-161/163, Reihe 7. Eine frühere Angabe im Stammbaum, er sei auf dem Gate of Heaven begraben, gilt nicht für Vincenzo."
+      }
+    },
+    {
+      "id": "giuseppe-vigliotti",
+      "displayName": "Giuseppe Vigliotti",
+      "givenNames": "Giuseppe",
+      "surname": "Vigliotti",
+      "sex": "M",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": false,
+      "confidence": "confirmed",
+      "parentLinkConfidence": "confirmed",
+      "parents": [
+        "andrea-vigliotti",
+        "mariantonia-ruotolo"
+      ],
+      "children": [],
+      "spouses": [],
+      "disambiguator": "Younger brother of Vincenzo",
+      "summary": "Younger brother of Vincenzo Vigliotti, recorded in a FamilySearch index as born on 9 March 1888 at Santa Maria a Vico, birth act 54, to Andrea Vigliotti and Mariantonia Ruotolo.",
+      "story": "A FamilySearch index of the civil register of Santa Maria a Vico records the birth of Giuseppe Vigliotti on 9 March 1888, act 54, to Andrea Vigliotti and Mariantonia Ruotolo, the same parents named on Vincenzo's 1885 birth. The act image itself has not yet been read, so this is a confirmed index entry.[^familysearch-smv-nati-1888-giuseppe-act54] His later life is not yet traced.",
+      "birth": {
+        "display": "9 March 1888, Santa Maria a Vico (index)",
+        "date": "1888-03-09",
+        "dateQualifier": "exact",
+        "place": "Santa Maria a Vico, Caserta, Italy",
+        "placeId": "santa-maria-a-vico",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "familysearch-smv-nati-1888-giuseppe-act54"
+        ],
+        "note": "FamilySearch index of birth act 54. The act image has not yet been read.",
+        "place_de": "Santa Maria a Vico, Caserta, Italien",
+        "note_de": "FamilySearch-Index des Geburtsakts 54. Das Aktbild ist noch nicht gelesen worden."
+      },
+      "media": [
+        {
+          "type": "document",
+          "file": "records/1888-birth-vigliotti-giuseppe-smv-act54-familysearch-index-highlighted.jpg",
+          "thumb": "records/1888-birth-vigliotti-giuseppe-smv-act54-familysearch-index-zoom.jpg",
+          "caption": "FamilySearch index of birth act 54, Santa Maria a Vico, 9 March 1888, with Giuseppe Vigliotti highlighted.",
+          "alt": "Highlighted FamilySearch index page for Giuseppe Vigliotti, born 9 March 1888, act 54, son of Andrea Vigliotti and Mariantonia Ruotolo.",
+          "sourceId": "familysearch-smv-nati-1888-giuseppe-act54",
+          "caption_de": "FamilySearch-Index des Geburtsakts 54, Santa Maria a Vico, 9. März 1888, mit hervorgehobenem Giuseppe Vigliotti.",
+          "alt_de": "Hervorgehobene FamilySearch-Indexseite für Giuseppe Vigliotti, geboren am 9. März 1888, Akt 54, Sohn von Andrea Vigliotti und Mariantonia Ruotolo."
+        }
+      ],
+      "openQuestions": [
+        {
+          "question": "What does Giuseppe's birth act image itself say, and what became of him after 1888?",
+          "record": "The act image on FamilySearch or Ancestry collection 1893, Santa Maria a Vico, Atti di Nascita 1888, act 54; later Italian or American records.",
+          "question_de": "Was sagt das Bild von Giuseppes Geburtsakt selbst, und was wurde aus ihm nach 1888?",
+          "record_de": "Das Aktbild auf FamilySearch oder in der Ancestry-Sammlung 1893, Santa Maria a Vico, Atti di Nascita 1888, Akt 54; spätere italienische oder amerikanische Unterlagen."
+        }
+      ],
+      "relatedPages": [
+        {
+          "title": "Records and Research",
+          "url": "research.html",
+          "title_de": "Urkunden und Forschung"
+        }
+      ],
+      "disambiguator_de": "Jüngerer Bruder von Vincenzo",
+      "summary_de": "Jüngerer Bruder von Vincenzo Vigliotti, in einem FamilySearch-Index geboren am 9. März 1888 in Santa Maria a Vico, Geburtsakt 54, als Sohn von Andrea Vigliotti und Mariantonia Ruotolo verzeichnet.",
+      "story_de": "Ein FamilySearch-Index des Zivilregisters von Santa Maria a Vico verzeichnet die Geburt von Giuseppe Vigliotti am 9. März 1888, Akt 54, als Sohn von Andrea Vigliotti und Mariantonia Ruotolo, denselben Eltern, die in Vincenzos Geburt von 1885 genannt sind. Das Aktbild selbst ist noch nicht gelesen worden, daher handelt es sich um einen bestätigten Indexeintrag.[^familysearch-smv-nati-1888-giuseppe-act54] Sein späteres Leben ist noch nicht verfolgt."
     },
     {
       "id": "vincenza-guida",
@@ -2414,10 +2552,29 @@
             "scarsdale-inquirer-1947-08-29"
           ],
           "note_de": "Wie in der Hochzeitsanzeige ihres Sohnes Alphonse von 1947 genannt."
+        },
+        {
+          "name": "Vincenza Crisci Vigliotti",
+          "note": "Form used on Find a Grave memorial 274611773. Her 1899 civil birth act names her Guida, and the civil act controls.",
+          "confidence": "probable",
+          "sourceIds": [
+            "findagrave-vincenza-holy-mount-274611773"
+          ],
+          "note_de": "Form auf Find a Grave, Memorial 274611773. Ihr ziviler Geburtsakt von 1899 nennt sie Guida, und der zivile Akt gilt."
+        },
+        {
+          "name": "Vincen Vigliotte",
+          "note": "As indexed in the 1920 census.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "ancestry-census-1920-vigliotte",
+            "familysearch-census-1920-vincent-vigliotte"
+          ],
+          "note_de": "So indexiert in der Volkszählung von 1920."
         }
       ],
-      "summary": "Born 21 September 1899 at Arienzo, the first of twins, she married Vincenzo Vigliotti and raised their children at 44 Brambach Avenue, Eastchester.",
-      "story": "Vincenza Pasqualina Guida, also called Winnie, Vinnie, and in one obituary Vencenza Guido, was born at 11:40 in the morning on 21 September 1899 at via Maddalena 2, Arienzo, in the province of Caserta, Italy. She was the first of twins. Her father, Alfonso Guida, a 33-year-old farmer, registered the birth two days later. Her mother was Antonia Vigliotti. The next act in the register records her twin brother, Pasquale Fabrizio, born second on the same day.[^ancestry-caserta-arienzo-nati-1899-act105]\n\nHer mother died at Arienzo on 8 June 1904, when Vincenza was four. The death act says Antonia was 38, born at San Felice a Cancello, and the daughter of Raffaele Vigliotti and Pasqualina Carfora.[^ancestry-caserta-arienzo-morti-1904-act29]\n\nVincenza appears with Vincent Vigliotti in the 1920 census on Scarsdale Avenue, Eastchester, and from 1925 at 44 Brambach Avenue. The 1920 census says she had arrived in 1916; the 1930 census says 1917.[^ancestry-census-1920-vigliotte][^ancestry-census-1930-vigliotti][^ancestry-census-1940-vigliotti] The 1944 death notice of her husband names her Vincenza Guida Vigliotti.[^scarsdale-inquirer-1944-04-28] Alphonse Sr.'s 2011 obituary calls his parents the late Vincent and Vencenza, so she had died by then, but no death date is published here until a record is in hand.[^obituary-alphonse-vigliotti-sr-2011]\n\nHer husband's 1917 to 1918 draft card names a relative, Vicenza Vigliotti, probably Vincenza as his wife.[^ancestry-wwi-draft-vincenzo-vigliotti-1917-18]",
+      "summary": "Born 21 September 1899 at Arienzo, the first of twins, she married Vincenzo Vigliotti, raised their children at 44 Brambach Avenue, Eastchester, and probably died on 14 November 1984 in Bronxville. She is probably buried at Holy Mount Cemetery, Eastchester. Her civil birth act gives her maiden name as Guida, not Crisci.",
+      "story": "Vincenza Pasqualina Guida, also called Winnie, Vinnie, and in one obituary Vencenza Guido, was born at 11:40 in the morning on 21 September 1899 at via Maddalena 2, Arienzo, in the province of Caserta, Italy. She was the first of twins. Her father, Alfonso Guida, a 33-year-old farmer, registered the birth two days later. Her mother was Antonia Vigliotti. The next act in the register records her twin brother, Pasquale Fabrizio, born second on the same day.[^ancestry-caserta-arienzo-nati-1899-act105]\n\nHer mother died at Arienzo on 8 June 1904, when Vincenza was four. The death act says Antonia was 38, born at San Felice a Cancello, and the daughter of Raffaele Vigliotti and Pasqualina Carfora.[^ancestry-caserta-arienzo-morti-1904-act29]\n\nVincenza appears with Vincent Vigliotti in the 1920 census on Scarsdale Avenue, Eastchester, and from 1925 at 44 Brambach Avenue. The 1920 census says she had arrived in 1916; the 1930 census says 1917.[^ancestry-census-1920-vigliotte][^familysearch-census-1920-vincent-vigliotte][^ancestry-census-1930-vigliotti][^ancestry-census-1940-vigliotti] The 1944 death notice of her husband names her Vincenza Guida Vigliotti.[^scarsdale-inquirer-1944-04-28] Alphonse Sr.'s 2011 obituary calls his parents the late Vincent and Vencenza.[^obituary-alphonse-vigliotti-sr-2011] The family monument at Holy Mount Cemetery, Eastchester, gives her dates as 21 September 1899 to 14 November 1984. The Find a Grave memorial places the death in Bronxville and the burial in plot SEC-N-4-36/39, Row 8. That memorial also titles her Vincenza Crisci Vigliotti. Crisci is the hamlet of Arienzo where her mother died in 1904, but her 1899 civil birth act names her Vincenza Pasqualina Guida, and the civil act controls.[^findagrave-vincenza-holy-mount-274611773][^ancestry-caserta-arienzo-nati-1899-act105]\n\nHer husband's 1917 to 1918 draft card names a relative, Vicenza Vigliotti, probably Vincenza as his wife.[^ancestry-wwi-draft-vincenzo-vigliotti-1917-18]",
       "birth": {
         "date": "1899-09-21",
         "display": "21 September 1899, Arienzo, Caserta",
@@ -2432,14 +2589,19 @@
         "note_de": "Geboren um 11:40 Uhr morgens, als Erste der Zwillinge. Ihr Vater ließ die Geburt am 23. September 1899 eintragen."
       },
       "death": {
-        "display": "before 2011",
-        "dateQualifier": "before",
-        "confidence": "confirmed",
+        "date": "1984-11-14",
+        "display": "14 November 1984",
+        "dateQualifier": "exact",
+        "place": "Bronxville, New York",
+        "placeId": "bronxville-ny",
+        "confidence": "probable",
         "sourceIds": [
+          "findagrave-vincenza-holy-mount-274611773",
           "obituary-alphonse-vigliotti-sr-2011"
         ],
-        "note": "Alphonse Sr.'s January 2011 obituary calls his mother the late Vencenza. A member tree gives November 1984 at Scarsdale; that date is not used here until a record is seen.",
-        "note_de": "Der Nachruf auf Alphonse Sr. vom Januar 2011 nennt seine Mutter die verstorbene Vencenza. Ein Mitgliederstammbaum nennt November 1984 in Scarsdale; dieses Datum wird hier nicht verwendet, bis eine Urkunde vorliegt."
+        "note": "The date and Bronxville place come from Find a Grave memorial 274611773 and the family stone. Alphonse Sr.'s January 2011 obituary already established that she had died by then. A member tree had given November 1984 at Scarsdale; the stone is the better source for the day, and the memorial gives Bronxville rather than Scarsdale.",
+        "place_de": "Bronxville, New York",
+        "note_de": "Datum und Ort Bronxville stammen von Find a Grave, Memorial 274611773, und vom Familiengrabstein. Der Nachruf auf Alphonse Sr. vom Januar 2011 hatte bereits festgehalten, dass sie bis dahin gestorben war. Ein Mitgliederstammbaum nannte November 1984 in Scarsdale; der Stein ist die bessere Quelle für den Tag, und die Gedenkseite nennt Bronxville statt Scarsdale."
       },
       "residences": [
         {
@@ -2476,12 +2638,6 @@
       ],
       "openQuestions": [
         {
-          "question": "When and where did Vincenza die?",
-          "record": "A member tree gives November 1984 at Scarsdale. That date is not published here until a death record is in hand. She had died by Alphonse Sr.'s 2011 obituary.",
-          "question_de": "Wann und wo starb Vincenza?",
-          "record_de": "Ein Mitgliederstammbaum nennt November 1984 in Scarsdale. Dieses Datum wird hier nicht veröffentlicht, bis eine Sterbeurkunde vorliegt. Im Nachruf auf Alphonse Sr. von 2011 war sie bereits verstorben."
-        },
-        {
           "question": "When did she arrive in the United States?",
           "record": "A passenger list around 1916 or 1917, and any earlier Italian records after her mother's death in 1904.",
           "question_de": "Wann kam sie in die Vereinigten Staaten?",
@@ -2492,6 +2648,12 @@
           "record": "The 1920 census says 1916 and the 1930 census says 1917, but the only Ellis Island entries for a Vincenza Guida in 1915 and 1916 are women from Palo del Colle, so they are not hers. Try the spellings Guido and Pasqualina, a 1917 manifest, or a Tuckahoe parish record.",
           "question_de": "Wann und wie kam Vincenza in Amerika an?",
           "record_de": "Die Volkszählung von 1920 sagt 1916 und die Volkszählung von 1930 sagt 1917, doch die einzigen Einträge von Ellis Island für eine Vincenza Guida in den Jahren 1915 und 1916 betreffen Frauen aus Palo del Colle, sie gehören also nicht zu ihr. Zu prüfen sind die Schreibweisen Guido und Pasqualina, ein Manifest von 1917 oder ein Pfarrregister aus Tuckahoe."
+        },
+        {
+          "question": "A civil death record would confirm the stone date of 14 November 1984 and the Bronxville place.",
+          "record": "New York death index or a Westchester or Bronxville death certificate, November 1984.",
+          "question_de": "Ein ziviler Sterbeeintrag würde das Datum 14. November 1984 auf dem Stein und den Ort Bronxville bestätigen.",
+          "record_de": "Sterbeindex von New York oder eine Sterbeurkunde von Westchester oder Bronxville, November 1984."
         }
       ],
       "relatedPages": [
@@ -2528,11 +2690,34 @@
           "sourceId": "ancestry-caserta-arienzo-nati-1899-act105",
           "caption_de": "Ziviler Geburtsakt 105, Arienzo, eingetragen am 23. September 1899, mit hervorgehobenem Eintrag für Vincenza Pasqualina Guida.",
           "alt_de": "Hervorgehobene Seite des Geburtsregisters von Arienzo von 1899, Akt 105, Vincenza Pasqualina Guida."
+        },
+        {
+          "type": "document",
+          "file": "records/holy-mount-vigliotti-monument-vincenzo-vincenza-highlighted.jpg",
+          "thumb": "records/holy-mount-vigliotti-monument-vincenzo-vincenza-zoom.jpg",
+          "caption": "Family monument headed VIGLIOTTI at Holy Mount Cemetery, Eastchester, with the panels for Vincenzo and Vincenza highlighted.",
+          "alt": "Photograph of the Vigliotti family monument at Holy Mount Cemetery, with Vincenzo's and Vincenza's inscribed panels highlighted.",
+          "sourceId": "findagrave-vincenza-holy-mount-274611773",
+          "caption_de": "Familiengrabstein mit der Überschrift VIGLIOTTI auf dem Holy Mount Cemetery, Eastchester, mit hervorgehobenen Tafeln für Vincenzo und Vincenza.",
+          "alt_de": "Fotografie des Vigliotti-Familiengrabsteins auf dem Holy Mount Cemetery, mit hervorgehobenen Inschriftentafeln für Vincenzo und Vincenza."
         }
       ],
       "disambiguator_de": "Mutter von Alphonse Sr., geborene Guida",
-      "summary_de": "Geboren am 21. September 1899 in Arienzo, als Erste der Zwillinge, heiratete sie Vincenzo Vigliotti und zog ihre Kinder in der 44 Brambach Avenue, Eastchester, groß.",
-      "story_de": "Vincenza Pasqualina Guida, auch Winnie, Vinnie und in einem Nachruf Vencenza Guido genannt, wurde um 11:40 Uhr morgens am 21. September 1899 in der via Maddalena 2 in Arienzo geboren, in der Provinz Caserta, Italien. Sie war die Erste der Zwillinge. Ihr Vater, Alfonso Guida, ein 33 Jahre alter Bauer, meldete die Geburt zwei Tage später an. Ihre Mutter war Antonia Vigliotti. Der nächste Akt im Register verzeichnet ihren Zwillingsbruder Pasquale Fabrizio, am selben Tag als Zweiter geboren.[^ancestry-caserta-arienzo-nati-1899-act105]\n\nIhre Mutter starb am 8. Juni 1904 in Arienzo, als Vincenza vier Jahre alt war. Der Sterbeakt sagt, Antonia sei 38 Jahre alt gewesen, geboren in San Felice a Cancello, und die Tochter von Raffaele Vigliotti und Pasqualina Carfora.[^ancestry-caserta-arienzo-morti-1904-act29]\n\nVincenza erscheint mit Vincent Vigliotti in der Volkszählung von 1920 in der Scarsdale Avenue, Eastchester, und ab 1925 in der 44 Brambach Avenue. Die Volkszählung von 1920 sagt, sie sei 1916 angekommen; die Volkszählung von 1930 sagt 1917.[^ancestry-census-1920-vigliotte][^ancestry-census-1930-vigliotti][^ancestry-census-1940-vigliotti] Die Todesanzeige ihres Mannes von 1944 nennt sie Vincenza Guida Vigliotti.[^scarsdale-inquirer-1944-04-28] Der Nachruf auf Alphonse Sr. von 2011 nennt seine Eltern die verstorbenen Vincent und Vencenza, sie war also bis dahin gestorben, doch hier wird kein Todesdatum veröffentlicht, bis ein Beleg vorliegt.[^obituary-alphonse-vigliotti-sr-2011]\n\nDie Musterungskarte ihres Mannes von 1917 bis 1918 nennt eine Verwandte, Vicenza Vigliotti, wahrscheinlich Vincenza als seine Ehefrau.[^ancestry-wwi-draft-vincenzo-vigliotti-1917-18]"
+      "summary_de": "Geboren am 21. September 1899 in Arienzo, als Erste der Zwillinge, heiratete sie Vincenzo Vigliotti, zog ihre Kinder in der 44 Brambach Avenue, Eastchester, auf und starb wahrscheinlich am 14. November 1984 in Bronxville. Sie ist wahrscheinlich auf dem Holy Mount Cemetery in Eastchester begraben. Ihr ziviler Geburtsakt nennt ihren Mädchennamen Guida, nicht Crisci.",
+      "story_de": "Vincenza Pasqualina Guida, auch Winnie, Vinnie und in einem Nachruf Vencenza Guido genannt, wurde um 11:40 Uhr morgens am 21. September 1899 in der via Maddalena 2 in Arienzo geboren, in der Provinz Caserta, Italien. Sie war die Erste der Zwillinge. Ihr Vater, Alfonso Guida, ein 33 Jahre alter Bauer, meldete die Geburt zwei Tage später an. Ihre Mutter war Antonia Vigliotti. Der nächste Akt im Register verzeichnet ihren Zwillingsbruder Pasquale Fabrizio, am selben Tag als Zweiter geboren.[^ancestry-caserta-arienzo-nati-1899-act105]\n\nIhre Mutter starb am 8. Juni 1904 in Arienzo, als Vincenza vier Jahre alt war. Der Sterbeakt sagt, Antonia sei 38 Jahre alt gewesen, geboren in San Felice a Cancello, und die Tochter von Raffaele Vigliotti und Pasqualina Carfora.[^ancestry-caserta-arienzo-morti-1904-act29]\n\nVincenza erscheint mit Vincent Vigliotti in der Volkszählung von 1920 in der Scarsdale Avenue, Eastchester, und ab 1925 in der 44 Brambach Avenue. Die Volkszählung von 1920 sagt, sie sei 1916 angekommen; die Volkszählung von 1930 sagt 1917.[^ancestry-census-1920-vigliotte][^ancestry-census-1930-vigliotti][^ancestry-census-1940-vigliotti] Die Todesanzeige ihres Mannes von 1944 nennt sie Vincenza Guida Vigliotti.[^scarsdale-inquirer-1944-04-28] Der Nachruf auf Alphonse Sr. von 2011 nennt seine Eltern die verstorbenen Vincent und Vencenza, sie war also bis dahin gestorben, doch hier wird kein Todesdatum veröffentlicht, bis ein Beleg vorliegt.[^obituary-alphonse-vigliotti-sr-2011]\n\nDie Musterungskarte ihres Mannes von 1917 bis 1918 nennt eine Verwandte, Vicenza Vigliotti, wahrscheinlich Vincenza als seine Ehefrau.[^ancestry-wwi-draft-vincenzo-vigliotti-1917-18] Der Familiengrabstein auf dem Holy Mount Cemetery nennt ihre Daten als 21. September 1899 bis 14. November 1984, Sterbeort laut der Gedenkseite Bronxville. Die Seite nennt sie auch Vincenza Crisci; ihr ziviler Geburtsakt von 1899 nennt sie Vincenza Pasqualina Guida, und der zivile Akt gilt.[^findagrave-vincenza-holy-mount-274611773]",
+      "burial": {
+        "display": "Holy Mount Cemetery, Eastchester, New York",
+        "place": "Holy Mount Cemetery, Eastchester, New York",
+        "placeId": "holy-mount-cemetery-eastchester",
+        "confidence": "probable",
+        "sourceIds": [
+          "findagrave-vincenza-holy-mount-274611773"
+        ],
+        "note": "Find a Grave memorial 274611773, with a photograph of the shared family monument. Plot SEC-N-4-36/39, Row 8. An earlier family-tree claim of burial at Gate of Heaven does not belong to Vincenza.",
+        "display_de": "Holy Mount Cemetery, Eastchester, New York",
+        "place_de": "Holy Mount Cemetery, Eastchester, New York",
+        "note_de": "Find a Grave, Memorial 274611773, mit einer Fotografie des gemeinsamen Familiengrabsteins. Grab SEC-N-4-36/39, Reihe 8. Eine frühere Angabe im Stammbaum, sie sei auf dem Gate of Heaven begraben, gilt nicht für Vincenza."
+      }
     },
     {
       "id": "gerardo-mignone",
@@ -3490,7 +3675,7 @@
         }
       ],
       "parentLinkConfidence": "confirmed",
-      "summary": "Son of Vincent and Vincenza Vigliotti, and a twin of Andrew. He was in the Navy by July 1942, and he predeceased his brother Alphonse Sr.",
+      "summary": "Son of Vincent and Vincenza Vigliotti, and a twin of Andrew. He was in the Navy by July 1942. The family stone at Holy Mount probably gives his dates as 30 April 1922 to 29 January 2010.",
       "story": "Anthony, called Tony in 1942, was a son of Vincent and Vincenza Vigliotti. The 4 December 1942 Scarsdale Inquirer says he and Andrew were twins, then aged twenty, and that Tony had been in the Navy since 11 July.[^scarsdale-inquirer-1942-12-04] He was an usher at Alphonse's 1947 wedding.[^scarsdale-inquirer-1947-08-29] Alphonse Sr.'s 2011 obituary lists him among the brothers who had already died.[^obituary-alphonse-vigliotti-sr-2011] A member tree gives a shared birth date of 30 April 1922 for Anthony and Andrea Charles; that exact date is not used here until a record is seen.",
       "facts": [
         {
@@ -3506,15 +3691,16 @@
         }
       ],
       "birth": {
-        "display": "about 1922",
-        "date": "1922",
-        "dateQualifier": "about",
+        "display": "30 April 1922",
+        "date": "1922-04-30",
+        "dateQualifier": "exact",
         "confidence": "probable",
         "sourceIds": [
+          "findagrave-vincenzo-holy-mount-274611808",
           "scarsdale-inquirer-1942-12-04"
         ],
-        "note": "Aged twenty in December 1942, and named as Andrew's twin in that article.",
-        "note_de": "Im Dezember 1942 zwanzig Jahre alt und in diesem Artikel als Zwilling von Andrew genannt."
+        "note": "The family stone at Holy Mount gives 30 April 1922. The 4 December 1942 Scarsdale Inquirer already called him twenty and Andrew's twin, which fits.",
+        "note_de": "Der Familiengrabstein auf dem Holy Mount nennt den 30. April 1922. Der Scarsdale Inquirer vom 4. Dezember 1942 nannte ihn bereits zwanzig Jahre alt und den Zwilling von Andrew, was dazu passt."
       },
       "residences": [
         {
@@ -3531,10 +3717,10 @@
       ],
       "openQuestions": [
         {
-          "question": "What are Anthony's exact birth and death dates?",
-          "record": "A birth record, a death record or an obituary.",
-          "question_de": "Wie lauten die genauen Geburts- und Sterbedaten von Anthony?",
-          "record_de": "Ein Geburtseintrag, ein Sterbeeintrag oder ein Nachruf."
+          "question": "A civil birth or death record would confirm the stone dates of 30 April 1922 and 29 January 2010.",
+          "record": "A New York birth record, a death record or an obituary.",
+          "question_de": "Ein ziviler Geburts- oder Sterbeeintrag würde die Daten 30. April 1922 und 29. Januar 2010 auf dem Stein bestätigen.",
+          "record_de": "Ein Geburtseintrag, ein Sterbeeintrag oder ein Nachruf aus New York."
         }
       ],
       "relatedPages": [
@@ -3545,8 +3731,31 @@
         }
       ],
       "disambiguator_de": "Bruder von Alphonse Sr.; starb vor ihm; Zwilling von Andrew",
-      "summary_de": "Sohn von Vincent und Vincenza Vigliotti und ein Zwilling von Andrew. Spätestens im Juli 1942 war er bei der Marine, und er starb vor seinem Bruder Alphonse Sr.",
-      "story_de": "Anthony, im Jahr 1942 Tony genannt, war ein Sohn von Vincent und Vincenza Vigliotti. Der Scarsdale Inquirer vom 4. Dezember 1942 besagt, dass er und Andrew Zwillinge waren, damals zwanzig Jahre alt, und dass Tony seit dem 11. Juli bei der Navy war.[^scarsdale-inquirer-1942-12-04] Er war bei der Hochzeit von Alphonse im Jahr 1947 Platzanweiser.[^scarsdale-inquirer-1947-08-29] Der Nachruf auf Alphonse Sr. von 2011 führt ihn unter den Brüdern auf, die bereits verstorben waren.[^obituary-alphonse-vigliotti-sr-2011] Ein Mitgliederstammbaum gibt für Anthony und Andrea Charles ein gemeinsames Geburtsdatum, den 30. April 1922, an; dieses genaue Datum wird hier nicht verwendet, bis ein Beleg eingesehen ist."
+      "summary_de": "Sohn von Vincent und Vincenza Vigliotti und Zwilling von Andrew. Er war bis Juli 1942 bei der Marine. Der Familiengrabstein auf dem Holy Mount nennt wahrscheinlich seine Daten als 30. April 1922 bis 29. Januar 2010.",
+      "story_de": "Anthony, im Jahr 1942 Tony genannt, war ein Sohn von Vincent und Vincenza Vigliotti. Der Scarsdale Inquirer vom 4. Dezember 1942 besagt, dass er und Andrew Zwillinge waren, damals zwanzig Jahre alt, und dass Tony seit dem 11. Juli bei der Navy war.[^scarsdale-inquirer-1942-12-04] Er war bei der Hochzeit von Alphonse im Jahr 1947 Platzanweiser.[^scarsdale-inquirer-1947-08-29] Der Nachruf auf Alphonse Sr. von 2011 führt ihn unter den Brüdern auf, die bereits verstorben waren.[^obituary-alphonse-vigliotti-sr-2011] Ein Mitgliederstammbaum gibt für Anthony und Andrea Charles ein gemeinsames Geburtsdatum, den 30. April 1922, an; dieses genaue Datum wird hier nicht verwendet, bis ein Beleg eingesehen ist.",
+      "death": {
+        "display": "29 January 2010",
+        "date": "2010-01-29",
+        "dateQualifier": "exact",
+        "confidence": "probable",
+        "sourceIds": [
+          "findagrave-vincenzo-holy-mount-274611808",
+          "obituary-alphonse-vigliotti-sr-2011"
+        ],
+        "note": "The family stone at Holy Mount gives 29 January 2010. Alphonse Sr.'s January 2011 obituary already listed Anthony among the brothers who had died.",
+        "note_de": "Der Familiengrabstein auf dem Holy Mount nennt den 29. Januar 2010. Der Nachruf auf Alphonse Sr. vom Januar 2011 führte Anthony bereits unter den zuvor verstorbenen Brüdern."
+      },
+      "burial": {
+        "display": "Holy Mount Cemetery, Eastchester, New York",
+        "place": "Holy Mount Cemetery, Eastchester, New York",
+        "placeId": "holy-mount-cemetery-eastchester",
+        "confidence": "probable",
+        "sourceIds": [
+          "findagrave-vincenzo-holy-mount-274611808"
+        ],
+        "display_de": "Holy Mount Cemetery, Eastchester, New York",
+        "place_de": "Holy Mount Cemetery, Eastchester, New York"
+      }
     },
     {
       "id": "madeline-vigliotti-woodruff",
@@ -3619,7 +3828,7 @@
       "surname": "Vigliotti",
       "sex": "F",
       "generation": 3,
-      "isLiving": true,
+      "isLiving": false,
       "isDirectLine": false,
       "confidence": "confirmed",
       "parents": [
@@ -3629,7 +3838,7 @@
       "children": [],
       "spouses": [],
       "disambiguator": "Sister of Alphonse Sr.",
-      "summary": "Daughter of Vincent and Vincenza Vigliotti, and a sister of Alphonse J. Vigliotti Sr. She is named among the siblings who survived Alphonse Sr.",
+      "summary": "Daughter of Vincent and Vincenza Vigliotti, and a sister of Alphonse J. Vigliotti Sr. The family stone at Holy Mount probably gives her dates as 3 March 1926 to 13 March 2016.",
       "parentLinkConfidence": "confirmed",
       "relatedPages": [
         {
@@ -3639,7 +3848,50 @@
         }
       ],
       "disambiguator_de": "Schwester von Alphonse Sr.",
-      "summary_de": "Tochter von Vincent und Vincenza Vigliotti und eine Schwester von Alphonse J. Vigliotti Sr. Sie wird unter den Geschwistern genannt, die Alphonse Sr. überlebten."
+      "summary_de": "Tochter von Vincent und Vincenza Vigliotti und Schwester von Alphonse J. Vigliotti Sr. Der Familiengrabstein auf dem Holy Mount nennt wahrscheinlich ihre Daten als 3. März 1926 bis 13. März 2016.",
+      "story": "Sylvia was a daughter of Vincent and Vincenza Vigliotti and was named among the siblings who survived Alphonse Sr. in January 2011.[^obituary-alphonse-vigliotti-sr-2011] The family monument at Holy Mount Cemetery gives her dates as 3 March 1926 to 13 March 2016, which is treated as probable.[^findagrave-vincenzo-holy-mount-274611808]",
+      "story_de": "Sylvia war eine Tochter von Vincent und Vincenza Vigliotti und wurde unter den Geschwistern genannt, die Alphonse Sr. im Januar 2011 überlebten.[^obituary-alphonse-vigliotti-sr-2011] Der Familiengrabstein auf dem Holy Mount Cemetery nennt ihre Daten als 3. März 1926 bis 13. März 2016, was als wahrscheinlich gilt.[^findagrave-vincenzo-holy-mount-274611808]",
+      "birth": {
+        "display": "3 March 1926",
+        "date": "1926-03-03",
+        "dateQualifier": "exact",
+        "confidence": "probable",
+        "sourceIds": [
+          "findagrave-vincenzo-holy-mount-274611808"
+        ],
+        "note": "Date from the family monument at Holy Mount Cemetery.",
+        "note_de": "Datum vom Familiengrabstein auf dem Holy Mount Cemetery."
+      },
+      "death": {
+        "display": "13 March 2016",
+        "date": "2016-03-13",
+        "dateQualifier": "exact",
+        "confidence": "probable",
+        "sourceIds": [
+          "findagrave-vincenzo-holy-mount-274611808"
+        ],
+        "note": "Date from the family monument at Holy Mount Cemetery.",
+        "note_de": "Datum vom Familiengrabstein auf dem Holy Mount Cemetery."
+      },
+      "burial": {
+        "display": "Holy Mount Cemetery, Eastchester, New York",
+        "place": "Holy Mount Cemetery, Eastchester, New York",
+        "placeId": "holy-mount-cemetery-eastchester",
+        "confidence": "probable",
+        "sourceIds": [
+          "findagrave-vincenzo-holy-mount-274611808"
+        ],
+        "display_de": "Holy Mount Cemetery, Eastchester, New York",
+        "place_de": "Holy Mount Cemetery, Eastchester, New York"
+      },
+      "openQuestions": [
+        {
+          "question": "A civil record would confirm the dates on the family stone.",
+          "record": "A New York birth or death record, or an obituary.",
+          "question_de": "Ein ziviler Eintrag würde die Daten auf dem Familiengrabstein bestätigen.",
+          "record_de": "Ein Geburtseintrag oder Sterbeeintrag aus New York, oder ein Nachruf."
+        }
+      ]
     },
     {
       "id": "virginia-vigliotti-waddell",
@@ -3706,7 +3958,7 @@
       "surname": "Vigliotti",
       "sex": "F",
       "generation": 3,
-      "isLiving": true,
+      "isLiving": false,
       "isDirectLine": false,
       "confidence": "confirmed",
       "parents": [
@@ -3716,7 +3968,7 @@
       "children": [],
       "spouses": [],
       "disambiguator": "Sister of Alphonse Sr.",
-      "summary": "Daughter of Vincent and Vincenza Vigliotti, and a sister of Alphonse J. Vigliotti Sr. She is named among the siblings who survived Alphonse Sr.",
+      "summary": "Daughter of Vincent and Vincenza Vigliotti, and a sister of Alphonse J. Vigliotti Sr. The family stone at Holy Mount probably gives her dates as 20 July 1929 to 21 May 2011. She was still living when Alphonse Sr. died on 1 January 2011.",
       "parentLinkConfidence": "confirmed",
       "relatedPages": [
         {
@@ -3726,7 +3978,50 @@
         }
       ],
       "disambiguator_de": "Schwester von Alphonse Sr.",
-      "summary_de": "Tochter von Vincent und Vincenza Vigliotti und eine Schwester von Alphonse J. Vigliotti Sr. Sie wird unter den Geschwistern genannt, die Alphonse Sr. überlebten."
+      "summary_de": "Tochter von Vincent und Vincenza Vigliotti und Schwester von Alphonse J. Vigliotti Sr. Der Familiengrabstein auf dem Holy Mount nennt wahrscheinlich ihre Daten als 20. Juli 1929 bis 21. Mai 2011. Sie lebte noch, als Alphonse Sr. am 1. Januar 2011 starb.",
+      "story": "Louise was a daughter of Vincent and Vincenza Vigliotti and was named among the siblings who survived Alphonse Sr. in January 2011.[^obituary-alphonse-vigliotti-sr-2011] The family monument at Holy Mount Cemetery gives her dates as 20 July 1929 to 21 May 2011, which is treated as probable. A member tree had given her birth as 21 July 1929; the stone is preferred until a civil record is read.[^findagrave-vincenzo-holy-mount-274611808]",
+      "story_de": "Louise war eine Tochter von Vincent und Vincenza Vigliotti und wurde unter den Geschwistern genannt, die Alphonse Sr. im Januar 2011 überlebten.[^obituary-alphonse-vigliotti-sr-2011] Der Familiengrabstein auf dem Holy Mount Cemetery nennt ihre Daten als 20. Juli 1929 bis 21. Mai 2011, was als wahrscheinlich gilt. Ein Mitgliederstammbaum hatte ihre Geburt als 21. Juli 1929 angegeben; der Stein wird vorgezogen, bis ein ziviler Eintrag gelesen ist.[^findagrave-vincenzo-holy-mount-274611808]",
+      "birth": {
+        "display": "20 July 1929",
+        "date": "1929-07-20",
+        "dateQualifier": "exact",
+        "confidence": "probable",
+        "sourceIds": [
+          "findagrave-vincenzo-holy-mount-274611808"
+        ],
+        "note": "Date from the family monument at Holy Mount Cemetery.",
+        "note_de": "Datum vom Familiengrabstein auf dem Holy Mount Cemetery."
+      },
+      "death": {
+        "display": "21 May 2011",
+        "date": "2011-05-21",
+        "dateQualifier": "exact",
+        "confidence": "probable",
+        "sourceIds": [
+          "findagrave-vincenzo-holy-mount-274611808"
+        ],
+        "note": "Date from the family monument at Holy Mount Cemetery.",
+        "note_de": "Datum vom Familiengrabstein auf dem Holy Mount Cemetery."
+      },
+      "burial": {
+        "display": "Holy Mount Cemetery, Eastchester, New York",
+        "place": "Holy Mount Cemetery, Eastchester, New York",
+        "placeId": "holy-mount-cemetery-eastchester",
+        "confidence": "probable",
+        "sourceIds": [
+          "findagrave-vincenzo-holy-mount-274611808"
+        ],
+        "display_de": "Holy Mount Cemetery, Eastchester, New York",
+        "place_de": "Holy Mount Cemetery, Eastchester, New York"
+      },
+      "openQuestions": [
+        {
+          "question": "A civil record would confirm the dates on the family stone.",
+          "record": "A New York birth or death record, or an obituary.",
+          "question_de": "Ein ziviler Eintrag würde die Daten auf dem Familiengrabstein bestätigen.",
+          "record_de": "Ein Geburtseintrag oder Sterbeeintrag aus New York, oder ein Nachruf."
+        }
+      ]
     },
     {
       "id": "alphonse-john-vigliotti",

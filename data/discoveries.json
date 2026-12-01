@@ -1318,6 +1318,122 @@
       "headline_de": "Eine erneute Lesung von Vincenzos Zeile auf der Roma-Passagierliste von 1903: er wollte zu einem Cousin unter 312 Broadway, Newburgh",
       "changeNote_de": "Zeile 18 nennt Vigliotti, Vincenzo, 17 Jahre alt, ledig, ein countryman (Landarbeiter). Er bezahlte die Überfahrt selbst, hatte etwa 20 Dollar bei sich und war noch nicht in den Vereinigten Staaten gewesen. Der Kopf gibt als Abfahrtsdatum den 19. März 1903 an. Das Reiseziel wird als Newburgh, New York, zu einem Cousin, Paolo Ferraro, unter 312 Broadway gelesen; der Vorname ist unsicher, daher ist diese Lesung wahrscheinlich. Der Abfahrtshafen ist wahrscheinlich Neapel, ist auf dieser Seite aber schwer lesbar. Der letzte Wohnort ist noch nicht gelesen, daher bleibt die Zuordnung zu Vincenzo, geboren am 4. Juli 1885, wahrscheinlich. Der Eintrag selbst ist belegt.",
       "imageAlt_de": "Passagierliste der S.S. Roma, Ankunft 1. April 1903, mit hervorgehobener Zeile 18 für Vincenzo Vigliotti."
+    },
+    {
+      "id": "find-andrea-death-1895",
+      "personIds": [
+        "andrea-vigliotti",
+        "vincenzo-vigliotti",
+        "mariantonia-ruotolo",
+        "crescenzo-vigliotti",
+        "maria-rosa-carfora"
+      ],
+      "found": "2026-12-01",
+      "headline": "Found Andrea Vigliotti's death record: he died in Santa Maria a Vico on 26 February 1895, aged 42",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "confirmed",
+      "source": {
+        "text": "Santa Maria a Vico deaths 1895, act 21, image 9 of 51, left entry, FamilySearch",
+        "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G97N-3VTS",
+        "text_de": "Sterberegister von Santa Maria a Vico 1895, Akt 21, Bild 9 von 51, linker Eintrag, FamilySearch"
+      },
+      "changeNote": "The civil death act names Andrea as the son of Crescenzo, still living, and the late Maria Rosa Carfora, and as the husband of Ruotolo Mariantonia. He died at 8 in the evening at Via Rusciano 27. Age 42 supports his 1853 birth and closes the long search for his death. Vincenzo was nine years old.",
+      "placeIds": [
+        "santa-maria-a-vico"
+      ],
+      "image": "records/1895-death-vigliotti-andrea-santa-maria-a-vico-act21-highlighted.jpg",
+      "imageAlt": "Santa Maria a Vico death register, 1895, image 9 of 51, with the left entry for Andrea Vigliotti, act 21, highlighted.",
+      "foundBy_de": "Stuart",
+      "headline_de": "Andreas Sterbeakt gefunden: er starb am 26. Februar 1895 in Santa Maria a Vico, 42 Jahre alt",
+      "changeNote_de": "Der zivile Sterbeakt nennt Andrea als Sohn des noch lebenden Crescenzo und der verstorbenen Maria Rosa Carfora, und als Ehemann von Ruotolo Mariantonia. Er starb um 20 Uhr in der Via Rusciano 27. Das Alter 42 stützt seine Geburt von 1853 und beendet die lange Suche nach seinem Tod. Vincenzo war neun Jahre alt.",
+      "imageAlt_de": "Sterberegister von Santa Maria a Vico, 1895, Bild 9 von 51, mit hervorgehobenem linkem Eintrag für Andrea Vigliotti, Akt 21."
+    },
+    {
+      "id": "find-giuseppe-vigliotti-birth-1888",
+      "personIds": [
+        "giuseppe-vigliotti",
+        "andrea-vigliotti",
+        "mariantonia-ruotolo",
+        "vincenzo-vigliotti"
+      ],
+      "found": "2026-12-01",
+      "headline": "Found a younger brother of Vincenzo: Giuseppe Vigliotti, born 9 March 1888 in Santa Maria a Vico",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "confirmed",
+      "source": {
+        "text": "FamilySearch index of Santa Maria a Vico birth act 54, 9 March 1888",
+        "url": "https://www.familysearch.org/ark:/61903/1:1:X36V-LCCY",
+        "text_de": "FamilySearch-Index des Geburtsakts 54 von Santa Maria a Vico, 9. März 1888"
+      },
+      "changeNote": "The FamilySearch index names Giuseppe's parents as Andrea Vigliotti and Mariantonia Ruotolo, the same couple named on Vincenzo's 1885 birth. This is a confirmed index entry. The act image has not yet been read.",
+      "placeIds": [
+        "santa-maria-a-vico"
+      ],
+      "image": "records/1888-birth-vigliotti-giuseppe-smv-act54-familysearch-index-highlighted.jpg",
+      "imageAlt": "FamilySearch index page for Giuseppe Vigliotti, born 9 March 1888, act 54, with the entry highlighted.",
+      "foundBy_de": "Stuart",
+      "headline_de": "Ein jüngerer Bruder von Vincenzo gefunden: Giuseppe Vigliotti, geboren am 9. März 1888 in Santa Maria a Vico",
+      "changeNote_de": "Der FamilySearch-Index nennt Giuseppes Eltern als Andrea Vigliotti und Mariantonia Ruotolo, dasselbe Paar wie in Vincenzos Geburt von 1885. Dies ist ein bestätigter Indexeintrag. Das Aktbild ist noch nicht gelesen worden.",
+      "imageAlt_de": "FamilySearch-Indexseite für Giuseppe Vigliotti, geboren am 9. März 1888, Akt 54, mit hervorgehobenem Eintrag."
+    },
+    {
+      "id": "find-holy-mount-burials-2026-12-01",
+      "personIds": [
+        "vincenzo-vigliotti",
+        "vincenza-guida",
+        "anthony-j-vigliotti",
+        "louise-vigliotti",
+        "sylvia-vigliotti"
+      ],
+      "found": "2026-12-01",
+      "headline": "Found Vincenzo and Vincenza Vigliotti's graves at Holy Mount Cemetery in Eastchester, not at Gate of Heaven",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "probable",
+      "source": {
+        "text": "Find a Grave memorials 274611808 and 274611773, Holy Mount Cemetery, Eastchester, with a photograph of the family monument",
+        "url": "https://www.findagrave.com/memorial/274611808/vincenzo-vigliotti",
+        "text_de": "Find a Grave, Memorials 274611808 und 274611773, Holy Mount Cemetery, Eastchester, mit einer Fotografie des Familiengrabsteins"
+      },
+      "changeNote": "A photograph of the monument headed VIGLIOTTI shows panels for Vincenzo, Vincenza, Anthony (30 April 1922 to 29 January 2010), Louise (20 July 1929 to 21 May 2011) and Sylvia (3 March 1926 to 13 March 2016). Find a Grave is user-contributed, so the burials and the children's dates are probable. The same stone also names Madeline Crisci, Louis Crisci and Carmella, who are not yet linked to the tree.",
+      "placeIds": [
+        "holy-mount-cemetery-eastchester"
+      ],
+      "image": "records/holy-mount-vigliotti-monument-vincenzo-vincenza-highlighted.jpg",
+      "imageAlt": "Family monument headed VIGLIOTTI at Holy Mount Cemetery, Eastchester, with the panels for Vincenzo and Vincenza highlighted.",
+      "foundBy_de": "Stuart",
+      "headline_de": "Die Gräber von Vincenzo und Vincenza Vigliotti auf dem Holy Mount Cemetery in Eastchester gefunden, nicht auf dem Gate of Heaven",
+      "changeNote_de": "Eine Fotografie des Grabsteins mit der Überschrift VIGLIOTTI zeigt Tafeln für Vincenzo, Vincenza, Anthony (30. April 1922 bis 29. Januar 2010), Louise (20. Juli 1929 bis 21. Mai 2011) und Sylvia (3. März 1926 bis 13. März 2016). Find a Grave ist nutzergeneriert, daher sind die Bestattungen und die Daten der Kinder wahrscheinlich. Derselbe Stein nennt auch Madeline Crisci, Louis Crisci und Carmella, die noch nicht mit dem Stammbaum verknüpft sind.",
+      "imageAlt_de": "Familiengrabstein mit der Überschrift VIGLIOTTI auf dem Holy Mount Cemetery, Eastchester, mit hervorgehobenen Tafeln für Vincenzo und Vincenza."
+    },
+    {
+      "id": "find-vincenza-death-1984",
+      "personIds": [
+        "vincenza-guida"
+      ],
+      "found": "2026-12-01",
+      "headline": "The family stone at Holy Mount gives Vincenza's death as 14 November 1984, in Bronxville",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "probable",
+      "source": {
+        "text": "Vigliotti family monument, Holy Mount Cemetery, Eastchester, and Find a Grave memorial 274611773",
+        "url": "https://www.findagrave.com/memorial/274611773/vincenza-vigliotti",
+        "text_de": "Vigliotti-Familiengrabstein, Holy Mount Cemetery, Eastchester, und Find a Grave, Memorial 274611773"
+      },
+      "changeNote": "The monument panel reads 21 September 1899 to 14 November 1984, matching her civil birth date. The memorial gives the death place as Bronxville. The memorial also calls her Vincenza Crisci, which conflicts with her 1899 civil birth act, where she is Vincenza Pasqualina Guida. The civil act controls.",
+      "placeIds": [
+        "holy-mount-cemetery-eastchester",
+        "bronxville-ny"
+      ],
+      "image": "records/holy-mount-vigliotti-monument-vincenzo-vincenza-highlighted.jpg",
+      "imageAlt": "Family monument at Holy Mount Cemetery with Vincenza's panel, 21 September 1899 to 14 November 1984, highlighted.",
+      "foundBy_de": "Stuart",
+      "headline_de": "Der Familiengrabstein auf dem Holy Mount nennt Vincenzas Tod als 14. November 1984, in Bronxville",
+      "changeNote_de": "Die Steintafel nennt den 21. September 1899 bis zum 14. November 1984, passend zu ihrem zivilen Geburtsdatum. Die Gedenkseite nennt als Sterbeort Bronxville. Die Seite nennt sie auch Vincenza Crisci, was ihrem zivilen Geburtsakt von 1899 widerspricht, in dem sie Vincenza Pasqualina Guida heißt. Der zivile Akt gilt.",
+      "imageAlt_de": "Familiengrabstein auf dem Holy Mount Cemetery mit hervorgehobener Tafel für Vincenza, 21. September 1899 bis 14. November 1984."
     }
   ]
 }
