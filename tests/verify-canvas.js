@@ -183,14 +183,11 @@ const YEARISH = /\b(19|20)\d{2}\b/;
             if (vincenzo.badges) fail('confidence badges are showing');
             else ok('confidence badges stay off');
 
-            await page.goto(base + 'family-tree.html', { waitUntil: 'networkidle' });
-            await pastVisitor(page);
-            await page.waitForFunction(() => document.querySelectorAll('.gen-label').length >= 6);
-            const list = await page.evaluate(() => Array.from(document.querySelectorAll('.gen-label')).map(n => n.textContent));
-            if (!list.includes('Generation I, Great-great-great-grandparents')) fail('the list view does not label generation I', list.join(' | '));
-            else ok('the list view labels generation I');
-            if (!list.includes("Generation VI, Dylan's generation")) fail('the list view does not label generation VI', list.join(' | '));
-            else ok('the list view labels generation VI');
+            // The illustrated list view is hidden for now (tree.showClassic). Restore these checks if it is published again.
+            const listResp = await page.goto(base + 'family-tree.html', { waitUntil: 'domcontentloaded' });
+            const listLabels = await page.evaluate(() => document.querySelectorAll('.gen-label').length);
+            if (listLabels >= 6) fail('the older list view is still published');
+            else ok('the older list view stays unpublished');
         }
 
         if (SHOTS) {
