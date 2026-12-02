@@ -39,15 +39,15 @@
     "home": "index.html",
     "tree": {
       "file": "tree-canvas.html",
-      "title": "Interactive Family Tree: Vigliotti",
+      "title": "Family Tree Canvas: Vigliotti",
       "description": "An interactive family tree of the Vigliotti and Walsh families, drawn from Dylan Vigliotti, with sourced profiles for every person.",
-      "heading": "The Family Canvas",
+      "heading": "Family Tree Canvas",
       "stylesheets": [
         "styles.css"
       ],
-      "title_de": "Interaktiver Stammbaum: Vigliotti",
+      "title_de": "Stammbaum-Leinwand: Vigliotti",
       "description_de": "Ein interaktiver Stammbaum der Familien Vigliotti und Walsh, von Dylan Vigliotti aus gezeichnet, mit belegten Profilen für jede Person.",
-      "heading_de": "Die Familienleinwand"
+      "heading_de": "Stammbaum-Leinwand"
     },
     "map": {
       "file": "map.html",
@@ -75,12 +75,12 @@
       "label_de": "Start"
     },
     {
-      "comment": "Family Tree (family-tree.html) is hidden from the menu for now; the page and URL stay."
+      "comment": "Family Tree (family-tree.html) is hidden for now. The file stays in the repository; the engine does not publish it. Set tree.showClassic to true and restore a nav link to bring it back: <a href=\"family-tree.html\">Family Tree</a>"
     },
     {
       "href": "tree-canvas.html",
-      "label": "Family Canvas",
-      "label_de": "Familienleinwand"
+      "label": "Family Tree Canvas",
+      "label_de": "Stammbaum-Leinwand"
     },
     {
       "href": "map.html",
@@ -183,7 +183,7 @@
     },
     "cardPhotos": "best",
     "coupleBlocks": "auto",
-    "noscript": "The <a href=\"family-tree.html\">list view of the family tree</a> works without it.",
+    "noscript": "The <a href=\"research.html\">research page</a> works without it.",
     "legendNote": "Solid lines join confirmed parents, children and spouses. Ehren Vigliotti is joined as a probable child of Alphonse Jr. and Barbara.",
     "generations": [
       {
@@ -236,7 +236,7 @@
     "familyLabel_de": "Familie Vigliotti",
     "directLineLabel_de": "Dylans direkte Linie",
     "kinLabel_de": "Verwandte, Verwandtschaft nicht belegt",
-    "noscript_de": "Die <a href=\"family-tree.html\">Listenansicht des Stammbaums</a> funktioniert auch ohne JavaScript.",
+    "noscript_de": "Die <a href=\"research.html\">Forschungsseite</a> funktioniert auch ohne JavaScript.",
     "legendNote_de": "Durchgezogene Linien verbinden belegte Eltern, Kinder und Ehepaare. Ehren Vigliotti ist als wahrscheinliches Kind von Alphonse Jr. und Barbara verbunden."
   },
   "map": {
