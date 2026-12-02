@@ -1130,3 +1130,10 @@ body {
     border-radius: 999px;
     font-size: 0.8rem;
 }
+
+/* Nav: tighter spacing on wide screens so every link fits beside the logo.
+   The engine's nav.css sets the bar; these more specific rules only trim the gaps. */
+@container site-nav (min-width: 1181px) {
+    .main-nav .nav-links { gap: 0.75rem; }
+    .main-nav .nav-links a { letter-spacing: 0.5px; }
+}
