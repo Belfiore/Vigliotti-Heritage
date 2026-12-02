@@ -75,9 +75,7 @@
       "label_de": "Start"
     },
     {
-      "href": "family-tree.html",
-      "label": "Family Tree",
-      "label_de": "Stammbaum"
+      "comment": "Family Tree (family-tree.html) is hidden from the menu for now; the page and URL stay."
     },
     {
       "href": "tree-canvas.html",
@@ -90,19 +88,15 @@
       "label_de": "Familienkarte"
     },
     {
-      "href": "immigration.html",
-      "label": "Immigration",
-      "label_de": "Einwanderung"
-    },
-    {
       "href": "family-stories.html",
       "label": "Stories",
-      "label_de": "Geschichten"
-    },
-    {
-      "href": "blank-page.html",
-      "label": "Blank Page",
-      "label_de": "Leere Seite"
+      "label_de": "Geschichten",
+      "match": [
+        "immigration.html",
+        "story-hudson.html",
+        "story-four-sons.html",
+        "story-name-on-the-stone.html"
+      ]
     },
     {
       "href": "research.html",

@@ -24,16 +24,6 @@
 .chapter h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.5rem, 3.2vw, 2.1rem); color: var(--verde-dark); margin: 0; line-height: 1.2; }
 .chapter h3 { font-family: var(--font-display); font-size: 1.15rem; color: var(--verde-dark); margin: 1.75rem 0 .5rem; }
 
-/* Status markers: a word as well as a colour */
-.st { display: inline-block; font-family: var(--font-accent); font-size: .78em; font-weight: 600; letter-spacing: .02em; padding: .02em .45em; border-radius: 3px; border: 1px solid; vertical-align: .08em; white-space: nowrap; }
-.st-doc { color: #145024; border-color: rgba(26,92,42,.45); background: rgba(26,92,42,.07); }
-.st-prob { color: #5f4a10; border-color: rgba(138,100,16,.55); background: rgba(200,169,122,.16); }
-.st-lead { color: #6b2f2a; border-color: rgba(139,32,32,.4); border-style: dashed; background: rgba(139,32,32,.04); }
-.st-trad { color: #5a3a58; border-color: rgba(90,58,88,.45); background: rgba(90,58,88,.06); }
-.st-ctx { color: #4a4a5e; border-color: #b9b4a6; background: #f4f1ea; }
-.status-key { display: flex; flex-wrap: wrap; gap: .5rem 1rem; justify-content: center; margin: 1.25rem auto 0; font-size: .95rem; color: var(--ink-light); max-width: 46rem; }
-.status-key span { font-size: .95rem; }
-
 /* Context: general history, set apart from family facts */
 .context { border-left: 3px solid #b9b4a6; background: #f7f4ee; padding: .8rem 1rem; margin: 1.25rem 0; font-size: 1.08rem; color: #3d3d52; }
 .context p { font-size: 1.08rem; margin: 0; }
