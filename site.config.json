@@ -95,6 +95,11 @@
       "label_de": "Einwanderung"
     },
     {
+      "href": "family-stories.html",
+      "label": "Stories",
+      "label_de": "Geschichten"
+    },
+    {
       "href": "blank-page.html",
       "label": "Blank Page",
       "label_de": "Leere Seite"
@@ -376,7 +381,7 @@
     "noscript_de": "Die Orte sind auch auf der <a href=\"research.html\">Forschungsseite</a> und in <a href=\"data/places.json\">data/places.json</a> beschrieben."
   },
   "stuart": {
-    "pages": ["index.html", "immigration.html", "research.html"],
+    "pages": ["index.html", "immigration.html", "research.html", "family-stories.html", "story-hudson.html", "story-four-sons.html", "story-name-on-the-stone.html"],
     "generalPages": ["index.html", "research.html"]
   },
   "widget": {

@@ -1434,6 +1434,271 @@
       "headline_de": "Der Familiengrabstein auf dem Holy Mount nennt Vincenzas Tod als 14. November 1984, in Bronxville",
       "changeNote_de": "Die Steintafel nennt den 21. September 1899 bis zum 14. November 1984, passend zu ihrem zivilen Geburtsdatum. Die Gedenkseite nennt als Sterbeort Bronxville. Die Seite nennt sie auch Vincenza Crisci, was ihrem zivilen Geburtsakt von 1899 widerspricht, in dem sie Vincenza Pasqualina Guida heißt. Der zivile Akt gilt.",
       "imageAlt_de": "Familiengrabstein auf dem Holy Mount Cemetery mit hervorgehobener Tafel für Vincenza, 21. September 1899 bis 14. November 1984."
+    },
+    {
+      "id": "find-alphonse-furlough-1943",
+      "personIds": [
+        "alphonse-j-vigliotti-sr",
+        "vincent-joseph-vigliotti"
+      ],
+      "found": "2026-11-26",
+      "headline": "In July 1943 Alphonse was home on furlough from Fort Benning, and Vincent Jr. came down from Sampson",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "confirmed",
+      "source": {
+        "text": "Scarsdale Inquirer, 23 July 1943, With the Men in Service",
+        "url": "https://news.hrvh.org/veridian/?a=d&d=scarsdaleinquire19430723.2.74",
+        "text_de": "Scarsdale Inquirer, 23. Juli 1943, With the Men in Service"
+      },
+      "changeNote": "The Scarsdale Inquirer of 23 July 1943 reports Private First Class Alphonse Vigliotti home on a fifteen-day furlough, stationed at Fort Benning, Georgia, with the field artillery, and his brother Vincent Jr., made Petty Officer Third Class, visiting from Sampson on a twenty-four hour pass. Added to Four Sons in the Service.",
+      "placeIds": [
+        "brambach-ave-eastchester"
+      ],
+      "foundBy_de": "Stuart",
+      "headline_de": "Im Juli 1943 war Alphonse auf Heimaturlaub aus Fort Benning, und Vincent Jr. kam aus Sampson",
+      "changeNote_de": "Der Scarsdale Inquirer vom 23. Juli 1943 meldet den Gefreiten Alphonse Vigliotti auf fünfzehn Tagen Heimaturlaub, stationiert in Fort Benning, Georgia, bei der Feldartillerie, und seinen Bruder Vincent Jr., zum Petty Officer Third Class befördert, mit einem Vierundzwanzig-Stunden-Urlaub aus Sampson. Aufgenommen in Four Sons in the Service."
+    },
+    {
+      "id": "find-engagement-party-1947",
+      "personIds": [
+        "alphonse-j-vigliotti-sr",
+        "concetta-mignone"
+      ],
+      "found": "2026-11-26",
+      "headline": "More than 140 guests at the Skee Restaurant for Alphonse and Concetta's engagement, March 1947",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "confirmed",
+      "source": {
+        "text": "Scarsdale Inquirer, 4 April 1947, Concetta Mignone Is Future Bride",
+        "url": "https://news.hrvh.org/veridian/?a=d&d=scarsdaleinquire19470404.2.135",
+        "text_de": "Scarsdale Inquirer, 4. April 1947, Concetta Mignone Is Future Bride"
+      },
+      "changeNote": "The Scarsdale Inquirer of 4 April 1947 says the bride's parents gave the engagement party on Saturday 22 March 1947 at the Skee Restaurant, with more than 140 guests. Concetta was employed by the Ford Agency, and Alphonse was a veteran of three years with the Third Army, two of them in the European theater.",
+      "placeIds": [
+        "eastchester-ny"
+      ],
+      "foundBy_de": "Stuart",
+      "headline_de": "Mehr als 140 Gäste im Skee Restaurant zur Verlobung von Alphonse und Concetta, März 1947",
+      "changeNote_de": "Der Scarsdale Inquirer vom 4. April 1947 berichtet, dass die Eltern der Braut die Verlobungsfeier am Samstag, dem 22. März 1947, im Skee Restaurant gaben, mit mehr als 140 Gästen. Concetta arbeitete bei der Ford-Vertretung, und Alphonse hatte drei Jahre bei der Third Army gedient, zwei davon in Europa."
+    },
+    {
+      "id": "find-wedding-reception-1947",
+      "personIds": [
+        "alphonse-j-vigliotti-sr",
+        "concetta-mignone"
+      ],
+      "found": "2026-11-26",
+      "headline": "After the 1947 wedding: a reception at Mount Carmel Hall, a trip to Canada, and a home with the bride's parents",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "confirmed",
+      "source": {
+        "text": "Scarsdale Inquirer, 29 August 1947, Concetta Mignone Bride This Week",
+        "url": "https://news.hrvh.org/veridian/?a=d&d=scarsdaleinquire19470829.2.114",
+        "text_de": "Scarsdale Inquirer, 29. August 1947, Concetta Mignone Bride This Week"
+      },
+      "changeNote": "The Scarsdale Inquirer of 29 August 1947 adds that the reception was held at Mount Carmel Hall, White Plains, and that after a wedding trip to Canada the couple would live with the bride's parents.",
+      "placeIds": [
+        "immaculate-heart-of-mary-scarsdale"
+      ],
+      "foundBy_de": "Stuart",
+      "headline_de": "Nach der Hochzeit 1947: Empfang in der Mount Carmel Hall, Reise nach Kanada und ein Zuhause bei den Eltern der Braut",
+      "changeNote_de": "Der Scarsdale Inquirer vom 29. August 1947 ergänzt, dass der Empfang in der Mount Carmel Hall in White Plains stattfand und das Paar nach einer Hochzeitsreise nach Kanada bei den Eltern der Braut wohnen würde."
+    },
+    {
+      "id": "find-ferry-john-j-walsh-specifications",
+      "personIds": [
+        "john-joseph-walsh"
+      ],
+      "found": "2026-11-27",
+      "headline": "The ferry John J. Walsh: 153 feet, 36 cars, $150,000, built for ice",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "confirmed",
+      "source": {
+        "text": "Family-held clipping, Jersey-Yonkers Commuters To Get Streamlined Ferry, 1938",
+        "text_de": "Zeitungsausschnitt in Familienbesitz, Jersey-Yonkers Commuters To Get Streamlined Ferry, 1938"
+      },
+      "changeNote": "A family-held clipping, Jersey-Yonkers Commuters To Get Streamlined Ferry, describes the new boat: all steel, 153 feet long, 36 cars, $150,000, built by the United Shipyards in Brooklyn with a 650 horsepower Cooper-Bessemer diesel, a 48-foot beam and 14 knots, one central pilot house, and a hull designed to go through ice. It replaced the Paunpeck and crossed from Yonkers to Alpine in five minutes.",
+      "placeIds": [
+        "yonkers-ny"
+      ],
+      "image": "records/1938-clipping-ferry-john-j-walsh.jpg",
+      "imageAlt": "Scrapbook clipping announcing the streamlined Yonkers to Alpine ferry John J. Walsh.",
+      "foundBy_de": "Stuart",
+      "headline_de": "Die Fähre John J. Walsh: 153 Fuß, 36 Autos, 150.000 Dollar, für Eis gebaut",
+      "changeNote_de": "Ein Zeitungsausschnitt in Familienbesitz beschreibt das neue Boot: ganz aus Stahl, 153 Fuß lang, 36 Autos, 150.000 Dollar, gebaut von den United Shipyards in Brooklyn mit einem 650-PS-Dieselmotor von Cooper-Bessemer, 48 Fuß breit, 14 Knoten schnell, mit einem einzigen Steuerhaus in der Mitte und einem Rumpf, der durch Eis fahren kann. Es ersetzte die Paunpeck und fuhr in fünf Minuten von Yonkers nach Alpine.",
+      "imageAlt_de": "Zeitungsausschnitt im Familienalbum über die stromlinienförmige Fähre John J. Walsh zwischen Yonkers und Alpine."
+    },
+    {
+      "id": "find-walsh-family-here-125-years",
+      "personIds": [
+        "john-joseph-walsh",
+        "michael-walsh"
+      ],
+      "found": "2026-11-27",
+      "headline": "Family Here 125 Years: John J. Walsh's obituary counts six generations born in Yonkers",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "confirmed",
+      "source": {
+        "text": "Obituary of John J. Walsh, The Herald Statesman, 18 December 1946, family-held clipping",
+        "url": "https://www.findagrave.com/memorial/197268246/john-joseph-walsh",
+        "text_de": "Nachruf auf John J. Walsh, The Herald Statesman, 18. Dezember 1946, Zeitungsausschnitt in Familienbesitz"
+      },
+      "changeNote": "The 1946 Herald Statesman obituary of John J. Walsh, read from the family clipping, carries the subheading Family Here 125 Years, says the first members of the family came to Yonkers more than 125 years earlier, and that a great-grandson was of the sixth generation born in Yonkers. It also says he went to the Christian Brothers' School and that the first branch banks in Yonkers were opened under his direction. The 125 years is the newspaper's claim; no Walsh or Farrell record that early has been found.",
+      "placeIds": [
+        "yonkers-ny"
+      ],
+      "image": "records/1946-obituary-walsh-john-j-herald-statesman-highlighted.jpg",
+      "imageAlt": "The 1946 obituary of John J. Walsh with the family lines highlighted.",
+      "foundBy_de": "Stuart",
+      "headline_de": "Family Here 125 Years: Der Nachruf auf John J. Walsh zählt sechs in Yonkers geborene Generationen",
+      "changeNote_de": "Der Nachruf im Herald Statesman von 1946, gelesen vom Ausschnitt der Familie, trägt die Zwischenzeile Family Here 125 Years, sagt, die ersten Familienmitglieder seien vor mehr als 125 Jahren nach Yonkers gekommen, und ein Urenkel gehöre zur sechsten in Yonkers geborenen Generation. Er nennt auch die Schule der Christian Brothers und sagt, unter seiner Leitung seien die ersten Bankfilialen in Yonkers eröffnet worden. Die 125 Jahre sind eine Angabe der Zeitung; kein so früher Beleg für Walsh oder Farrell ist gefunden.",
+      "imageAlt_de": "Der Nachruf auf John J. Walsh von 1946 mit hervorgehobenen Familienzeilen."
+    },
+    {
+      "id": "find-john-j-walsh-locomobile-woodworth",
+      "personIds": [
+        "john-joseph-walsh"
+      ],
+      "found": "2026-11-27",
+      "headline": "John J. Walsh owned a Locomobile steam car and built his Ardsley cars in a shop on Woodworth Avenue",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "confirmed",
+      "source": {
+        "text": "Obituary of John J. Walsh, The Herald Statesman, 18 December 1946, family-held clipping",
+        "url": "https://www.findagrave.com/memorial/197268246/john-joseph-walsh",
+        "text_de": "Nachruf auf John J. Walsh, The Herald Statesman, 18. Dezember 1946, Zeitungsausschnitt in Familienbesitz"
+      },
+      "changeNote": "The same 1946 obituary says he owned a Locomobile steam automobile, that his enthusiasm for steam cars led him to build his own, the Ardsley, and that he manufactured a number of them in a shop on Woodworth Avenue.",
+      "placeIds": [
+        "yonkers-ny"
+      ],
+      "foundBy_de": "Stuart",
+      "headline_de": "John J. Walsh besaß ein Locomobile-Dampfauto und baute seine Ardsley-Wagen in einer Werkstatt an der Woodworth Avenue",
+      "changeNote_de": "Derselbe Nachruf von 1946 sagt, er habe ein Locomobile-Dampfauto besessen, seine Begeisterung für Dampfwagen habe ihn dazu gebracht, einen eigenen zu bauen, den Ardsley, und er habe mehrere davon in einer Werkstatt an der Woodworth Avenue hergestellt."
+    },
+    {
+      "id": "find-ardsley-car-histories",
+      "personIds": [
+        "john-joseph-walsh"
+      ],
+      "found": "2026-12-01",
+      "headline": "Car histories describe a different Ardsley: a 1905 to 1906 Yonkers car designed by W. S. Howard",
+      "findType": "correction",
+      "foundBy": "Stuart",
+      "confidence": "unverified",
+      "source": {
+        "text": "Wikipedia, Ardsley (automobile)",
+        "url": "https://en.wikipedia.org/wiki/Ardsley_(automobile)",
+        "text_de": "Wikipedia, Ardsley (Automobil)"
+      },
+      "changeNote": "Wikipedia describes the Ardsley as a four-cylinder touring car designed by W. S. Howard and built in 1905 and 1906 in Yonkers by the Ardsley Motor Car Company. John J. Walsh's obituary calls his Ardsley a steam car, and a 1961 column dates the Fuller and Walsh Ardsley to about 1910 to 1912. Whether these are the same car is an open question, shown as context on the story page.",
+      "placeIds": [
+        "yonkers-ny"
+      ],
+      "foundBy_de": "Stuart",
+      "headline_de": "Autogeschichten beschreiben einen anderen Ardsley: einen Wagen aus Yonkers von 1905 bis 1906, entworfen von W. S. Howard",
+      "changeNote_de": "Wikipedia beschreibt den Ardsley als Vierzylinder-Tourenwagen, entworfen von W. S. Howard und 1905 und 1906 in Yonkers von der Ardsley Motor Car Company gebaut. Der Nachruf auf John J. Walsh nennt seinen Ardsley ein Dampfauto, und eine Kolumne von 1961 datiert den Ardsley von Fuller und Walsh auf etwa 1910 bis 1912. Ob es derselbe Wagen ist, bleibt offen und steht als Hintergrund auf der Geschichtsseite."
+    },
+    {
+      "id": "find-walsh-jr-continuity-of-excellence",
+      "personIds": [
+        "william-a-walsh-jr",
+        "william-a-walsh"
+      ],
+      "found": "2026-11-27",
+      "headline": "At his swearing-in, William A. Walsh Jr. was saluted for a continuity of excellence",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "confirmed",
+      "source": {
+        "text": "Family-held clipping, Judge Walsh Is Sworn In As Justice",
+        "text_de": "Zeitungsausschnitt in Familienbesitz, Judge Walsh Is Sworn In As Justice"
+      },
+      "changeNote": "The family-held clipping Judge Walsh Is Sworn In As Justice says Ralph Nobile, president of the Yonkers Bar Association, saluted Justice Walsh for upholding a family tradition of public service with a continuity of excellence, noting that his father had been city manager, mayor and judge of the City of Yonkers.",
+      "placeIds": [
+        "white-plains-ny"
+      ],
+      "foundBy_de": "Stuart",
+      "headline_de": "Bei seiner Vereidigung wurde William A. Walsh Jr. für eine continuity of excellence gewürdigt",
+      "changeNote_de": "Der Ausschnitt Judge Walsh Is Sworn In As Justice in Familienbesitz berichtet, Ralph Nobile, Präsident der Anwaltsvereinigung von Yonkers, habe Richter Walsh dafür gewürdigt, eine Familientradition des öffentlichen Dienstes mit einer continuity of excellence fortzuführen, und daran erinnert, dass sein Vater Stadtdirektor, Bürgermeister und Richter der Stadt Yonkers gewesen war."
+    },
+    {
+      "id": "find-editorial-no-stuffed-shirt",
+      "personIds": [
+        "william-a-walsh"
+      ],
+      "found": "2026-11-27",
+      "headline": "No stuffed shirt he: the editorial on Judge Walsh's Historical Society citation",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "confirmed",
+      "source": {
+        "text": "Family-held editorial, That Historical Society Citation To Judge Walsh Is Richly Merited",
+        "text_de": "Leitartikel in Familienbesitz, That Historical Society Citation To Judge Walsh Is Richly Merited"
+      },
+      "changeNote": "The family-held editorial That Historical Society Citation To Judge Walsh Is Richly Merited praises his career as Corporation Counsel, City Judge, Mayor and City Manager and ends on his twinkling eyes and chuckling charm: No stuffed shirt he! The clipping is undated; the 92nd birthday it mentions points to 1963.",
+      "placeIds": [
+        "yonkers-ny"
+      ],
+      "image": "records/clipping-historical-society-citation-judge-walsh-highlighted.jpg",
+      "imageAlt": "Newspaper editorial praising the Historical Society citation to Judge William A. Walsh.",
+      "foundBy_de": "Stuart",
+      "headline_de": "No stuffed shirt he: der Leitartikel zur Ehrung von Richter Walsh durch die Historical Society",
+      "changeNote_de": "Der Leitartikel in Familienbesitz lobt seine Laufbahn als Rechtsberater der Stadt, Stadtrichter, Bürgermeister und Stadtdirektor und endet mit seinen funkelnden Augen und seinem Charme: No stuffed shirt he! Der Ausschnitt ist undatiert; der erwähnte 92. Geburtstag weist auf 1963.",
+      "imageAlt_de": "Zeitungsleitartikel zur Ehrung von Richter William A. Walsh durch die Historical Society."
+    },
+    {
+      "id": "find-roma-fabre-line-context",
+      "personIds": [
+        "vincenzo-vigliotti"
+      ],
+      "found": "2026-12-01",
+      "headline": "The Roma was a new Fabre Line ship, in service from 1902 with room for 1,400 third class passengers",
+      "findType": "record",
+      "foundBy": "Stuart",
+      "confidence": "probable",
+      "source": {
+        "text": "N. R. P. Bonsor, North Atlantic Seaway, vol. 3, as quoted by Circolo Calabrese",
+        "url": "https://girimonti.circolocalabrese.org/research/ships.htm",
+        "text_de": "N. R. P. Bonsor, North Atlantic Seaway, Bd. 3, zitiert vom Circolo Calabrese"
+      },
+      "changeNote": "Fleet history quoted from N. R. P. Bonsor: the Roma was launched in 1901 at La Seyne and began sailing between Marseilles, Naples and New York in 1902, with 54 first class and 1,400 third class places. This is context for the 1903 voyage, from a secondary source, not a family record.",
+      "placeIds": [
+        "naples-italy",
+        "ellis-island-ny"
+      ],
+      "foundBy_de": "Stuart",
+      "headline_de": "Die Roma war ein neues Schiff der Fabre Line, seit 1902 im Dienst, mit Platz für 1.400 Passagiere dritter Klasse",
+      "changeNote_de": "Flottengeschichte nach N. R. P. Bonsor: Die Roma lief 1901 in La Seyne vom Stapel und fuhr ab 1902 zwischen Marseille, Neapel und New York, mit 54 Plätzen erster und 1.400 Plätzen dritter Klasse. Hintergrund zur Reise von 1903 aus einer Sekundärquelle, keine Familienurkunde."
+    },
+    {
+      "id": "find-carfora-pow-card-crisci-lead",
+      "personIds": [
+        "vincenza-guida"
+      ],
+      "found": "2026-11-27",
+      "headline": "A 1942 prisoner of war card puts the names Carfora and Guida in Villaggio Crisci, Arienzo",
+      "findType": "connection",
+      "foundBy": "Stuart",
+      "confidence": "unverified",
+      "source": {
+        "text": "Delcampe dealer listing bo242, prisoner of war card for Angelo Carfora",
+        "url": "https://www.delcampe.net/en_GB/collectables/stamps/italy-1900-44-vittorio-emanuele-iii/franchise/bo242-franchigia-militare-prigioniero-di-guerra-in-sudafrica-per-arienzo-caserta-2681479841.html",
+        "text_de": "Händlerangebot bei Delcampe bo242, Kriegsgefangenenkarte für Angelo Carfora"
+      },
+      "changeNote": "A dealer's listing shows a British prisoner of war card for Pte. Angelo Carfora, born 8 March 1910, naming his wife as Guida Concetta, Villaggio Crisci, Arienzo, with a transfer to South Africa on 13 August 1942. Crisci is the hamlet where Vincenza's mother died in 1904, and Guida and Carfora are both names in her ancestry. A lead only: neither person is linked to the family, the card's birthplace reading is uncertain, and the card was not bought.",
+      "placeIds": [
+        "arienzo"
+      ],
+      "foundBy_de": "Stuart",
+      "headline_de": "Eine Kriegsgefangenenkarte von 1942 bringt die Namen Carfora und Guida nach Villaggio Crisci, Arienzo",
+      "changeNote_de": "Ein Händlerangebot zeigt eine britische Kriegsgefangenenkarte für den Soldaten Angelo Carfora, geboren am 8. März 1910, mit seiner Frau Guida Concetta, Villaggio Crisci, Arienzo, und einer Verlegung nach Südafrika am 13. August 1942. Crisci ist der Weiler, in dem Vincenzas Mutter 1904 starb, und Guida und Carfora sind beides Namen ihrer Vorfahren. Nur eine Spur: Keine der Personen ist mit der Familie verbunden, die Lesung des Geburtsorts ist unsicher, und die Karte wurde nicht gekauft."
     }
   ]
 }

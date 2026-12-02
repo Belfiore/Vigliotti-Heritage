@@ -1,0 +1,426 @@
+{
+  "meta": {
+    "note": "Map specifications for the story pages. Every point is a placeId from data/places.json; coordinates are never kept here. A point's status (documented, probable or lead) is read from the confidence of that person's events at the place in data/places.json. Points with no personIds are context only. The only coordinates in this file are illustrative sea waypoints, marked as such. Regenerate the SVGs with: python3 tools/build-story-maps.py --land <engine>/engine/map-styles/fallback-land.geojson --rivers <engine>/engine/map-styles/fallback-rivers.geojson",
+    "updated": "2026-12-01"
+  },
+  "maps": [
+    {
+      "id": "origin-valley",
+      "title": "Three towns near Caserta, and Naples",
+      "bbox": [
+        14.2,
+        40.8,
+        14.56,
+        41.07
+      ],
+      "width": 600,
+      "land": true,
+      "points": [
+        {
+          "placeId": "santa-maria-a-vico",
+          "label": "Santa Maria a Vico",
+          "sub": "Vigliotti and Ruotolo, 1853 to 1895",
+          "personIds": [
+            "vincenzo-vigliotti",
+            "andrea-vigliotti"
+          ],
+          "dx": -12,
+          "dy": -16,
+          "anchor": "end"
+        },
+        {
+          "placeId": "arienzo",
+          "label": "Arienzo",
+          "sub": "Guida, 1899 to 1904",
+          "personIds": [
+            "vincenza-guida",
+            "antonia-vigliotti"
+          ],
+          "dx": 12,
+          "dy": -14,
+          "anchor": "start"
+        },
+        {
+          "placeId": "san-felice-a-cancello",
+          "label": "San Felice a Cancello",
+          "sub": "where Antonia Vigliotti was born",
+          "personIds": [
+            "antonia-vigliotti"
+          ],
+          "dx": 10,
+          "dy": 26,
+          "anchor": "start"
+        },
+        {
+          "placeId": "naples-italy",
+          "label": "Naples",
+          "sub": "port of departure",
+          "personIds": [
+            "vincenzo-vigliotti"
+          ],
+          "dx": 0,
+          "dy": 26,
+          "anchor": "middle"
+        }
+      ],
+      "distances": [
+        [
+          "naples-italy",
+          "santa-maria-a-vico"
+        ],
+        [
+          "santa-maria-a-vico",
+          "arienzo"
+        ]
+      ]
+    },
+    {
+      "id": "ocean",
+      "title": "Across the Atlantic",
+      "bbox": [
+        -82,
+        30,
+        24,
+        57
+      ],
+      "width": 700,
+      "land": true,
+      "points": [
+        {
+          "placeId": "naples-italy",
+          "label": "Naples",
+          "sub": "sailed 19 March 1903",
+          "personIds": [
+            "vincenzo-vigliotti"
+          ],
+          "dx": -8,
+          "dy": -26,
+          "anchor": "end"
+        },
+        {
+          "placeId": "ellis-island-ny",
+          "label": "New York",
+          "sub": "arrived 1 April 1903",
+          "personIds": [
+            "vincenzo-vigliotti"
+          ],
+          "dx": 10,
+          "dy": 22,
+          "anchor": "start"
+        },
+        {
+          "placeId": "ardmore-ireland",
+          "label": "Ardmore",
+          "sub": "Michael Walsh, born 1837",
+          "personIds": [
+            "michael-walsh"
+          ],
+          "dx": -10,
+          "dy": 20,
+          "anchor": "end"
+        },
+        {
+          "placeId": "huntingdon-quebec",
+          "label": "Huntingdon, Quebec",
+          "sub": "Catherine Cleary, married there 1872",
+          "personIds": [
+            "catherine-cleary-hingston"
+          ],
+          "dx": 10,
+          "dy": -12,
+          "anchor": "start"
+        }
+      ],
+      "routes": [
+        {
+          "from": "naples-italy",
+          "to": "ellis-island-ny",
+          "kind": "illustrative",
+          "label": "Roma, 13 days: sea path illustrative",
+          "via": [
+            [
+              13.2,
+              39.6
+            ],
+            [
+              5.0,
+              37.6
+            ],
+            [
+              -5.6,
+              35.95
+            ],
+            [
+              -15.0,
+              36.6
+            ],
+            [
+              -40.0,
+              39.2
+            ],
+            [
+              -62.0,
+              40.2
+            ]
+          ]
+        },
+        {
+          "from": "ardmore-ireland",
+          "to": "ellis-island-ny",
+          "kind": "unrecorded",
+          "label": "about 1853, route not recorded",
+          "via": [
+            [
+              -30.0,
+              48.0
+            ],
+            [
+              -55.0,
+              44.5
+            ]
+          ],
+          "labelShift": [
+            120,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hudson",
+      "title": "From Ellis Island up the Hudson",
+      "bbox": [
+        -74.25,
+        40.64,
+        -73.62,
+        41.54
+      ],
+      "width": 520,
+      "land": true,
+      "rivers": true,
+      "points": [
+        {
+          "placeId": "ellis-island-ny",
+          "label": "Ellis Island",
+          "sub": "1 April 1903",
+          "personIds": [
+            "vincenzo-vigliotti"
+          ],
+          "dx": 10,
+          "dy": 6,
+          "anchor": "start"
+        },
+        {
+          "placeId": "broadway-312-newburgh-ny",
+          "label": "312 Broadway, Newburgh",
+          "sub": "the cousin, read as Paolo Ferraro",
+          "personIds": [
+            "vincenzo-vigliotti"
+          ],
+          "dx": 10,
+          "dy": -12,
+          "anchor": "start"
+        },
+        {
+          "placeId": "brambach-ave-eastchester",
+          "label": "Eastchester",
+          "sub": "the family by 1917",
+          "personIds": [
+            "vincenzo-vigliotti"
+          ],
+          "dx": 10,
+          "dy": 4,
+          "anchor": "start"
+        },
+        {
+          "placeId": "yonkers-ny",
+          "label": "Yonkers",
+          "sub": "the Walshes, from about 1853",
+          "personIds": [],
+          "dx": -10,
+          "dy": 4,
+          "anchor": "end"
+        }
+      ],
+      "routes": [
+        {
+          "from": "ellis-island-ny",
+          "to": "broadway-312-newburgh-ny",
+          "kind": "probable",
+          "label": "Newburgh, his destination"
+        },
+        {
+          "from": "broadway-312-newburgh-ny",
+          "to": "brambach-ave-eastchester",
+          "kind": "unrecorded",
+          "label": "by 1917: how and when not recorded"
+        }
+      ],
+      "distances": [
+        [
+          "ellis-island-ny",
+          "broadway-312-newburgh-ny"
+        ]
+      ]
+    },
+    {
+      "id": "eastchester",
+      "title": "A few streets in Eastchester",
+      "bbox": [
+        -73.865,
+        40.93,
+        -73.74,
+        40.995
+      ],
+      "width": 640,
+      "land": false,
+      "points": [
+        {
+          "placeId": "brambach-ave-eastchester",
+          "label": "44 Brambach Avenue",
+          "sub": "the family home from 1925",
+          "personIds": [
+            "vincenzo-vigliotti"
+          ],
+          "dx": -12,
+          "dy": -10,
+          "anchor": "end"
+        },
+        {
+          "placeId": "immaculate-heart-of-mary-scarsdale",
+          "label": "Immaculate Heart of Mary",
+          "sub": "funeral 1944, weddings 1947 and 1951",
+          "personIds": [
+            "alphonse-j-vigliotti-sr",
+            "paul-h-walsh"
+          ],
+          "dx": 12,
+          "dy": 12,
+          "anchor": "start"
+        },
+        {
+          "placeId": "holy-mount-cemetery-eastchester",
+          "label": "Holy Mount Cemetery",
+          "sub": "the family stone",
+          "personIds": [
+            "vincenzo-vigliotti",
+            "vincenza-guida"
+          ],
+          "dx": 12,
+          "dy": 6,
+          "anchor": "start"
+        },
+        {
+          "placeId": "tuckahoe-ny",
+          "label": "Tuckahoe",
+          "personIds": [],
+          "dx": -10,
+          "dy": 4,
+          "anchor": "end"
+        },
+        {
+          "placeId": "bronxville-ny",
+          "label": "Bronxville",
+          "personIds": [],
+          "dx": -10,
+          "dy": 4,
+          "anchor": "end"
+        }
+      ],
+      "distances": [
+        [
+          "brambach-ave-eastchester",
+          "immaculate-heart-of-mary-scarsdale",
+          [
+            30,
+            -12
+          ]
+        ],
+        [
+          "brambach-ave-eastchester",
+          "holy-mount-cemetery-eastchester",
+          [
+            -34,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "yonkers",
+      "title": "The Walshes' Westchester",
+      "bbox": [
+        -73.97,
+        40.9,
+        -73.66,
+        41.0
+      ],
+      "width": 680,
+      "land": true,
+      "rivers": true,
+      "points": [
+        {
+          "placeId": "yonkers-ny",
+          "label": "Yonkers",
+          "sub": "the Walshes, from about 1853",
+          "personIds": [
+            "michael-walsh",
+            "william-a-walsh"
+          ],
+          "dx": 10,
+          "dy": 18,
+          "anchor": "start"
+        },
+        {
+          "placeId": "st-josephs-cemetery-yonkers",
+          "label": "Saint Joseph's Cemetery",
+          "sub": "William A. and John J. Walsh",
+          "personIds": [
+            "william-a-walsh"
+          ],
+          "dx": -10,
+          "dy": -12,
+          "anchor": "end"
+        },
+        {
+          "placeId": "immaculate-heart-of-mary-scarsdale",
+          "label": "Immaculate Heart of Mary",
+          "sub": "Paul and Patricia married, 1951",
+          "personIds": [
+            "paul-h-walsh"
+          ],
+          "dx": 10,
+          "dy": -8,
+          "anchor": "start"
+        },
+        {
+          "placeId": "larchmont-ny",
+          "label": "Larchmont",
+          "sub": "Paul and Patricia raised their family",
+          "personIds": [
+            "paul-h-walsh"
+          ],
+          "dx": 0,
+          "dy": 24,
+          "anchor": "middle"
+        },
+        {
+          "placeId": "rye-ny",
+          "label": "Rye",
+          "personIds": [
+            "paul-h-walsh"
+          ],
+          "dx": -8,
+          "dy": -12,
+          "anchor": "end"
+        }
+      ],
+      "distances": [
+        [
+          "yonkers-ny",
+          "immaculate-heart-of-mary-scarsdale"
+        ]
+      ]
+    }
+  ]
+}

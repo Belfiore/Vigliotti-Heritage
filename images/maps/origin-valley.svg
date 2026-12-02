@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 636" role="img" aria-labelledby="t-origin-valley d-origin-valley" class="story-map" font-family="EB Garamond, Georgia, serif">
+<title id="t-origin-valley">Three towns near Caserta, and Naples</title>
+<desc id="d-origin-valley">Santa Maria a Vico (documented): Vigliotti and Ruotolo, 1853 to 1895; Arienzo (documented): Guida, 1899 to 1904; San Felice a Cancello (probable): where Antonia Vigliotti was born; Naples (probable): port of departure. Drawn from the family places dataset.</desc>
+<rect x="0" y="0" width="600" height="596" fill="#e7eef0"/>
+<path d="M188.0 562.7L12.0 548.1L12.0 12.0L588.0 12.0L588.0 583.8L226.4 583.8L188.0 562.7Z" fill="#f3ead8" stroke="#c9b48f" stroke-width="0.8"/>
+<line x1="90.1" y1="507.8" x2="436.3" y2="103.4" stroke="#6b5537" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="267.2" y="319.6" font-size="12" fill="#6b5537" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke">about 28 km</text>
+<line x1="436.3" y1="103.4" x2="487.3" y2="108.9" stroke="#6b5537" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="465.8" y="120.1" font-size="12" fill="#6b5537" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke">about 2.7 km</text>
+<circle cx="436.3" cy="103.4" r="6.5" fill="#1a5c2a" stroke="#fff" stroke-width="1.5"/>
+<text x="424.3" y="87.4" font-size="15" font-weight="600" fill="#1a1a2e" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke">Santa Maria a Vico</text>
+<text x="424.3" y="101.4" font-size="12" fill="#6b5537" text-anchor="end" stroke="#fff" stroke-width="3" paint-order="stroke">Vigliotti and Ruotolo, 1853 to 1895</text>
+<circle cx="487.3" cy="108.9" r="6.5" fill="#1a5c2a" stroke="#fff" stroke-width="1.5"/>
+<text x="499.3" y="94.9" font-size="15" font-weight="600" fill="#1a1a2e" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">Arienzo</text>
+<text x="499.3" y="108.9" font-size="12" fill="#6b5537" text-anchor="start" stroke="#fff" stroke-width="3" paint-order="stroke">Guida, 1899 to 1904</text>
+<circle cx="464.8" cy="134.0" r="6.5" fill="#fff" stroke="#8a6410" stroke-width="3"/>
+<text x="474.8" y="160.0" font-size="15" font-weight="600" fill="#1a1a2e" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">San Felice a Cancello</text>
+<text x="474.8" y="174.0" font-size="12" fill="#6b5537" text-anchor="start" stroke="#fff" stroke-width="3" paint-order="stroke">where Antonia Vigliotti was born (probable)</text>
+<circle cx="90.1" cy="507.8" r="6.5" fill="#fff" stroke="#8a6410" stroke-width="3"/>
+<text x="90.1" y="533.8" font-size="15" font-weight="600" fill="#1a1a2e" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke">Naples</text>
+<text x="90.1" y="547.8" font-size="12" fill="#6b5537" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke">port of departure (probable)</text>
+<circle cx="14" cy="614" r="5.5" fill="#1a5c2a"/>
+<text x="24" y="618" font-size="12.5" fill="#1a1a2e">Documented place</text>
+<circle cx="152" cy="614" r="5.5" fill="#fff" stroke="#8a6410" stroke-width="2.5"/>
+<text x="162" y="618" font-size="12.5" fill="#1a1a2e">Probable</text>
+<circle cx="234" cy="614" r="3.5" fill="#6b5537"/>
+<text x="244" y="618" font-size="12.5" fill="#1a1a2e">Context</text>
+</svg>

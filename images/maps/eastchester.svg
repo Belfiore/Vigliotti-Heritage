@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 488" role="img" aria-labelledby="t-eastchester d-eastchester" class="story-map" font-family="EB Garamond, Georgia, serif">
+<title id="t-eastchester">A few streets in Eastchester</title>
+<desc id="d-eastchester">44 Brambach Avenue (documented): the family home from 1925; Immaculate Heart of Mary (documented): funeral 1944, weddings 1947 and 1951; Holy Mount Cemetery (probable): the family stone; Tuckahoe (context); Bronxville (context). Drawn from the family places dataset.</desc>
+<rect x="0" y="0" width="640" height="448" fill="#f3ead8"/>
+<line x1="295.3" y1="81.1" x2="336.0" y2="98.8" stroke="#6b5537" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="345.6" y="78.0" font-size="12" fill="#6b5537" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke">about 0.8 km</text>
+<line x1="295.3" y1="81.1" x2="314.0" y2="211.0" stroke="#6b5537" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="270.7" y="150.1" font-size="12" fill="#6b5537" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke">about 2.2 km</text>
+<circle cx="295.3" cy="81.1" r="6.5" fill="#1a5c2a" stroke="#fff" stroke-width="1.5"/>
+<text x="283.3" y="71.1" font-size="15" font-weight="600" fill="#1a1a2e" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke">44 Brambach Avenue</text>
+<text x="283.3" y="85.1" font-size="12" fill="#6b5537" text-anchor="end" stroke="#fff" stroke-width="3" paint-order="stroke">the family home from 1925</text>
+<circle cx="336.0" cy="98.8" r="6.5" fill="#1a5c2a" stroke="#fff" stroke-width="1.5"/>
+<text x="348.0" y="110.8" font-size="15" font-weight="600" fill="#1a1a2e" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">Immaculate Heart of Mary</text>
+<text x="348.0" y="124.8" font-size="12" fill="#6b5537" text-anchor="start" stroke="#fff" stroke-width="3" paint-order="stroke">funeral 1944, weddings 1947 and 1951</text>
+<circle cx="314.0" cy="211.0" r="6.5" fill="#fff" stroke="#8a6410" stroke-width="3"/>
+<text x="326.0" y="217.0" font-size="15" font-weight="600" fill="#1a1a2e" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">Holy Mount Cemetery</text>
+<text x="326.0" y="231.0" font-size="12" fill="#6b5537" text-anchor="start" stroke="#fff" stroke-width="3" paint-order="stroke">the family stone (probable)</text>
+<circle cx="197.5" cy="303.2" r="4" fill="#6b5537"/>
+<text x="187.5" y="307.2" font-size="15" font-weight="600" fill="#1a1a2e" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke">Tuckahoe</text>
+<circle cx="174.2" cy="383.0" r="4" fill="#6b5537"/>
+<text x="164.2" y="387.0" font-size="15" font-weight="600" fill="#1a1a2e" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke">Bronxville</text>
+<circle cx="14" cy="466" r="5.5" fill="#1a5c2a"/>
+<text x="24" y="470" font-size="12.5" fill="#1a1a2e">Documented place</text>
+<circle cx="152" cy="466" r="5.5" fill="#fff" stroke="#8a6410" stroke-width="2.5"/>
+<text x="162" y="470" font-size="12.5" fill="#1a1a2e">Probable</text>
+<circle cx="234" cy="466" r="3.5" fill="#6b5537"/>
+<text x="244" y="470" font-size="12.5" fill="#1a1a2e">Context</text>
+</svg>
