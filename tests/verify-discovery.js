@@ -98,13 +98,16 @@ const check = (cond, m, detail) => { if (cond) console.log('  ok   ' + m); else 
         const btn = mores.nth(i);
         if (await btn.isVisible()) await btn.click();
     }
+    // Since engine 2.3 the findings from one source share one card, each finding under it with its own headline and
+    // its own date (data-day), and a big source keeps some behind "Show all". Each finding is read on its own.
+    await page.evaluate(() => document.querySelectorAll('details.tl-findings-more').forEach(d => { d.open = true; }));
     const rendered = await page.evaluate(() => {
         const days = Array.from(document.querySelectorAll('.tl-day')).map(d => d.getAttribute('data-date'));
-        const cards = Array.from(document.querySelectorAll('.tl-card')).map(c => ({
+        const cards = Array.from(document.querySelectorAll('.tl-finding, .tl-card:not(.tl-group)')).map(c => ({
             id: c.id,
-            headline: (c.querySelector('.tl-headline') || {}).innerText || '',
-            text: c.innerText,
-            date: (c.closest('.tl-day') || {}).getAttribute && (c.closest('.tl-day').getAttribute('data-date'))
+            headline: (c.querySelector('.tl-finding-text, .tl-headline') || {}).textContent || '',
+            text: c.textContent,
+            date: c.getAttribute('data-day') || ((c.closest('.tl-day') || {}).getAttribute && c.closest('.tl-day').getAttribute('data-date'))
         }));
         const nav = Array.from(document.querySelectorAll('.main-nav a')).map(a => ({ href: a.getAttribute('href'), text: a.textContent.trim() }));
         return { days, cards, nav, title: document.title };
