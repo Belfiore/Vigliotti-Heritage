@@ -88,15 +88,46 @@
       "label_de": "Familienkarte"
     },
     {
-      "href": "family-stories.html",
-      "label": "Stories",
-      "label_de": "Geschichten",
-      "match": [
-        "immigration.html",
-        "story-hudson.html",
-        "story-four-sons.html",
-        "story-name-on-the-stone.html"
-      ]
+      "href": "immigration.html",
+      "label": "Line 18: Immigration",
+      "label_de": "Zeile 18: Einwanderung",
+      "section": "stories",
+      "story": {
+        "from": "1900",
+        "to": "1951",
+        "cover": "records/1903-roma-manifest-t715-334-image18-lines17-19-crop.jpg",
+        "summary": "How the Vigliottis came from three villages near Caserta to a few streets in Eastchester, 1900 to 1951."
+      }
+    },
+    {
+      "href": "story-hudson.html",
+      "label": "Six Generations on the Hudson",
+      "label_de": "Sechs Generationen am Hudson",
+      "section": "stories",
+      "story": {
+        "cover": "records/1938-portrait-walsh-john-j-ferry.jpg",
+        "summary": "A builder, a painter who built cars, a mayor and a judge: the Walshes and Farrells of Yonkers."
+      }
+    },
+    {
+      "href": "story-four-sons.html",
+      "label": "Four Sons in the Service",
+      "label_de": "Vier Söhne im Dienst",
+      "section": "stories",
+      "story": {
+        "cover": "images/maps/eastchester.svg",
+        "summary": "Eleven people, two sets of twins, and the war years at 44 Brambach Road."
+      }
+    },
+    {
+      "href": "story-name-on-the-stone.html",
+      "label": "The Name on the Stone",
+      "label_de": "Der Name auf dem Stein",
+      "section": "stories",
+      "story": {
+        "cover": "records/holy-mount-vigliotti-monument-panels-numbered.jpg",
+        "summary": "Why a memorial calls Vincenza \"Crisci\", and who Madeline and Louis Crisci might have been."
+      }
     },
     {
       "href": "research.html",
@@ -388,5 +419,8 @@
       "tools/",
       "data/discoveries.json"
     ]
+  },
+  "media": {
+    "viewer": true
   }
 }
