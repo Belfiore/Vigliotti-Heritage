@@ -422,5 +422,8 @@
   },
   "media": {
     "viewer": true
+  },
+  "sides": {
+    "enabled": true
   }
 }
