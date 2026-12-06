@@ -6,6 +6,7 @@
     "channel": "stable"
   },
   "admin": {"enabled": true},
+  "sides": { "enabled": true },
   "timeline": {
     "enabled": true
   },
