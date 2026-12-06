@@ -1,0 +1,1611 @@
+{
+  "assets": [
+    {
+      "id": "clean-1853-birth-vigliotti-andrea-santa-maria-a-vico-act158",
+      "file": "records/1853-birth-vigliotti-andrea-santa-maria-a-vico-act158.jpg",
+      "personIds": [
+        "andrea-vigliotti"
+      ],
+      "sourceIds": [
+        "antenati-smv-nati-1853-act158"
+      ],
+      "type": "document",
+      "title": "Civil birth act 158, Santa Maria a Vico, 30 November 1853, with the entry for Andrea Vigliotti highlighted.",
+      "title_de": "Ziviler Geburtsakt 158, Santa Maria a Vico, 30. November 1853, mit hervorgehobenem Eintrag für Andrea Vigliotti.",
+      "date": "1853-11-30",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.53,
+            "y": 0.1709,
+            "w": 0.2011,
+            "h": 0.089
+          },
+          "label": "Date of birth act 158, 30 November 1853",
+          "supports": {
+            "personId": "andrea-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed or tightened by reading the clean page; the published marked copy boxed more than the cited lines."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.53,
+            "y": 0.3004,
+            "w": 0.2011,
+            "h": 0.3295
+          },
+          "label": "Father Crescenzo Vigliotti presents the boy; mother Maria Rosa Carfora",
+          "supports": {
+            "personId": "andrea-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.7292,
+            "y": 0.53,
+            "w": 0.1508,
+            "h": 0.07
+          },
+          "label": "Baptism note naming Andrea Vigliotti",
+          "supports": {
+            "personId": "andrea-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1853-birth-vigliotti-andrea-santa-maria-a-vico-act158-continuation",
+      "file": "records/1853-birth-vigliotti-andrea-santa-maria-a-vico-act158-continuation.jpg",
+      "personIds": [
+        "andrea-vigliotti"
+      ],
+      "sourceIds": [
+        "antenati-smv-nati-1853-act158"
+      ],
+      "type": "document",
+      "title": "Continuation of act 158, including the baptism of Andrea Vigliotti the same day at Sant'Andrea Apostolo.",
+      "title_de": "Fortsetzung von Akt 158, einschließlich der Taufe von Andrea Vigliotti am selben Tag in Sant'Andrea Apostolo.",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.18,
+            "y": 0.0924,
+            "w": 0.18,
+            "h": 0.2245
+          },
+          "label": "Declaration giving the boy the name Andrea",
+          "supports": {
+            "personId": "andrea-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.17,
+            "y": 0.563,
+            "w": 0.15,
+            "h": 0.0717
+          },
+          "label": "Father's signature at the foot of the act",
+          "supports": {
+            "personId": "andrea-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1883-marriage-act3-parties",
+      "file": "records/1883-marriage-vigliotti-andrea-ruotolo-mariantonia-santa-maria-a-vico-act3-parties.png",
+      "personIds": [
+        "andrea-vigliotti",
+        "mariantonia-ruotolo"
+      ],
+      "sourceIds": [
+        "ancestry-caserta-smv-matrimoni-1883-act3"
+      ],
+      "type": "document",
+      "title": "Civil marriage act 3, Santa Maria a Vico, 18 February 1883 (the day is a careful reading), with the names, ages and parents of Andrea Vigliotti and Mariantonia Ruotolo highlighted.",
+      "title_de": "Ziviler Heiratsakt 3, Santa Maria a Vico, 18. Februar 1883 (der Tag ist eine sorgfältige Lesung), mit hervorgehobenen Namen, Altern und Eltern von Andrea Vigliotti und Mariantonia Ruotolo.",
+      "date": "1883-02-18",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.2917,
+            "y": 0.0746,
+            "w": 0.5208,
+            "h": 0.4104
+          },
+          "label": "Act 3: names, ages and parents of Andrea Vigliotti and Mariantonia Ruotolo",
+          "supports": {
+            "personId": "andrea-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1883-marriage-act3-header",
+      "file": "records/1883-marriage-vigliotti-andrea-ruotolo-mariantonia-santa-maria-a-vico-act3-header.png",
+      "personIds": [
+        "andrea-vigliotti",
+        "mariantonia-ruotolo"
+      ],
+      "sourceIds": [
+        "ancestry-caserta-smv-matrimoni-1883-act3"
+      ],
+      "type": "document",
+      "title": "The heading of act 3, including the date, read as 18 February 1883, and the parties.",
+      "title_de": "Die Überschrift von Akt 3 samt Datum, gelesen als 18. Februar 1883, und die Parteien.",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.2083,
+            "y": 0.2668,
+            "w": 0.5833,
+            "h": 0.1996
+          },
+          "label": "Act 3 heading and date, read as 18 February 1883",
+          "supports": {
+            "personId": "andrea-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.2083,
+            "y": 0.4813,
+            "w": 0.5833,
+            "h": 0.2313
+          },
+          "label": "Groom: Andrea Vigliotti, age and parents",
+          "supports": {
+            "personId": "andrea-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.2083,
+            "y": 0.7071,
+            "w": 0.5833,
+            "h": 0.2164
+          },
+          "label": "Bride: Mariantonia Ruotolo, age and parents",
+          "supports": {
+            "personId": "mariantonia-ruotolo"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1883-marriage-act3-spread",
+      "file": "records/1883-marriage-vigliotti-andrea-ruotolo-mariantonia-santa-maria-a-vico-act3-spread.png",
+      "personIds": [
+        "andrea-vigliotti",
+        "mariantonia-ruotolo"
+      ],
+      "sourceIds": [
+        "ancestry-caserta-smv-matrimoni-1883-act3"
+      ],
+      "type": "document",
+      "title": "The full left-hand page of the register, act 3, with the marriage of Andrea Vigliotti and Mariantonia Ruotolo highlighted. Act 4, on the facing page, is a different couple.",
+      "title_de": "Die volle linke Seite des Registers, Akt 3, mit hervorgehobener Heirat von Andrea Vigliotti und Mariantonia Ruotolo. Akt 4, auf der gegenüberliegenden Seite, ist ein anderes Paar.",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.224,
+            "y": 0.1399,
+            "w": 0.3104,
+            "h": 0.6772
+          },
+          "label": "Act 3 on the left-hand page: marriage of Andrea Vigliotti and Mariantonia Ruotolo",
+          "supports": {
+            "personId": "andrea-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1895-death-vigliotti-andrea-santa-maria-a-vico-act21",
+      "file": "records/1895-death-vigliotti-andrea-santa-maria-a-vico-act21.jpg",
+      "personIds": [
+        "andrea-vigliotti"
+      ],
+      "sourceIds": [
+        "familysearch-smv-morti-1895-act21"
+      ],
+      "type": "document",
+      "title": "Civil death act 21, Santa Maria a Vico, 26 February 1895, left entry, with Andrea Vigliotti highlighted.",
+      "title_de": "Ziviler Sterbeakt 21, Santa Maria a Vico, 26. Februar 1895, linker Eintrag, mit hervorgehobenem Andrea Vigliotti.",
+      "date": "1895-02-26",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0055,
+            "y": 0.0087,
+            "w": 0.5753,
+            "h": 0.6435
+          },
+          "label": "Death act 21, left entry: Andrea Vigliotti",
+          "supports": {
+            "personId": "andrea-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1856-birth-ruotolo-maria-antonia-santa-maria-a-vico-act96",
+      "file": "records/1856-birth-ruotolo-maria-antonia-santa-maria-a-vico-act96.jpg",
+      "personIds": [
+        "mariantonia-ruotolo"
+      ],
+      "sourceIds": [
+        "antenati-smv-nati-1856-act96"
+      ],
+      "type": "document",
+      "title": "Civil birth act 96, Santa Maria a Vico, 28 June 1856, with the entry for Maria Antonia Ruotolo highlighted. This is a probable identity for Vincenzo's mother.",
+      "title_de": "Ziviler Geburtsakt 96, Santa Maria a Vico, 28. Juni 1856, mit hervorgehobenem Eintrag zu Maria Antonia Ruotolo. Dies ist eine wahrscheinliche Identität für Vincenzos Mutter.",
+      "date": "1856-06-28",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.155,
+            "y": 0.1314,
+            "w": 0.2294,
+            "h": 0.4293
+          },
+          "label": "Birth act 96, upper part",
+          "supports": {
+            "personId": "mariantonia-ruotolo"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed or tightened by reading the clean page; the published marked copy boxed more than the cited lines."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.155,
+            "y": 0.5782,
+            "w": 0.2294,
+            "h": 0.1402
+          },
+          "label": "Witnesses to act 96",
+          "supports": {
+            "personId": "mariantonia-ruotolo"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.3833,
+            "y": 0.3443,
+            "w": 0.1169,
+            "h": 0.0456
+          },
+          "label": "Baptism note naming Maria Antonia Ruotolo",
+          "supports": {
+            "personId": "mariantonia-ruotolo"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h4",
+          "region": {
+            "type": "rect",
+            "x": 0.3833,
+            "y": 0.565,
+            "w": 0.1167,
+            "h": 0.1752
+          },
+          "label": "Marginal note on the facing page",
+          "supports": {
+            "personId": "mariantonia-ruotolo"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1904-death-vigliotti-antonia-arienzo-act29",
+      "file": "records/1904-death-vigliotti-antonia-arienzo-act29.png",
+      "personIds": [
+        "antonia-vigliotti"
+      ],
+      "sourceIds": [
+        "ancestry-caserta-arienzo-morti-1904-act29"
+      ],
+      "type": "document",
+      "title": "Civil death act 29, Arienzo, registered 9 June 1904, with the entry for Antonia Vigliotti highlighted.",
+      "title_de": "Ziviler Sterbeakt 29, Arienzo, eingetragen am 9. Juni 1904, mit hervorgehobenem Eintrag für Antonia Vigliotti.",
+      "date": "1904-06-09",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0729,
+            "y": 0.1213,
+            "w": 0.4823,
+            "h": 0.819
+          },
+          "label": "Death act 29, Arienzo: Antonia Vigliotti",
+          "supports": {
+            "personId": "antonia-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1899-birth-guida-pasquale-fabrizio-arienzo-twin",
+      "file": "records/1899-birth-guida-pasquale-fabrizio-arienzo-twin.png",
+      "personIds": [
+        "pasquale-fabrizio-guida"
+      ],
+      "sourceIds": [
+        "ancestry-caserta-arienzo-nati-1899-act105"
+      ],
+      "type": "document",
+      "title": "The Arienzo birth act following no. 105, 23 September 1899, recording the second twin, Pasquale Fabrizio Guida. The entry is highlighted.",
+      "title_de": "Der Geburtsakt von Arienzo im Anschluss an Nr. 105, 23. September 1899, der den zweiten Zwilling Pasquale Fabrizio Guida einträgt. Der Eintrag ist hervorgehoben.",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0979,
+            "y": 0.1586,
+            "w": 0.3708,
+            "h": 0.7519
+          },
+          "label": "Birth act of the second twin, Pasquale Fabrizio Guida",
+          "supports": {
+            "personId": "pasquale-fabrizio-guida"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1946-obituary-walsh-john-j-herald-statesman",
+      "file": "records/1946-obituary-walsh-john-j-herald-statesman.jpg",
+      "personIds": [
+        "michael-walsh",
+        "margaret-farrell-walsh",
+        "john-joseph-walsh"
+      ],
+      "sourceIds": [
+        "herald-statesman-1946-12-18-john-j-walsh"
+      ],
+      "type": "document",
+      "title": "John J. Walsh's Herald Statesman obituary of 18 December 1946, with the lines naming his parents, Michael Walsh and Margaret Farrell, highlighted.",
+      "title_de": "Nachruf auf John J. Walsh im Herald Statesman vom 18. Dezember 1946, mit hervorgehobenen Zeilen, die seine Eltern Michael Walsh und Margaret Farrell nennen.",
+      "date": "1946-12-18",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0053,
+            "y": 0.5492,
+            "w": 0.3545,
+            "h": 0.0657
+          },
+          "label": "Lines naming his parents, Michael Walsh and Margaret Farrell",
+          "supports": {
+            "personId": "john-joseph-walsh"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-clipping-historical-society-citation-judge-walsh",
+      "file": "records/clipping-historical-society-citation-judge-walsh.jpg",
+      "personIds": [
+        "william-a-walsh"
+      ],
+      "sourceIds": [
+        "clipping-historical-society-citation-walsh"
+      ],
+      "type": "document",
+      "title": "Editorial, That Historical Society Citation To Judge Walsh Is Richly Merited, from the family papers, with the lines about his approaching 92nd birthday highlighted.",
+      "title_de": "Leitartikel That Historical Society Citation To Judge Walsh Is Richly Merited, aus den Familienpapieren, mit hervorgehobenen Zeilen über seinen nahenden 92. Geburtstag.",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.1111,
+            "y": 0.654,
+            "w": 0.195,
+            "h": 0.1336
+          },
+          "label": "Lines on his approaching 92nd birthday",
+          "supports": {
+            "personId": "william-a-walsh"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed or tightened by reading the clean page; the published marked copy boxed more than the cited lines."
+        }
+      ]
+    },
+    {
+      "id": "clean-1885-birth-vigliotti-vincenzo-santa-maria-a-vico-act131",
+      "file": "records/1885-birth-vigliotti-vincenzo-santa-maria-a-vico-act131.png",
+      "personIds": [
+        "vincenzo-vigliotti"
+      ],
+      "sourceIds": [
+        "ancestry-caserta-smv-nati-1885-act131"
+      ],
+      "type": "document",
+      "title": "Civil birth act 131, Santa Maria a Vico, registered 5 July 1885, with the entry for Vincenzo Vigliotti highlighted.",
+      "title_de": "Ziviler Geburtsakt 131, Santa Maria a Vico, eingetragen am 5. Juli 1885, mit hervorgehobenem Eintrag für Vincenzo Vigliotti.",
+      "date": "1885-07-05",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.1271,
+            "y": 0.3153,
+            "w": 0.5474,
+            "h": 0.5075
+          },
+          "label": "Birth act 131: Vincenzo Vigliotti",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1903-roma-manifest-vigliotti-vincenzo-t715-334-image18-line18",
+      "file": "records/1903-roma-manifest-vigliotti-vincenzo-t715-334-image18-line18.png",
+      "personIds": [
+        "vincenzo-vigliotti"
+      ],
+      "sourceIds": [
+        "ancestry-roma-manifest-1903"
+      ],
+      "type": "document",
+      "title": "S.S. Roma passenger manifest, NARA T715 roll 334, Ancestry image 18 of 76, arrived 1 April 1903, with line 18 for Vincenzo Vigliotti highlighted.",
+      "title_de": "Passagierliste der S.S. Roma, NARA T715 Rolle 334, Ancestry-Bild 18 von 76, Ankunft 1. April 1903, mit hervorgehobener Zeile 18 für Vincenzo Vigliotti.",
+      "date": "1903-04-01",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0475,
+            "y": 0.6083,
+            "w": 0.9315,
+            "h": 0.0208
+          },
+          "label": "Line 18: Vincenzo Vigliotti, age 17",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed or tightened by reading the clean page; the published marked copy boxed more than the cited lines."
+        }
+      ]
+    },
+    {
+      "id": "clean-holy-mount-vigliotti-monument-vincenzo-vincenza",
+      "file": "records/holy-mount-vigliotti-monument-vincenzo-vincenza.jpg",
+      "personIds": [
+        "vincenzo-vigliotti",
+        "vincenza-guida"
+      ],
+      "sourceIds": [
+        "findagrave-vincenzo-holy-mount-274611808",
+        "findagrave-vincenza-holy-mount-274611773"
+      ],
+      "type": "document",
+      "title": "Family monument headed VIGLIOTTI at Holy Mount Cemetery, Eastchester, with the panels for Vincenzo and Vincenza highlighted.",
+      "title_de": "Familiengrabstein mit der Überschrift VIGLIOTTI auf dem Holy Mount Cemetery, Eastchester, mit hervorgehobenen Tafeln für Vincenzo und Vincenza.",
+      "date": "1944-04-24",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.4818,
+            "y": 0.395,
+            "w": 0.1591,
+            "h": 0.1277
+          },
+          "label": "Vincenza panel",
+          "supports": {
+            "personId": "vincenza-guida"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed or tightened by reading the clean page; the published marked copy boxed more than the cited lines."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.4818,
+            "y": 0.5218,
+            "w": 0.1591,
+            "h": 0.1277
+          },
+          "label": "Vincenzo panel",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1888-birth-vigliotti-giuseppe-smv-act54-familysearch-index",
+      "file": "records/1888-birth-vigliotti-giuseppe-smv-act54-familysearch-index.jpg",
+      "personIds": [
+        "giuseppe-vigliotti"
+      ],
+      "sourceIds": [
+        "familysearch-smv-nati-1888-giuseppe-act54"
+      ],
+      "type": "document",
+      "title": "FamilySearch index of birth act 54, Santa Maria a Vico, 9 March 1888, with Giuseppe Vigliotti highlighted.",
+      "title_de": "FamilySearch-Index des Geburtsakts 54, Santa Maria a Vico, 9. März 1888, mit hervorgehobenem Giuseppe Vigliotti.",
+      "date": "1888-03-09",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.3968,
+            "y": 0.4039,
+            "w": 0.5937,
+            "h": 0.4727
+          },
+          "label": "Giuseppe Vigliotti, birth 9 Mar 1888, certificate 54",
+          "supports": {
+            "personId": "giuseppe-vigliotti"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1899-birth-guida-vincenza-pasqualina-arienzo-act105",
+      "file": "records/1899-birth-guida-vincenza-pasqualina-arienzo-act105.png",
+      "personIds": [
+        "vincenza-guida"
+      ],
+      "sourceIds": [
+        "ancestry-caserta-arienzo-nati-1899-act105"
+      ],
+      "type": "document",
+      "title": "Civil birth act 105, Arienzo, registered 23 September 1899, with the entry for Vincenza Pasqualina Guida highlighted.",
+      "title_de": "Ziviler Geburtsakt 105, Arienzo, eingetragen am 23. September 1899, mit hervorgehobenem Eintrag für Vincenza Pasqualina Guida.",
+      "date": "1899-09-23",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.3469,
+            "y": 0.2799,
+            "w": 0.5375,
+            "h": 0.4897
+          },
+          "label": "Birth act 105, Arienzo: Vincenza Pasqualina Guida",
+          "supports": {
+            "personId": "vincenza-guida"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-family-papers-john-j-walsh-annie-fegan-note",
+      "file": "records/family-papers-john-j-walsh-annie-fegan-note.jpg",
+      "personIds": [
+        "annie-fegan-walsh"
+      ],
+      "sourceIds": [
+        "family-papers-walsh-farrell-2026"
+      ],
+      "type": "document",
+      "title": "Typed note in the family papers on John J. Walsh's automobile work and his marriage to Annie Fegan in 1880, with the marriage lines highlighted.",
+      "title_de": "Maschinengeschriebene Notiz in den Familienpapieren über die Arbeit von John J. Walsh an Automobilen und seine Heirat mit Annie Fegan 1880, mit hervorgehobenen Heiratszeilen.",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0,
+            "y": 0.5289,
+            "w": 0.8327,
+            "h": 0.2488
+          },
+          "label": "Marriage of John and Annie Fegan, 1880, and Annie's death in 1929",
+          "supports": {
+            "personId": "annie-fegan-walsh"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed or tightened by reading the clean page; the published marked copy boxed more than the cited lines."
+        }
+      ]
+    },
+    {
+      "id": "clean-1942-draft-vigliotti-alphonse-sr-scarsdale",
+      "file": "records/1942-draft-vigliotti-alphonse-sr-scarsdale.jpg",
+      "personIds": [],
+      "sourceIds": [
+        "ancestry-wwii-draft-alphonse-vigliotti-1942"
+      ],
+      "title": "World War II draft registration, Alphonse John Vigliotti, 15 February 1942",
+      "date": "1942-02-15",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.5584,
+            "w": 0.9175,
+            "h": 0.0325
+          },
+          "label": "Birth Place",
+          "supports": {
+            "personId": "alphonse-j-vigliotti-sr"
+          },
+          "transcription": "Birth Place Scarsdale, N. Y.",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.0171,
+            "y": 0.6061,
+            "w": 0.9161,
+            "h": 0.0325
+          },
+          "label": "Residence Place",
+          "supports": {
+            "personId": "alphonse-j-vigliotti-sr"
+          },
+          "transcription": "Residence Place Eastchester, Westch Co., New York",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.0171,
+            "y": 0.6558,
+            "w": 0.9161,
+            "h": 0.0801
+          },
+          "label": "Registration Date and Place",
+          "supports": {
+            "personId": "alphonse-j-vigliotti-sr"
+          },
+          "transcription": "Registration Date 15 Feb 1942; Registration Place Tuckahoe, Westchester, New York, USA",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h4",
+          "region": {
+            "type": "rect",
+            "x": 0.0171,
+            "y": 0.7532,
+            "w": 0.9161,
+            "h": 0.0325
+          },
+          "label": "Employer",
+          "supports": {
+            "personId": "alphonse-j-vigliotti-sr"
+          },
+          "transcription": "Employer Buymore Foods 58 East Parkway, Scarsdale, N.y.",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1903-passenger-index-vigliotti-vincenzo-roma",
+      "file": "records/1903-passenger-index-vigliotti-vincenzo-roma.jpg",
+      "personIds": [],
+      "sourceIds": [
+        "ancestry-passenger-list-roma-1903"
+      ],
+      "title": "New York arriving passenger list, Vincenzo Vigliotti, ship Roma, 1 April 1903",
+      "date": "1903-04-01",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.5087,
+            "w": 0.9175,
+            "h": 0.0325
+          },
+          "label": "Age",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "transcription": "Age 17",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.5584,
+            "w": 0.9175,
+            "h": 0.0801
+          },
+          "label": "Birth Date and Arrival Date",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "transcription": "Birth Date abt 1886; Arrival Date 1 Apr 1903",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.0171,
+            "y": 0.7532,
+            "w": 0.9161,
+            "h": 0.0346
+          },
+          "label": "Ship Name",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "transcription": "Ship Name Roma",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1917-18-draft-wwi-vigliotti-vincenzo-scarsdale-ave",
+      "file": "records/1917-18-draft-wwi-vigliotti-vincenzo-scarsdale-ave.jpg",
+      "personIds": [],
+      "sourceIds": [
+        "ancestry-wwi-draft-vincenzo-vigliotti-1917-18"
+      ],
+      "title": "World War I draft registration, Vincenzo Vigliotti, 1917 to 1918",
+      "date": "1917",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0171,
+            "y": 0.4784,
+            "w": 0.9161,
+            "h": 0.0325
+          },
+          "label": "Birth Date",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "transcription": "Birth Date 5 Jul 1885",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.5758,
+            "w": 0.9175,
+            "h": 0.0823
+          },
+          "label": "Street Address and Residence Place",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "transcription": "Street Address Scarsdle Ave; Residence Place Westchester County, New York, USA",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.6732,
+            "w": 0.9175,
+            "h": 0.0325
+          },
+          "label": "Draft Board",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "transcription": "Draft Board 6",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h4",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.9156,
+            "w": 0.9189,
+            "h": 0.0325
+          },
+          "label": "Relative",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "transcription": "Relative Vicenza Vigliotti",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1942-draft-wwii-vigliotti-vincenzo-scarsdale",
+      "file": "records/1942-draft-wwii-vigliotti-vincenzo-scarsdale.jpg",
+      "personIds": [],
+      "sourceIds": [
+        "ancestry-wwii-draft-vincenzo-vigliotti-1942"
+      ],
+      "title": "World War II draft registration, Vincenzo Vigliotti, 1942 (the \"old man's\" draft)",
+      "date": "1942",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.5087,
+            "w": 0.9175,
+            "h": 0.0325
+          },
+          "label": "Birth Date",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "transcription": "Birth Date 7 Jul 1885",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.5584,
+            "w": 0.9175,
+            "h": 0.0325
+          },
+          "label": "Birth Place",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "transcription": "Birth Place Buffalo, Italy",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.0171,
+            "y": 0.6061,
+            "w": 0.9161,
+            "h": 0.0325
+          },
+          "label": "Residence Place",
+          "supports": {
+            "personId": "vincenzo-vigliotti"
+          },
+          "transcription": "Residence Place Scarsdale, New York, USA",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1940-draft-walsh-william-a-jr-yonkers",
+      "file": "records/1940-draft-walsh-william-a-jr-yonkers.jpg",
+      "personIds": [],
+      "sourceIds": [
+        "ancestry-wwii-draft-william-a-walsh-jr-1940"
+      ],
+      "title": "World War II draft registration, William A. Walsh Jr., 16 October 1940",
+      "date": "1940-10-16",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.5087,
+            "w": 0.9175,
+            "h": 0.0325
+          },
+          "label": "Birth Date",
+          "supports": {
+            "personId": "william-a-walsh-jr"
+          },
+          "transcription": "Birth Date 10 May 1914",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.5584,
+            "w": 0.9175,
+            "h": 0.0325
+          },
+          "label": "Birth Place",
+          "supports": {
+            "personId": "william-a-walsh-jr"
+          },
+          "transcription": "Birth Place Yonkers, N. Y.",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.0171,
+            "y": 0.6558,
+            "w": 0.9161,
+            "h": 0.1299
+          },
+          "label": "Registration Date, Place and Employer",
+          "supports": {
+            "personId": "william-a-walsh-jr"
+          },
+          "transcription": "Registration Date 16 Oct 1940; Registration Place Yonker, New York, USA; Employer Walsh Baird Home & Cameran",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1946-death-index-walsh-john-j-yonkers-cert74279",
+      "file": "records/1946-death-index-walsh-john-j-yonkers-cert74279.jpg",
+      "personIds": [],
+      "sourceIds": [
+        "ancestry-ny-death-index-john-j-walsh-1946"
+      ],
+      "title": "New York death index, John J Walsh, 17 December 1946, Yonkers, certificate 74279",
+      "date": "1946-12-17",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.3983,
+            "w": 0.9175,
+            "h": 0.0476
+          },
+          "label": "Age",
+          "supports": {
+            "personId": "john-joseph-walsh"
+          },
+          "transcription": "Age 86",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.4632,
+            "w": 0.9175,
+            "h": 0.0476
+          },
+          "label": "Birth Date",
+          "supports": {
+            "personId": "john-joseph-walsh"
+          },
+          "transcription": "Birth Date abt 1860",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.0171,
+            "y": 0.5281,
+            "w": 0.9161,
+            "h": 0.1299
+          },
+          "label": "Death Date, Place and Certificate Number",
+          "supports": {
+            "personId": "john-joseph-walsh"
+          },
+          "transcription": "Death Date 17 Dec 1946; Death Place Yonkers, New York, USA; Certificate Number 74279",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1930-census-walsh-thomas-a-yonkers-buena-vista-ave",
+      "file": "records/1930-census-walsh-thomas-a-yonkers-buena-vista-ave.jpg",
+      "personIds": [],
+      "sourceIds": [
+        "ancestry-census-1930-thomas-a-walsh"
+      ],
+      "title": "1930 census, Thomas A Walsh, Buena Vista Avenue, Yonkers",
+      "date": "1930",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.4134,
+            "w": 0.9175,
+            "h": 0.0498
+          },
+          "label": "Birth Year",
+          "supports": {
+            "personId": "thomas-a-walsh"
+          },
+          "transcription": "Birth Year abt 1864",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.0156,
+            "y": 0.5758,
+            "w": 0.9175,
+            "h": 0.0325
+          },
+          "label": "Age in 1930",
+          "supports": {
+            "personId": "thomas-a-walsh"
+          },
+          "transcription": "Age in 1930 66",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.0171,
+            "y": 0.7706,
+            "w": 0.9161,
+            "h": 0.0325
+          },
+          "label": "Home in 1930",
+          "supports": {
+            "personId": "thomas-a-walsh"
+          },
+          "transcription": "Home in 1930 Yonkers, Westchester, New York, USA",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h4",
+          "region": {
+            "type": "rect",
+            "x": 0.0171,
+            "y": 0.868,
+            "w": 0.9161,
+            "h": 0.0823
+          },
+          "label": "Street Address and Ward",
+          "supports": {
+            "personId": "thomas-a-walsh"
+          },
+          "transcription": "Street Address Buena Vista Avenue; Ward of City First",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "clean-1900-arrival-index-guida-alfonso-burgundia",
+      "file": "records/1900-arrival-index-guida-alfonso-burgundia.jpg",
+      "personIds": [],
+      "sourceIds": [
+        "ellis-island-arrival-alfonso-guida-1900"
+      ],
+      "title": "Ellis Island arrival record index, Alfonso Guida, ship Burgundia, 2 October 1900",
+      "date": "1900-10-02",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0278,
+            "y": 0.4851,
+            "w": 0.171,
+            "h": 0.0879
+          },
+          "label": "Date of Arrival",
+          "supports": {
+            "personId": "alfonso-guida"
+          },
+          "transcription": "Date of Arrival 2 October 1900",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.4992,
+            "y": 0.4851,
+            "w": 0.1735,
+            "h": 0.0879
+          },
+          "label": "Marital Status",
+          "supports": {
+            "personId": "alfonso-guida"
+          },
+          "transcription": "Marital Status Married",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h3",
+          "region": {
+            "type": "rect",
+            "x": 0.7381,
+            "y": 0.4851,
+            "w": 0.1702,
+            "h": 0.0879
+          },
+          "label": "Year of Birth",
+          "supports": {
+            "personId": "alfonso-guida"
+          },
+          "transcription": "Year of Birth 1866",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h4",
+          "region": {
+            "type": "rect",
+            "x": 0.0278,
+            "y": 0.6116,
+            "w": 0.1702,
+            "h": 0.0879
+          },
+          "label": "Last Residence Place",
+          "supports": {
+            "personId": "alfonso-guida"
+          },
+          "transcription": "Last Residence Place Aninzo",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h5",
+          "region": {
+            "type": "rect",
+            "x": 0.4992,
+            "y": 0.7346,
+            "w": 0.1735,
+            "h": 0.0879
+          },
+          "label": "Age at Arrival",
+          "supports": {
+            "personId": "alfonso-guida"
+          },
+          "transcription": "Age At Arrival 34",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        },
+        {
+          "id": "h6",
+          "region": {
+            "type": "rect",
+            "x": 0.7381,
+            "y": 0.8612,
+            "w": 0.1702,
+            "h": 0.0879
+          },
+          "label": "Ship Name",
+          "supports": {
+            "personId": "alfonso-guida"
+          },
+          "transcription": "Ship / Plane Name Burgundia",
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Sebastian Belfiore",
+          "method": "recovered-from-published-marked-copy",
+          "note": "Same place as the box already published on the marked copy; crop checked on the contact sheet."
+        }
+      ]
+    },
+    {
+      "id": "records-1938-clipping-ferry-john-j-walsh",
+      "file": "records/1938-clipping-ferry-john-j-walsh.jpg",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.2862,
+            "y": 0.03,
+            "w": 0.6617,
+            "h": 0.0387
+          },
+          "label": "Caption: John J. Walsh, president of the Yonkers Ferry Company, for whom the boat is named",
+          "supports": {
+            "personId": "john-joseph-walsh"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed by reading the page."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.6286,
+            "y": 0.5479,
+            "w": 0.3674,
+            "h": 0.0286
+          },
+          "label": "The new boat is named after the president of the ferry company",
+          "supports": {
+            "personId": "john-joseph-walsh"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed by reading the page."
+        }
+      ]
+    },
+    {
+      "id": "records-1961-eye-on-yonkers-fuller-and-walsh",
+      "file": "records/1961-eye-on-yonkers-fuller-and-walsh.jpg",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.2143,
+            "y": 0.575,
+            "w": 0.3757,
+            "h": 0.0559
+          },
+          "label": "The firm comprised William F. Fuller and John J. Walsh",
+          "supports": {
+            "personId": "john-joseph-walsh"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed by reading the page."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.5996,
+            "y": 0.5161,
+            "w": 0.3624,
+            "h": 0.1188
+          },
+          "label": "Mr. Walsh, older brother of former City Manager William A. Walsh, later president of the Yonkers Ferry Corporation",
+          "supports": {
+            "personId": "john-joseph-walsh"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed by reading the page."
+        }
+      ]
+    },
+    {
+      "id": "records-clipping-judge-walsh-sworn-in-as-justice",
+      "file": "records/clipping-judge-walsh-sworn-in-as-justice.jpg",
+      "highlights": [
+        {
+          "id": "h1",
+          "region": {
+            "type": "rect",
+            "x": 0.0,
+            "y": 0.1898,
+            "w": 0.2902,
+            "h": 0.1531
+          },
+          "label": "Justice William Walsh Jr. sworn in as a State Supreme Court justice",
+          "supports": {
+            "personId": "william-a-walsh-jr"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed by reading the page."
+        },
+        {
+          "id": "h2",
+          "region": {
+            "type": "rect",
+            "x": 0.0,
+            "y": 0.6198,
+            "w": 0.2983,
+            "h": 0.0958
+          },
+          "label": "Justice Walsh's father, William A. Walsh Sr., city manager, mayor and judge of Yonkers",
+          "supports": {
+            "personId": "william-a-walsh"
+          },
+          "verification": "verified",
+          "locatedBy": "stuart",
+          "verifiedBy": "Stuart (research bot), on Sebastian Belfiore's instruction of 5 December 2026",
+          "method": "read against the page and crop checked with tools/check-highlights.py",
+          "note": "Placed by reading the page."
+        }
+      ]
+    },
+    {
+      "id": "records-clipping-william-walsh-and-son",
+      "file": "records/clipping-william-walsh-and-son.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "Scrapbook heading lettering and the edge of a photo caption; there is no entry to mark."
+    },
+    {
+      "id": "records-family-papers-john-j-walsh-biography",
+      "file": "records/family-papers-john-j-walsh-biography.jpg",
+      "highlightsNeeded": false,
+      "highlightNote": "One typed page about John J. Walsh; the whole page is the evidence."
+    }
+  ]
+}
