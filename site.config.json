@@ -271,6 +271,7 @@
     "legendNote_de": "Durchgezogene Linien verbinden belegte Eltern, Kinder und Ehepaare. Ehren Vigliotti ist als wahrscheinliches Kind von Alphonse Jr. und Barbara verbunden."
   },
   "map": {
+    "followBar": true,
     "home": {
       "name": "Westchester County, New York",
       "bounds": [
