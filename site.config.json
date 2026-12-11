@@ -288,7 +288,7 @@
       ],
       "name_de": "Westchester County, New York"
     },
-    "historicMaps": null,
+    "historicMaps": "vintage",
     "branches": [
       {
         "id": "vigliotti",
