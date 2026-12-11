@@ -272,6 +272,8 @@
   },
   "map": {
     "followBar": true,
+    "maptilerKey": "DmGXe7VpArzLD0VzWdx3",
+    "googleEmbedKey": "AIzaSyCSMoLXPXC1CSKplulHbMNMXbhY2JBZIqM",
     "home": {
       "name": "Westchester County, New York",
       "bounds": [
