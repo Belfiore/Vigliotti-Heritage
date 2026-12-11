@@ -56,7 +56,19 @@
       "blurb": "The Sicilian town where Pasquale \"Pat\" Fucale was born.",
       "name_de": "Cattolica Eraclea, Agrigento, Sizilien",
       "historicName_de": "Cattolica Eraclea, Agrigento, Sizilien",
-      "blurb_de": "Der sizilianische Ort, in dem Pasquale „Pat“ Fucale geboren wurde."
+      "blurb_de": "Der sizilianische Ort, in dem Pasquale „Pat“ Fucale geboren wurde.",
+      "streetView": {
+        "targetLat": 37.44084,
+        "targetLng": 13.392054,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "montreal",
@@ -95,7 +107,19 @@
       ],
       "blurb": "Where the Fucale family first settled after leaving Sicily.",
       "name_de": "Montreal, Kanada",
-      "blurb_de": "Wo sich die Familie Fucale nach dem Verlassen Siziliens zuerst niederließ."
+      "blurb_de": "Wo sich die Familie Fucale nach dem Verlassen Siziliens zuerst niederließ.",
+      "streetView": {
+        "targetLat": 45.5031824,
+        "targetLng": -73.5698065,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "white-plains-ny",
@@ -188,7 +212,19 @@
       ],
       "blurb": "Where the Fucale family settled after Montreal. Justice William A. Walsh Jr. was sworn in at the County Courthouse here.",
       "name_de": "White Plains, New York",
-      "blurb_de": "Wo sich die Familie Fucale nach der Zeit in Montreal niederließ. Richter William A. Walsh Jr. wurde hier im County Courthouse vereidigt."
+      "blurb_de": "Wo sich die Familie Fucale nach der Zeit in Montreal niederließ. Richter William A. Walsh Jr. wurde hier im County Courthouse vereidigt.",
+      "streetView": {
+        "targetLat": 41.0339862,
+        "targetLng": -73.7629097,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "valhalla-ny",
@@ -244,7 +280,19 @@
       ],
       "blurb": "The Westchester town where Pat Fucale lived in later life and died.",
       "name_de": "Valhalla, New York",
-      "blurb_de": "Der Ort in Westchester, in dem Pat Fucale im späteren Leben wohnte und starb."
+      "blurb_de": "Der Ort in Westchester, in dem Pat Fucale im späteren Leben wohnte und starb.",
+      "streetView": {
+        "targetLat": 41.075213,
+        "targetLng": -73.7750061,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "holy-name-of-jesus-valhalla",
@@ -285,7 +333,20 @@
       "modernAddress": "2 Broadway, Valhalla, NY 10595",
       "blurb": "The church in Valhalla where Pat ushered and where his funeral mass was held.",
       "name_de": "Kirche zum Heiligen Namen Jesu, Valhalla, New York",
-      "blurb_de": "Die Kirche in Valhalla, in der Pat Platzanweiser war und in der seine Totenmesse stattfand."
+      "blurb_de": "Die Kirche in Valhalla, in der Pat Platzanweiser war und in der seine Totenmesse stattfand.",
+      "streetView": {
+        "targetLat": 41.0722644,
+        "targetLng": -73.769666,
+        "panoLat": 41.072069,
+        "panoLng": -73.769792,
+        "heading": 26,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2016-08",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 24 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "gate-of-heaven-hawthorne",
@@ -365,7 +426,20 @@
       "modernAddress": "10 W Stevens Avenue, Hawthorne, NY 10532",
       "blurb": "The cemetery in Hawthorne where Pat Fucale was buried.",
       "name_de": "Friedhof Gate of Heaven, Hawthorne, New York",
-      "blurb_de": "Der Friedhof in Hawthorne, auf dem Pat Fucale beigesetzt wurde."
+      "blurb_de": "Der Friedhof in Hawthorne, auf dem Pat Fucale beigesetzt wurde.",
+      "streetView": {
+        "targetLat": 41.0880892,
+        "targetLng": -73.7953913,
+        "panoLat": 41.088089,
+        "panoLng": -73.795036,
+        "heading": 270,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2022-05",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 30 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "bronxville-ny",
@@ -464,7 +538,19 @@
       ],
       "blurb": "The Westchester village where Patricia Morrisey Walsh was born.",
       "name_de": "Bronxville, New York",
-      "blurb_de": "Das Dorf in Westchester, in dem Patricia Morrisey Walsh geboren wurde."
+      "blurb_de": "Das Dorf in Westchester, in dem Patricia Morrisey Walsh geboren wurde.",
+      "streetView": {
+        "targetLat": 40.9381544,
+        "targetLng": -73.8320784,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "yonkers-ny",
@@ -678,7 +764,19 @@
       ],
       "blurb": "The city where Paul H. Walsh was born.",
       "name_de": "Yonkers, New York",
-      "blurb_de": "Die Stadt, in der Paul H. Walsh geboren wurde."
+      "blurb_de": "Die Stadt, in der Paul H. Walsh geboren wurde.",
+      "streetView": {
+        "targetLat": 40.9312099,
+        "targetLng": -73.8987469,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "larchmont-ny",
@@ -717,7 +815,19 @@
       ],
       "blurb": "Where Patricia and Paul Walsh raised their children.",
       "name_de": "Larchmont, New York",
-      "blurb_de": "Wo Patricia und Paul Walsh ihre Kinder großzogen."
+      "blurb_de": "Wo Patricia und Paul Walsh ihre Kinder großzogen.",
+      "streetView": {
+        "targetLat": 40.9278769,
+        "targetLng": -73.7517983,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "rye-ny",
@@ -777,7 +887,19 @@
       ],
       "blurb": "Where Patricia and Paul Walsh lived in later life.",
       "name_de": "Rye, New York",
-      "blurb_de": "Wo Patricia und Paul Walsh im späteren Leben wohnten."
+      "blurb_de": "Wo Patricia und Paul Walsh im späteren Leben wohnten.",
+      "streetView": {
+        "targetLat": 40.9821371,
+        "targetLng": -73.6840902,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "santa-maria-a-vico",
@@ -947,7 +1069,19 @@
       ],
       "name_de": "Santa Maria a Vico, Caserta, Campania, Italien",
       "historicName_de": "Santa Maria a Vico, Caserta, Campania",
-      "blurb_de": "Ein kampanischer Ort nahe Neapel und der Geburtsort von Vincenzo Vigliotti, bestätigt durch seinen zivilen Geburtsakt von 1885. Seine Eltern, Andrea Vigliotti und Mariantonia Ruotolo, heirateten im Februar 1883 im Rathaus. Andrea wurde 1853 in derselben Straße, der Strada Rusciano, geboren und starb am 26. Februar 1895 im Ort. Ein jüngerer Sohn, Giuseppe, wurde dort 1888 geboren. Mariantonia wurde wahrscheinlich 1856 dort geboren."
+      "blurb_de": "Ein kampanischer Ort nahe Neapel und der Geburtsort von Vincenzo Vigliotti, bestätigt durch seinen zivilen Geburtsakt von 1885. Seine Eltern, Andrea Vigliotti und Mariantonia Ruotolo, heirateten im Februar 1883 im Rathaus. Andrea wurde 1853 in derselben Straße, der Strada Rusciano, geboren und starb am 26. Februar 1895 im Ort. Ein jüngerer Sohn, Giuseppe, wurde dort 1888 geboren. Mariantonia wurde wahrscheinlich 1856 dort geboren.",
+      "streetView": {
+        "targetLat": 41.0268566,
+        "targetLng": 14.4651862,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "arienzo",
@@ -1045,7 +1179,19 @@
       ],
       "name_de": "Arienzo, Caserta, Campania, Italien",
       "historicName_de": "Arienzo, Caserta, Campania",
-      "blurb_de": "Ein kampanischer Ort neben Santa Maria a Vico. Vincenza Pasqualina Guida und ihr Zwillingsbruder Pasquale Fabrizio wurden hier am 21. September 1899 geboren. Ihre Mutter, Antonia Vigliotti, starb hier 1904."
+      "blurb_de": "Ein kampanischer Ort neben Santa Maria a Vico. Vincenza Pasqualina Guida und ihr Zwillingsbruder Pasquale Fabrizio wurden hier am 21. September 1899 geboren. Ihre Mutter, Antonia Vigliotti, starb hier 1904.",
+      "streetView": {
+        "targetLat": 41.0242566,
+        "targetLng": 14.4970522,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "brambach-ave-eastchester",
@@ -1098,7 +1244,20 @@
       "historicName_de": "44 Brambach Avenue (also Brambach Road), Eastchester, New York",
       "address_de": "44 Brambach Avenue, Eastchester, New York",
       "todayNote_de": "Nominatim setzt 44 Brambach Avenue in das Village of Scarsdale, ZIP 10583, an die Grenze zu Eastchester. Die Volkszählung von 1930 und spätere Zeitungsmeldungen sagen 44 Brambach Avenue oder Road, Eastchester. Ein Artikel von 1942 sagt 40 Brambach Road. Ob das heutige Haus dasselbe Gebäude ist, ist nicht bekannt.",
-      "blurb_de": "Das Zuhause der Familie Vigliotti in den Volkszählungen von 1930 und 1940, und in den 1940er Jahren weiterhin als Adresse von Vincent und Vincenza genannt."
+      "blurb_de": "Das Zuhause der Familie Vigliotti in den Volkszählungen von 1930 und 1940, und in den 1940er Jahren weiterhin als Adresse von Vincent und Vincenza genannt.",
+      "streetView": {
+        "targetLat": 40.9844055,
+        "targetLng": -73.8075141,
+        "panoLat": 40.984602,
+        "panoLng": -73.807429,
+        "heading": 198,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2026-06",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 23 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "eastchester-ny",
@@ -1210,7 +1369,19 @@
       ],
       "name_de": "Eastchester, New York",
       "historicName_de": "Town of Eastchester, Westchester County, New York",
-      "blurb_de": "Der Ort, an dem Alphonse J. Vigliotti Sr. geboren wurde und an dem die Familie in der Brambach Avenue wohnte."
+      "blurb_de": "Der Ort, an dem Alphonse J. Vigliotti Sr. geboren wurde und an dem die Familie in der Brambach Avenue wohnte.",
+      "streetView": {
+        "targetLat": 40.9610563,
+        "targetLng": -73.8064739,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "dobbs-ferry-ny",
@@ -1253,7 +1424,19 @@
       ],
       "name_de": "Dobbs Ferry, New York",
       "historicName_de": "Village of Dobbs Ferry, Town of Greenburgh, New York",
-      "blurb_de": "Alphonse J. Vigliotti Sr. starb am 1. Januar 2011 im Dobbs Ferry Hospital."
+      "blurb_de": "Alphonse J. Vigliotti Sr. starb am 1. Januar 2011 im Dobbs Ferry Hospital.",
+      "streetView": {
+        "targetLat": 41.0145418,
+        "targetLng": -73.872635,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "mount-pleasant-ny",
@@ -1298,7 +1481,20 @@
       "name_de": "Krankenhaus Grasslands, Mount Pleasant, New York",
       "historicName_de": "Grasslands Hospital, Town of Mount Pleasant, New York",
       "todayNote_de": "Nominatim gibt diesen Campus jetzt als Westchester Medical Center, Woods Road, Hawthorne, in der Town of Mount Pleasant aus. Das Grasslands Hospital stand auf diesem Gelände.",
-      "blurb_de": "Vincent Vigliotti starb hier am 24. April 1944. Der Sterbeindex des Staates New York verzeichnet den Tod in Mount Pleasant; der Scarsdale Inquirer nennt das Grasslands Hospital."
+      "blurb_de": "Vincent Vigliotti starb hier am 24. April 1944. Der Sterbeindex des Staates New York verzeichnet den Tod in Mount Pleasant; der Scarsdale Inquirer nennt das Grasslands Hospital.",
+      "streetView": {
+        "targetLat": 41.087434,
+        "targetLng": -73.8066939,
+        "panoLat": 41.087187,
+        "panoLng": -73.80671,
+        "heading": 3,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2017-10",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 28 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "immaculate-heart-of-mary-scarsdale",
@@ -1415,7 +1611,20 @@
       ],
       "name_de": "Immaculate Heart of Mary Church, Scarsdale, New York",
       "historicName_de": "Church of the Immaculate Heart of Mary, Scarsdale, New York",
-      "blurb_de": "Die Pfarrkirche für mehrere Hochzeiten und Beerdigungen der Familien Vigliotti und Walsh."
+      "blurb_de": "Die Pfarrkirche für mehrere Hochzeiten und Beerdigungen der Familien Vigliotti und Walsh.",
+      "streetView": {
+        "targetLat": 40.9816993,
+        "targetLng": -73.7992601,
+        "panoLat": 40.981924,
+        "panoLng": -73.799141,
+        "heading": 202,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2026-06",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 27 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "greenwood-union-cemetery-rye",
@@ -1457,7 +1666,20 @@
       ],
       "name_de": "Friedhof Greenwood Union, Rye, New York",
       "historicName_de": "Friedhof Greenwood Union, Rye, New York",
-      "blurb_de": "Paul H. Walsh wurde hier 2019 begraben."
+      "blurb_de": "Paul H. Walsh wurde hier 2019 begraben.",
+      "streetView": {
+        "targetLat": 40.9786508,
+        "targetLng": -73.7016038,
+        "panoLat": 40.978604,
+        "panoLng": -73.701587,
+        "heading": 345,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2022-06",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 5 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "mount-vernon-ny",
@@ -1498,7 +1720,19 @@
       ],
       "name_de": "Mount Vernon, New York",
       "historicName_de": "City of Mount Vernon, Westchester County, New York",
-      "blurb_de": "Augusta R. Ehrenfels war aus Mount Vernon, als sie 1949 starb."
+      "blurb_de": "Augusta R. Ehrenfels war aus Mount Vernon, als sie 1949 starb.",
+      "streetView": {
+        "targetLat": 40.9125085,
+        "targetLng": -73.8386504,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "ardmore-ireland",
@@ -1542,7 +1776,19 @@
       "name_de": "Ardmore, County Waterford, Irland",
       "historicName_de": "Ardmore, Irland",
       "todayNote_de": "Der Nachruf von 1916 nennt nur Ardmore, Irland, und gibt die Grafschaft nicht an. Diese Koordinaten gelten für das Dorf Ardmore in der Grafschaft Waterford, den üblichen Ort dieses Namens.",
-      "blurb_de": "Michael Walsh wurde laut seinem Nachruf im Yonkers Statesman von 1916 im Jahr 1837 hier geboren."
+      "blurb_de": "Michael Walsh wurde laut seinem Nachruf im Yonkers Statesman von 1916 im Jahr 1837 hier geboren.",
+      "streetView": {
+        "targetLat": 51.9508055,
+        "targetLng": -7.7255148,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "huntingdon-quebec",
@@ -1603,7 +1849,19 @@
       ],
       "name_de": "Huntingdon, Québec, Kanada",
       "historicName_de": "Huntingdon, Kanada-Ost",
-      "blurb_de": "Catherine Jane Cleary wurde 1845 hier geboren, und sie und Samuel J. Hingston haben 1872 hier geheiratet."
+      "blurb_de": "Catherine Jane Cleary wurde 1845 hier geboren, und sie und Samuel J. Hingston haben 1872 hier geheiratet.",
+      "streetView": {
+        "targetLat": 45.087339,
+        "targetLng": -74.173851,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "port-henry-ny",
@@ -1645,7 +1903,19 @@
       ],
       "name_de": "Port Henry, New York",
       "historicName_de": "Port Henry, Town of Moriah, Essex County, New York",
-      "blurb_de": "Ein Eintrag bei Find a Grave nennt Port Henry als Geburtsort von Clara F. Hingston im Jahr 1885."
+      "blurb_de": "Ein Eintrag bei Find a Grave nennt Port Henry als Geburtsort von Clara F. Hingston im Jahr 1885.",
+      "streetView": {
+        "targetLat": 44.0435221,
+        "targetLng": -73.4641078,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "tuckahoe-ny",
@@ -1686,7 +1956,19 @@
       ],
       "name_de": "Tuckahoe, New York",
       "historicName_de": "Village of Tuckahoe, Town of Eastchester, New York",
-      "blurb_de": "Alphonse J. Vigliotti Sr. ließ sich hier am 15. Februar 1942 zur Wehrpflicht des Zweiten Weltkriegs registrieren."
+      "blurb_de": "Alphonse J. Vigliotti Sr. ließ sich hier am 15. Februar 1942 zur Wehrpflicht des Zweiten Weltkriegs registrieren.",
+      "streetView": {
+        "targetLat": 40.9503764,
+        "targetLng": -73.827356,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "scarsdale-ny",
@@ -1708,7 +1990,19 @@
       "events": [],
       "name_de": "Scarsdale, New York",
       "historicName_de": "Village of Scarsdale, Westchester County, New York",
-      "blurb_de": "Das an Eastchester angrenzende Dorf. Hier steht die Immaculate Heart of Mary Church, und die Musterungskarte von Alphonse Sr. nennt Scarsdale als seinen Geburtsort."
+      "blurb_de": "Das an Eastchester angrenzende Dorf. Hier steht die Immaculate Heart of Mary Church, und die Musterungskarte von Alphonse Sr. nennt Scarsdale als seinen Geburtsort.",
+      "streetView": {
+        "targetLat": 40.9885221,
+        "targetLng": -73.8085608,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "ellis-island-ny",
@@ -1753,7 +2047,20 @@
       "name_de": "Ellis Island, New York",
       "historicName_de": "Ellis Island immigration station, New York Harbor",
       "todayNote_de": "Die Passagierliste der Roma vom 1. April 1903, NARA T715 Rolle 334, Ancestry-Bild 18 von 76, Zeile 18, nennt Vigliotti, Vincenzo, einen 17 Jahre alten ledigen Landarbeiter, auf dem Weg zu einem Cousin unter 312 Broadway, Newburgh. Ellis Island war zu diesem Zeitpunkt die Kontrollstation für Zwischendeckpassagiere. Der letzte Wohnort in der Zeile ist noch nicht gelesen.",
-      "blurb_de": "Ein 17-Jähriger namens Vigliotti, Vincenzo, wahrscheinlich dieser Vincenzo Vigliotti, kam am 1. April 1903 mit dem Schiff Roma hier an."
+      "blurb_de": "Ein 17-Jähriger namens Vigliotti, Vincenzo, wahrscheinlich dieser Vincenzo Vigliotti, kam am 1. April 1903 mit dem Schiff Roma hier an.",
+      "streetView": {
+        "targetLat": 40.6985936,
+        "targetLng": -74.0420135,
+        "panoLat": 40.69931,
+        "panoLng": -74.039394,
+        "heading": 250,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2019-11",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 235 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "westchester-county-ny",
@@ -1814,7 +2121,19 @@
       ],
       "name_de": "Westchester County, New York",
       "historicName_de": "Westchester County, New York",
-      "blurb_de": "Der Heiratsindex von Westchester verzeichnet hier zwei Heiraten der Familie, ohne einen Ort zu nennen."
+      "blurb_de": "Der Heiratsindex von Westchester verzeichnet hier zwei Heiraten der Familie, ohne einen Ort zu nennen.",
+      "streetView": {
+        "targetLat": 41.1763139,
+        "targetLng": -73.7907554,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "st-josephs-cemetery-yonkers",
@@ -1895,7 +2214,19 @@
       ],
       "name_de": "Friedhof St. Joseph, Yonkers, New York",
       "historicName_de": "Friedhof St. Joseph, Yonkers, New York",
-      "blurb_de": "William Aloysius Walsh, Clara F. Hingston Walsh und John J. Walsh sind hier begraben."
+      "blurb_de": "William Aloysius Walsh, Clara F. Hingston Walsh und John J. Walsh sind hier begraben.",
+      "streetView": {
+        "targetLat": 40.9767078,
+        "targetLng": -73.8725882,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "san-felice-a-cancello",
@@ -1936,7 +2267,19 @@
       ],
       "name_de": "San Felice a Cancello, Caserta, Campania, Italien",
       "historicName_de": "San Felice a Cancello, Caserta, Campania",
-      "blurb_de": "Ein kampanischer Ort, der an Santa Maria a Vico und Arienzo grenzt. Der Sterbeakt von Antonia Vigliotti von 1904 nennt ihn als ihren Geburtsort."
+      "blurb_de": "Ein kampanischer Ort, der an Santa Maria a Vico und Arienzo grenzt. Der Sterbeakt von Antonia Vigliotti von 1904 nennt ihn als ihren Geburtsort.",
+      "streetView": {
+        "targetLat": 41.0123935,
+        "targetLng": 14.4829931,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "pleasantville-ny",
@@ -1956,7 +2299,19 @@
       "status": "published",
       "blurb": "Where Pat Fucale worked as a crossing guard for the Pleasantville School District after he retired.",
       "blurb_de": "Hier arbeitete Pat Fucale nach seiner Pensionierung als Schülerlotse für den Pleasantville School District.",
-      "events": []
+      "events": [],
+      "streetView": {
+        "targetLat": 41.1329,
+        "targetLng": -73.7926,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "naples-italy",
@@ -1997,7 +2352,19 @@
           "summary_de": "Ein 17-Jähriger namens Vigliotti, Vincenzo, wahrscheinlich dieser Vincenzo Vigliotti, fuhr wahrscheinlich am 19. März 1903 mit der Roma von Neapel ab. Das Abfahrtsdatum steht im Kopf der Passagierliste; der Abfahrtshafen ist auf dieser Seite schwer lesbar und ist wahrscheinlich.",
           "dateEnd": "1903-03-19"
         }
-      ]
+      ],
+      "streetView": {
+        "targetLat": 40.8359,
+        "targetLng": 14.2488,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "broadway-312-newburgh-ny",
@@ -2046,7 +2413,20 @@
       "historicName_de": "312 Broadway, Newburgh, New York",
       "address_de": "312 Broadway, Newburgh, New York",
       "todayNote_de": "Nominatim setzt 312 Broadway in die City of Newburgh, Orange County, ZIP 12550. Ob das heutige Gebäude dasselbe wie 1903 ist, ist nicht bekannt. Die Passagierliste gibt dies als die Adresse an, zu der Vincenzo unterwegs war, nicht als belegten Wohnsitz.",
-      "blurb_de": "Die Adresse in Newburgh auf der Roma-Passagierliste von 1903, zu der ein 17-Jähriger, wahrscheinlich Vincenzo Vigliotti, zu einem Cousin kommen wollte."
+      "blurb_de": "Die Adresse in Newburgh auf der Roma-Passagierliste von 1903, zu der ein 17-Jähriger, wahrscheinlich Vincenzo Vigliotti, zu einem Cousin kommen wollte.",
+      "streetView": {
+        "targetLat": 41.500842,
+        "targetLng": -74.022165,
+        "panoLat": 41.500767,
+        "panoLng": -74.02219,
+        "heading": 14,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "captureDate": "2026-09",
+        "method": "Street View metadata, 2026-12-10: the nearest outdoor panorama within 50 m, 9 m from the place; heading from the panorama to the place. Not yet checked by eye."
+      },
+      "streetViewReason": null
     },
     {
       "id": "holy-mount-cemetery-eastchester",
@@ -2162,7 +2542,19 @@
       ],
       "blurb": "The cemetery in Eastchester where Vincenzo and Vincenza Vigliotti are probably buried, with several of their children, under a shared monument headed VIGLIOTTI.",
       "name_de": "Friedhof Holy Mount, Eastchester, New York",
-      "blurb_de": "Der Friedhof in Eastchester, auf dem Vincenzo und Vincenza Vigliotti wahrscheinlich begraben sind, mit mehreren ihrer Kinder, unter einem gemeinsamen Grabstein mit der Überschrift VIGLIOTTI."
+      "blurb_de": "Der Friedhof in Eastchester, auf dem Vincenzo und Vincenza Vigliotti wahrscheinlich begraben sind, mit mehreren ihrer Kinder, unter einem gemeinsamen Grabstein mit der Überschrift VIGLIOTTI.",
+      "streetView": {
+        "targetLat": 40.9645119,
+        "targetLng": -73.8037104,
+        "panoLat": null,
+        "panoLng": null,
+        "heading": null,
+        "pitch": 5,
+        "fov": 80,
+        "checked": false,
+        "method": "Street View target set from the pin coordinates on 10 December 2026, so every pin has Street View data. Not yet checked by eye."
+      },
+      "streetViewReason": null
     }
   ]
 }
