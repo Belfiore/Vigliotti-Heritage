@@ -1607,5 +1607,32 @@
       "highlightsNeeded": false,
       "highlightNote": "One typed page about John J. Walsh; the whole page is the evidence."
     }
-  ]
+  ],
+  "thumbs": {
+    "images/story/arienzo-valley-from-castle-2016.jpg": "images/story/thumbs/arienzo-valley-from-castle-2016.jpg",
+    "images/story/ellis-island-boardwalk-1902.jpg": "images/story/thumbs/ellis-island-boardwalk-1902.jpg",
+    "images/story/naples-harbor-1890s.jpg": "images/story/thumbs/naples-harbor-1890s.jpg",
+    "records/1853-birth-vigliotti-andrea-santa-maria-a-vico-act158-continuation.jpg": "records/thumbs/1853-birth-vigliotti-andrea-santa-maria-a-vico-act158-continuation.jpg",
+    "records/1853-birth-vigliotti-andrea-santa-maria-a-vico-act158.jpg": "records/thumbs/1853-birth-vigliotti-andrea-santa-maria-a-vico-act158.jpg",
+    "records/1856-birth-ruotolo-maria-antonia-santa-maria-a-vico-act96.jpg": "records/thumbs/1856-birth-ruotolo-maria-antonia-santa-maria-a-vico-act96.jpg",
+    "records/1883-marriage-vigliotti-andrea-ruotolo-mariantonia-santa-maria-a-vico-act3-header.png": "records/thumbs/1883-marriage-vigliotti-andrea-ruotolo-mariantonia-santa-maria-a-vico-act3-header.jpg",
+    "records/1883-marriage-vigliotti-andrea-ruotolo-mariantonia-santa-maria-a-vico-act3-parties.png": "records/thumbs/1883-marriage-vigliotti-andrea-ruotolo-mariantonia-santa-maria-a-vico-act3-parties.jpg",
+    "records/1883-marriage-vigliotti-andrea-ruotolo-mariantonia-santa-maria-a-vico-act3-spread.png": "records/thumbs/1883-marriage-vigliotti-andrea-ruotolo-mariantonia-santa-maria-a-vico-act3-spread.jpg",
+    "records/1885-birth-vigliotti-vincenzo-santa-maria-a-vico-act131.png": "records/thumbs/1885-birth-vigliotti-vincenzo-santa-maria-a-vico-act131.jpg",
+    "records/1895-death-vigliotti-andrea-santa-maria-a-vico-act21.jpg": "records/thumbs/1895-death-vigliotti-andrea-santa-maria-a-vico-act21.jpg",
+    "records/1896-marriage-santa-maria-a-vico-acts39-40-not-ruotolo-highlighted.jpg": "records/thumbs/1896-marriage-santa-maria-a-vico-acts39-40-not-ruotolo-highlighted.jpg",
+    "records/1899-birth-guida-pasquale-fabrizio-arienzo-twin.png": "records/thumbs/1899-birth-guida-pasquale-fabrizio-arienzo-twin.jpg",
+    "records/1899-birth-guida-vincenza-pasqualina-arienzo-act105.png": "records/thumbs/1899-birth-guida-vincenza-pasqualina-arienzo-act105.jpg",
+    "records/1903-roma-manifest-vigliotti-vincenzo-t715-334-image18-line18.png": "records/thumbs/1903-roma-manifest-vigliotti-vincenzo-t715-334-image18-line18.jpg",
+    "records/1904-death-vigliotti-antonia-arienzo-act29.png": "records/thumbs/1904-death-vigliotti-antonia-arienzo-act29.jpg",
+    "records/1938-clipping-ferry-john-j-walsh.jpg": "records/thumbs/1938-clipping-ferry-john-j-walsh.jpg",
+    "records/1938-portrait-walsh-john-j-ferry.jpg": "records/thumbs/1938-portrait-walsh-john-j-ferry.jpg",
+    "records/1946-obituary-walsh-john-j-herald-statesman.jpg": "records/thumbs/1946-obituary-walsh-john-j-herald-statesman.jpg",
+    "records/1961-eye-on-yonkers-fuller-and-walsh.jpg": "records/thumbs/1961-eye-on-yonkers-fuller-and-walsh.jpg",
+    "records/clipping-historical-society-citation-judge-walsh.jpg": "records/thumbs/clipping-historical-society-citation-judge-walsh.jpg",
+    "records/clipping-judge-walsh-sworn-in-as-justice.jpg": "records/thumbs/clipping-judge-walsh-sworn-in-as-justice.jpg",
+    "records/family-papers-john-j-walsh-annie-fegan-note.jpg": "records/thumbs/family-papers-john-j-walsh-annie-fegan-note.jpg",
+    "records/family-papers-john-j-walsh-biography.jpg": "records/thumbs/family-papers-john-j-walsh-biography.jpg",
+    "records/holy-mount-vigliotti-monument-vincenzo-vincenza.jpg": "records/thumbs/holy-mount-vigliotti-monument-vincenzo-vincenza.jpg"
+  }
 }

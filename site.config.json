@@ -61,6 +61,17 @@
       "description_de": "Eine interaktive Karte der Orte, an denen die Familien Vigliotti, Walsh und Fucale geboren wurden, lebten, heirateten, starben und begraben wurden, mit einer Zeitlinie zum Abspielen. Lebende Personen erscheinen nicht auf der Karte.",
       "heading_de": "Die Familienkarte"
     },
+    "photos": {
+      "title": "Photos | Vigliotti",
+      "heading": "Photos",
+      "title_de": "Fotos | Vigliotti",
+      "heading_de": "Fotos",
+      "description": "Every photograph, document and newspaper cutting of the Vigliotti and Walsh families on this site, by decade, with a search.",
+      "description_de": "Alle Fotos, Dokumente und Zeitungsausschnitte der Familien Vigliotti und Walsh auf dieser Website, nach Jahrzehnten geordnet, mit Suche.",
+      "same": [
+        ["records/holy-mount-vigliotti-monument-vincenzo-vincenza.jpg", "records/holy-mount-vigliotti-monument-panels-numbered.jpg"]
+      ]
+    },
     "ask": {
       "file": "ask.html",
       "title": "Ask Stuart | Vigliotti",
@@ -86,6 +97,11 @@
       "href": "map.html",
       "label": "Family Map",
       "label_de": "Familienkarte"
+    },
+    {
+      "href": "photos.html",
+      "label": "Photos",
+      "label_de": "Fotos"
     },
     {
       "href": "immigration.html",
